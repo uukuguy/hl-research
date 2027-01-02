@@ -15,8 +15,9 @@ else:
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 FONTS = ROOT / "showcase/assets/fonts"
-LABS = ("flight", "stereo")
+LABS = ("flight", "stereo", "speech")
 PINS = {
+    "speech/listening.pcm.gz": "3e8341f3c4d79f3eaebf1e1305527a79c1ed899ef923cdc2c8c4061219fbfb14",
     "stereo/match.wasm": "b2e5e07dc3b5c51dbeb7ee0392b28216eb1f3035ba8786cbe3a39406b77ea43f",
     "stereo/cases.bin.gz": "9c70566f6b31a0440392bc75a4321e49d767a96611864aa3d300ad346715e050",
     "flight/race.wasm": "97347d0e5a8bf019f54a81c35f32ec71b1b723eb5c9057f28e19c28a4b10830d",
@@ -93,9 +94,31 @@ def render(name, *, movie=False):
             "const stereoBytes=unpack('" + data(binary("match.wasm")) + "');",
             plain("recompute.mjs"),
         ]
+    if name == "speech":
+        notices.append(plain("DATA-LICENSE.txt"))
+        # Worker functions are taken from exactly the files exercised in Node.
+        pre, body = plain("filter.mjs").split("// @imports")
+        implementation = pre + body.split("// @end")[1]
+        worker = "\n".join(
+            [plain("voice-core.mjs"), implementation, plain("worker.mjs")]
+        )
+        script += [
+            "const listening=" + compact(json.loads(plain("listening.json"))) + ";",
+            "const waves64='" + data(binary("listening.pcm.gz")) + "';",
+            "const measures="
+            + compact(json.loads(plain("audition.json"))["results"])
+            + ";",
+            "const v1=" + compact(json.loads(plain("trees.json"))["teacher"]) + ";",
+            "const voiceLines=" + compact(json.loads(plain("voice-lines.json"))) + ";",
+            "const workerModule="
+            + compact(worker.replace("export function ", "function "))
+            + ";",
+            plain("voice-core.mjs"),
+            implementation,
+        ]
     extra_css = ""
-    if not movie and name in ("flight", "stereo"):
-        case = {"flight": "06", "stereo": "02"}[name]
+    if not movie and name in ("flight", "stereo", "speech"):
+        case = {"flight": "06", "stereo": "02", "speech": "03"}[name]
         script.extend(
             [
                 (programs.WEB / "source-view.mjs").read_text(),

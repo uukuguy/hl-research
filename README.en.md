@@ -76,6 +76,12 @@ The [binary lab](experiments/chirp_orbit/) adds synthetic signals to real backgr
 
 Dense stereo matching trails the network. Does the program know when to abstain? On 26 fresh pairs, with the matcher and coverage held fixed, learned abstention reduced mean bad-pixel rate from 5.38% to 3.66% against a hand-written rule.
 
+## 03　A voice under the noise
+
+[Listen blind](https://heuristic-learning.vercel.app/lab/speech.html?lang=en) · [Gain policy](experiments/speech/voice-core.mjs) · [The failure, two repairs and 33 unseen speakers](experiments/speech/)
+
+Less noise came at a cost to intelligibility. The first program tracked the wrong axis. After a fix and new harmonic and phase observations, 29 of 33 new speakers improved in average STOI. Across noisy clips that score rose from 0.669 to 0.692, still below the network’s 0.807. Click the spectrogram to trace an actual gain decision.
+
 ## 10　Code sits the exam · Pilot
 
 **Can one example change the program?** We formalized a construction problem from question 19 of China’s 2024 Gaokao mathematics paper I. Feedback on examples with five terms per group selected a program. On the original four-term task, it found valid partitions for 175 of 182 feasible deletion pairs. With one key example removed, the same tie-breaking rule chose a program that found 153.

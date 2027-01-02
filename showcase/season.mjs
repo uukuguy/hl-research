@@ -45,8 +45,8 @@ const episodes = [
       "Turn up the wind and listen again. Does a clean-sounding voice still contain every consonant?",
     ],
     [
-      "向 DeepFilterNet 询问分频带处理方式，在没听过的说话人和噪声上做等延迟对照。",
-      "Probe DeepFilterNet by frequency band, then compare at matched latency on new speakers and noises.",
+      "可以盲听两版程序和原网络。33 位新说话人中，29 人的平均可懂度指标改善，仍落后于网络。",
+      "Blind-test two programs against the network. The code improves STOI for 29 of 33 new speakers, still trailing its teacher.",
     ],
   ],
   [
@@ -163,7 +163,7 @@ export function initSeason(lang) {
   const $ = (id) => document.getElementById(id),
     l = lang === "en" ? 1 : 0;
   const id = (i) => String(i).padStart(2, "0");
-  const labs = { 2: "stereo", 6: "flight" };
+  const labs = { 2: "stereo", 3: "speech", 6: "flight" };
   const archive = { 4: "replays", 7: "chip", 8: "inventory" };
   const buttons = episodes.map(([area, title], i) => {
     const b = document.createElement("button");

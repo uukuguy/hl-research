@@ -1,0 +1,9 @@
+LibriSpeech (c) 2014 by Vassil Panayotov
+LibriSpeech ASR corpus is licensed under the Creative Commons Attribution 4.0 International License.
+https://creativecommons.org/licenses/by/4.0/
+https://www.openslr.org/12/
+The embedded read speech comes from LibriSpeech test-clean, utterance 1089-134686-0004.
+We resampled it, changed levels, synthesized nonmusical noise, and compared our
+filters with outputs of the official DeepFilterNet3 program v0.5.6.
+https://github.com/Rikorose/DeepFilterNet/releases/tag/v0.5.6
+No weights or third-party program binaries are distributed with this lab.

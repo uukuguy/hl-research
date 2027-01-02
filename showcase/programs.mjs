@@ -95,6 +95,31 @@ function studies(t) {
       action: t("重算一段观测", "Run the detector"),
     },
     {
+      id: "03",
+      short: t("语音降噪", "Speech"),
+      title: t("风声该压低多少？", "How much wind to suppress?"),
+      kind: t("神经降噪 → 分频带增益", "Neural denoising → Band gains"),
+      prior: t(
+        "DeepFilterNet3 对混有风声的语音做增强。我们测量它在不同时刻怎样调整每个频带。",
+        "DeepFilterNet3 enhanced the noisy recordings. We measured what happened in each frequency band over time.",
+      ),
+      code: t(
+        "学习器从 163,840 次观察生成增益函数。每 10 毫秒先估一次，再修正 11 次，重建声音时只需带噪波形。",
+        "From 163,840 observations a learner built a gain function. Every 10 ms an estimate and 11 corrections shape the output using only the noisy waveform.",
+      ),
+      result: t(
+        "新测试里，33 人中 29 人的平均可懂度指标改善。STOI 从 0.669 升到 0.692，网络为 0.807。干净语音仍有损伤。",
+        "On new mixtures, average intelligibility improved for 29 of 33 speakers. STOI rose from 0.669 to 0.692 versus 0.807 for the network. Clean speech was still damaged.",
+      ),
+      guide: t(
+        "initial 只给出初判。打开完整源码，从 gainBand 看每轮怎样修正。试听时点声谱图，查看选定时刻与频率的返回值。",
+        "initial makes a first estimate. Open the full file to see how gainBand combines corrections. Click the spectrogram in the lab to trace a specific time and frequency.",
+      ),
+      learn: "speech/revise.py",
+      url: "lab/speech.html",
+      action: t("盲听同一句话", "Take a blind listen"),
+    },
+    {
       id: "07",
       short: t("芯片布局", "Chip layout"),
       title: t(
@@ -230,7 +255,7 @@ export function initPrograms(lang) {
   const button = new Map();
   let view, active, trace;
   const lab = (url) =>
-    en && /^lab\/(flight|stereo)\.html/.test(url)
+    en && /^lab\/(flight|stereo|speech)\.html/.test(url)
       ? url.replace(".html", ".html?lang=en")
       : url;
   function redraw() {

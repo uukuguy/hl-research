@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="color-scheme" content="dark"><title>HL 03 · 找回被淹没的一句话 · A voice under the noise</title>
+ <link rel="icon" href="data:,"><style>@@CSS@@</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+ <span class="brand"><i></i>Heuristic Learning</span>
+ <span class="mono">SEASON 01 &nbsp;/&nbsp; LAB 03</span>
+ <span class="push"></span><a id="home" href="/#season" data-en="Season one" hidden>第一季</a>
+ <a class="core-link" href="#source" data-en="Code ↓">核心源码 ↓</a>
+ <button id="language" aria-label="Language">EN</button>
+</nav>
+<p id="notice" role="alert" hidden></p>
+<main>
+<header>
+ <div><div class="eyebrow">03 &nbsp; / &nbsp; SPEECH &nbsp; / &nbsp; LIBRISPEECH</div>
+ <h1 data-en="A voice under the noise">找回被淹没的一句话</h1></div>
+ <div class="segment" id="conditions">
+  <button data-sound="0" data-en="Fan" aria-pressed="true">风机声</button>
+  <button data-sound="1" data-en="Gusts & impacts">阵风与碰撞</button>
+  <button data-sound="2" data-en="No added noise">不加噪声</button>
+ </div>
+</header>
+
+<div class="stage">
+ <section class="deck" aria-label="Player">
+  <div class="dock">
+   <div class="identity"><span class="eyebrow" id="variant">HL / V3</span> <strong id="track"></strong></div>
+   <button id="blind" disabled data-en="Shuffle & listen blind">打乱顺序盲听</button>
+  </div>
+  <div id="signal" tabindex="0" aria-label="Spectrogram. Select time and band with arrow keys.">
+   <canvas id="spectrum" width="1420" height="452"></canvas>
+   <canvas id="cursor" width="1420" height="452"></canvas>
+   <div class="scale"><span>8 kHz</span><span>4 kHz</span><span>2 kHz</span><span>1 kHz</span><span>0</span></div>
+   <div id="computing" aria-live="polite" class="mono" data-en="Computing two versions locally…">正在本机计算两版程序…</div>
+  </div>
+  <div class="read-below"><span id="picked" class="mono"></span><span data-en="Tap the spectrum to inspect the code">点声谱图查看这一处的判断</span></div>
+  <div class="playback">
+   <button id="play" class="primary" disabled data-en="▶ Play">▶ 播放</button>
+   <button id="rewind" disabled aria-label="Restart">↺</button>
+   <input id="time" type="range" min="0" max="1" step="0.001" value="0" aria-label="Time in seconds" disabled>
+   <span id="clock" class="mono">0.00 s</span>
+  </div>
+  <div class="fine">
+    <label><input type="checkbox" checked id="equal"><span data-en="Level match (RMS)">匹配平均音量</span></label>
+    <span class="meta mono" id="meta"></span>
+  </div>
+ </section>
+ <aside>
+   <div class="eyebrow" data-en="SWITCH WITHOUT RESTARTING">同一时刻切换试听</div>
+   <div class="bank" id="bank"></div>
+   <div class="mix-level" id="remix">
+    <label for="level" data-en="Background">背景强度</label><input type="range" id="level" min="0" max="160" step="10" value="100" aria-label="Noise level"><output id="percentage">100%</output>
+    <button id="reset" data-en="Reset">还原</button>
+   </div>
+   <p id="where"></p>
+ </aside>
+</div>
+
+<div class="reveal">
+  <details><summary data-en="What did the speaker say?">听清了几个词？展开原文</summary>
+    <blockquote lang="en">NUMBER TEN FRESH NELLY IS WAITING ON YOU GOOD NIGHT HUSBAND</blockquote>
+  </details>
+  <div><span id="instant" role="status"></span><a class="core-link" href="#source" data-en="Inspect the gain ↓">看这条增益怎么来 ↓</a></div>
+</div>
+
+<section class="source-layout" id="source">
+ <div>
+  <div class="eyebrow">03　/　NN → CODE</div>
+  <h2 data-en="Which sounds should get quieter?">这一刻，哪个频带该压低？</h2>
+  <p data-en="DeepFilterNet3 produced enhanced audio during research. We measured how it changed each band. From 163,840 observations a learner generated a first estimate and 11 corrections. The independent filter needs only the noisy waveform.">研发时让 DeepFilterNet3 处理语音，测出它怎样改变每个频带。学习器从 163,840 次观察生成一次初判和 11 次修正。运行时，降噪程序只读取带噪波形。</p>
+  <div class="diagnosis">
+    <label for="stage" data-en="Inspect one step">选择判断</label>
+    <select id="stage"></select>
+    <strong id="amount"></strong>
+  </div>
+  <div id="math" class="mono"></div>
+  <p data-en="The trace always shows the revised code at the selected time and band. Before synthesis we smooth over time and interpolate between bands. The network track is precomputed.">源码始终跟踪修订版在选定时刻与频带上的判断。返回值还要经过帧间平滑和频带插值才用于重建。网络音轨是预先计算的。</p>
+  <a class="core-link" href="#signal" data-en="Pick another point ↑">回到声谱图选另一点 ↑</a>
+ </div>
+ <div id="audioSource"></div>
+</section>
+
+<section id="study">
+ <div>
+  <div class="eyebrow">TEST-OTHER &nbsp; / &nbsp; 33 SPEAKERS</div>
+  <h2 data-en="Less noise, but clearer words?">噪声小了，话就清楚了吗？</h2>
+  <p data-en="On 66 mixtures from 33 fresh speakers, 29 improved in average STOI, an intelligibility proxy. Gains came mostly from fan noise. On uncorrupted speech, the program damaged the recording. This is a partial transfer.">33 位新说话人、66 段混音，29 人平均 STOI 改善。这个指标估计语音可懂度，不能代替人听。收益主要来自风机声。对未加噪的语音，程序仍然造成了损伤。</p>
+  <p data-en="Use the controls to split by noise. SI-SDR measures distortion. Higher is better for both columns. These are aggregate test results. The listening example above is the first speaker from an earlier test.">可按噪声切换。SI-SDR 衡量失真，两列均越高越好。这里统计第二轮全部测试。上方试听选自第一轮的首位说话人。</p>
+ </div>
+ <div>
+  <div id="groups" class="segment">
+    <button data-group="noisy" data-en="All noisy" aria-pressed="true">混音合计</button>
+    <button data-group="fan" data-en="Fan">风机声</button>
+    <button data-group="gust" data-en="Gusts">阵风</button>
+    <button data-group="clean" data-en="Clean">不加噪</button>
+  </div>
+  <table><thead><tr><th data-en="Method">方法</th><th>STOI ↑</th><th>SI-SDR · dB ↑</th></tr></thead><tbody id="metrics"></tbody></table>
+ </div>
+</section>
+<section class="study">
+ <article><div class="eyebrow">01 / Failure</div><h2 data-en="The wrong direction">最小值找错了方向</h2><p data-en="The first program looked across bands instead of back in time. In its first test STOI fell from 0.684 to 0.661 even as SI-SDR improved by 3.95 dB. Both versions are available above.">首版误把沿时间估计背景写成了沿频率找最小值。第一轮 SI-SDR 提高 3.95 dB，STOI 却从 0.684 降到 0.661。两版都能试听。</p></article>
+ <article><div class="eyebrow">02 / Repair</div><h2 data-en="Listen across time">记住刚才的声音</h2><p data-en="After repairing the axis, we added observations of periodicity, harmonic energy and phase. Development selected the code before the second speaker group was scored. 20 ms windows, 10 ms steps and two frames of lookahead.">先修正时间轴，再观察周期、谐波与相位。先用开发集选定程序，再揭晓第二批说话人的成绩。每窗 20 毫秒，步长 10 毫秒，向前看两帧。</p></article>
+ <article><div class="eyebrow">03 / Limits</div><h2 data-en="Listen for a missing word">别漏掉轻轻的一声</h2><p data-en="On gusts, the 95% interval for the STOI gain includes zero. On clean inputs STOI fell by 0.038. The playback port uses a stable tie rule for pitch. The original scores are preserved in the study.">阵风下 STOI 增益的 95% 区间跨零。干净输入的 STOI 降了 0.038。浏览器版对并列音高峰取最短周期，研究记录保留原版成绩与差异核对。</p></article>
+</section>
+</main>
+<footer><span>LibriSpeech © 2014 Vassil Panayotov · 1089-134686-0004 · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 48 kHz / noise / filtering</span><a href="https://github.com/uukuguy/hl-research/tree/main/experiments/speech" rel="noopener" target="_blank" data-en="Source, scores & credits ↗">源码、成绩与来源 ↗</a></footer>
+</div>
+@@LICENSE@@
+<script type="module">@@SCRIPT@@</script>
+</body>
+</html>

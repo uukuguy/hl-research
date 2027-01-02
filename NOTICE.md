@@ -33,3 +33,7 @@ The [offline flight lab](experiments/flight/) uses [Flightmare](experiments/flig
 ## S01 02 · Stereo
 
 The three ETH3D examples and derived data are licensed under [CC BY-NC-SA 4.0](experiments/stereo/DATA-LICENSE.txt), including the embedded copies in the offline lab. Attribution, source links, modifications and the scope of the license accompany [the study](experiments/stereo/). All other benchmark data and RAFT-Stereo weights must be obtained from their respective sources.
+
+## S01 03 · Speech
+
+The [speech lab](experiments/speech/) uses one excerpt from [LibriSpeech](https://www.openslr.org/12/), © 2014 Vassil Panayotov, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [attribution](experiments/speech/DATA-LICENSE.txt) identifies it and describes resampling, noise mixing and filtering. The comparison waveform was produced by the official [DeepFilterNet3 release](https://github.com/Rikorose/DeepFilterNet/releases/tag/v0.5.6). No speech model, network weights or executable from that release are included.

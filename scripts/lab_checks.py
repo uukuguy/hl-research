@@ -1,5 +1,7 @@
 """Interaction tests for self-contained labs, both live and offline."""
 
+import re
+
 from playwright.sync_api import expect
 
 
@@ -132,4 +134,54 @@ def stereo(page):
     )
 
 
-STUDIES = {"flight": flight, "stereo": stereo}
+def speech(page):
+    loc = page.locator
+    ready = loc("#play")
+    expect(ready).to_be_enabled(timeout=30000)
+    narrow(page)
+    expect(loc("#bank button")).to_have_count(5)
+    expect(loc("#audioSource .line-out")).to_have_count(1)
+    expect(loc("#metrics [data-k=teacher]")).to_contain_text("0.692")
+    ready.click()
+    expect(ready).to_contain_text("暂停")
+    expect(loc("#clock")).to_have_text(re.compile(r"\d\.[2-9]\d s"))
+    loc("#bank button").nth(1).click()
+    ready.click()
+    expect(loc("#track")).to_have_text("神经网络")
+    assert float(loc("#time").input_value()) > 0.09
+    loc("#blind").click()
+    expect(loc("#source")).to_be_hidden()
+    expect(loc("#bank")).not_to_contain_text("STOI")
+    loc("#bank button").nth(3).click()
+    expect(loc("#track")).to_contain_text("D")
+    loc("#blind").click()
+    expect(loc("#source")).to_be_visible()
+    loc("#signal").click(position={"x": 99, "y": 100})
+    loc("#signal").press("ArrowRight")
+    loc("#stage").select_option("11")
+    expect(loc("#audioSource .line-out")).to_have_count(1)
+    loc("#audioSource .src-files button").nth(1).click()
+    expect(loc("#audioSource .src-body")).to_contain_text("np.where")
+    for i in (1, 2):
+        loc(f'[data-sound="{i}"]').click()
+        expect(ready).to_be_enabled(timeout=30000)
+        expect(loc("#bank button")).to_have_count(5)
+    loc('[data-sound="0"]').click()
+    dispatch(page, "#level", 120)
+    loc("#level").dispatch_event("change")
+    expect(ready).to_be_enabled(timeout=30000)
+    expect(loc("#bank button")).to_have_count(4)
+    expect(loc("#bank")).not_to_contain_text("神经网络")
+    expect(loc("#bank")).not_to_contain_text("STOI")
+    loc("#language").click()
+    loc('[data-group="gust"]').click()
+    expect(loc("#metrics [data-k=teacher]")).to_contain_text("0.713")
+    expect(loc("#bank")).to_contain_text("Revised program")
+    narrow(page)
+    print(
+        "Speech playback, blind tracks, live branches, mixtures and local computation passed",
+        flush=True,
+    )
+
+
+STUDIES = {"flight": flight, "stereo": stereo, "speech": speech}

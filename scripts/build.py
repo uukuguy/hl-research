@@ -155,6 +155,7 @@ def headers(out):
             "hand": " 'unsafe-eval'",
             "chirp": " 'wasm-unsafe-eval'",
             "exam": "",
+            "speech": "",
             "flight": " 'wasm-unsafe-eval'",
             "stereo": " 'wasm-unsafe-eval'",
         }[lab]
@@ -162,7 +163,7 @@ def headers(out):
             "font-src data:; "
             if lab in ("exam", "flight")
             else "font-src data:; worker-src blob:; "
-            if lab == "stereo"
+            if lab in ("stereo", "speech")
             else "worker-src blob:; media-src blob:; "
         )
         csp = (

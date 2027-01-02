@@ -1,0 +1,893 @@
+[
+  {
+    "file": "1688-142285-0003-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 242880,
+    "max_delta": 0.0,
+    "si": 2.300483,
+    "stoi": 0.7002477
+  },
+  {
+    "file": "1688-142285-0003-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 242880,
+    "max_delta": 0.0,
+    "si": -3.315396,
+    "stoi": 0.6731271
+  },
+  {
+    "file": "1688-142285-0003-clean",
+    "kind": "clean",
+    "different_samples": 1059,
+    "count": 242880,
+    "max_delta": 0.00019942154553019087,
+    "si": 6.073105,
+    "stoi": 0.9646044
+  },
+  {
+    "file": "1998-15444-0010-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 210000,
+    "max_delta": 0.0,
+    "si": 1.465352,
+    "stoi": 0.4623005
+  },
+  {
+    "file": "1998-15444-0010-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 210000,
+    "max_delta": 0.0,
+    "si": 4.768898,
+    "stoi": 0.6946762
+  },
+  {
+    "file": "1998-15444-0010-clean",
+    "kind": "clean",
+    "different_samples": 2691,
+    "count": 210000,
+    "max_delta": 0.0011947009846909606,
+    "si": 15.499426,
+    "stoi": 0.9554604
+  },
+  {
+    "file": "2033-164914-0004-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 206640,
+    "max_delta": 0.0,
+    "si": 6.663874,
+    "stoi": 0.7602091
+  },
+  {
+    "file": "2033-164914-0004-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 206640,
+    "max_delta": 0.0,
+    "si": -2.602078,
+    "stoi": 0.6307453
+  },
+  {
+    "file": "2033-164914-0004-clean",
+    "kind": "clean",
+    "different_samples": 1233,
+    "count": 206640,
+    "max_delta": 0.0003705945699295928,
+    "si": 18.836024,
+    "stoi": 0.9761963
+  },
+  {
+    "file": "2414-128291-0010-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 271200,
+    "max_delta": 0.0,
+    "si": 2.450902,
+    "stoi": 0.6321134
+  },
+  {
+    "file": "2414-128291-0010-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 271200,
+    "max_delta": 0.0,
+    "si": 3.656641,
+    "stoi": 0.7265006
+  },
+  {
+    "file": "2414-128291-0010-clean",
+    "kind": "clean",
+    "different_samples": 19,
+    "count": 271200,
+    "max_delta": 2.2390266776209177e-06,
+    "si": 15.641508,
+    "stoi": 0.9724941
+  },
+  {
+    "file": "2609-156975-0000-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 215520,
+    "max_delta": 0.0,
+    "si": 2.868513,
+    "stoi": 0.6782021
+  },
+  {
+    "file": "2609-156975-0000-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 215520,
+    "max_delta": 0.0,
+    "si": -3.86389,
+    "stoi": 0.6592745
+  },
+  {
+    "file": "2609-156975-0000-clean",
+    "kind": "clean",
+    "different_samples": 1143,
+    "count": 215520,
+    "max_delta": 0.00012781566153582686,
+    "si": 11.810959,
+    "stoi": 0.9317598
+  },
+  {
+    "file": "3005-163389-0001-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 260400,
+    "max_delta": 0.0,
+    "si": -0.897473,
+    "stoi": 0.5518636
+  },
+  {
+    "file": "3005-163389-0001-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 260400,
+    "max_delta": 0.0,
+    "si": 3.711113,
+    "stoi": 0.754735
+  },
+  {
+    "file": "3005-163389-0001-clean",
+    "kind": "clean",
+    "different_samples": 2389,
+    "count": 260400,
+    "max_delta": 7.153541001712936e-05,
+    "si": 13.877632,
+    "stoi": 0.9540938
+  },
+  {
+    "file": "3080-5032-0000-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 218640,
+    "max_delta": 0.0,
+    "si": 6.677901,
+    "stoi": 0.7260372
+  },
+  {
+    "file": "3080-5032-0000-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 218640,
+    "max_delta": 0.0,
+    "si": -1.126764,
+    "stoi": 0.7099021
+  },
+  {
+    "file": "3080-5032-0000-clean",
+    "kind": "clean",
+    "different_samples": 0,
+    "count": 218640,
+    "max_delta": 0.0,
+    "si": 16.857862,
+    "stoi": 0.968969
+  },
+  {
+    "file": "3331-159605-0003-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 267600,
+    "max_delta": 0.0,
+    "si": 1.615359,
+    "stoi": 0.5667097
+  },
+  {
+    "file": "3331-159605-0003-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 267600,
+    "max_delta": 0.0,
+    "si": 4.569488,
+    "stoi": 0.757148
+  },
+  {
+    "file": "3331-159605-0003-clean",
+    "kind": "clean",
+    "different_samples": 1348,
+    "count": 267600,
+    "max_delta": 0.00014454105571704945,
+    "si": 16.609979,
+    "stoi": 0.9559701
+  },
+  {
+    "file": "3528-168656-0001-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 208320,
+    "max_delta": 0.0,
+    "si": 5.753569,
+    "stoi": 0.7530168
+  },
+  {
+    "file": "3528-168656-0001-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 208320,
+    "max_delta": 0.0,
+    "si": -0.012618,
+    "stoi": 0.7908082
+  },
+  {
+    "file": "3528-168656-0001-clean",
+    "kind": "clean",
+    "different_samples": 432,
+    "count": 208320,
+    "max_delta": 5.948198981674976e-05,
+    "si": 15.281013,
+    "stoi": 0.9686767
+  },
+  {
+    "file": "3538-142836-0000-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 247680,
+    "max_delta": 0.0,
+    "si": 2.1058,
+    "stoi": 0.4690016
+  },
+  {
+    "file": "3538-142836-0000-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 247680,
+    "max_delta": 0.0,
+    "si": 3.209168,
+    "stoi": 0.5809237
+  },
+  {
+    "file": "3538-142836-0000-clean",
+    "kind": "clean",
+    "different_samples": 0,
+    "count": 247680,
+    "max_delta": 0.0,
+    "si": 16.03711,
+    "stoi": 0.9566928
+  },
+  {
+    "file": "367-130732-0001-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 210240,
+    "max_delta": 0.0,
+    "si": 8.261988,
+    "stoi": 0.715108
+  },
+  {
+    "file": "367-130732-0001-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 210240,
+    "max_delta": 0.0,
+    "si": -2.205383,
+    "stoi": 0.7010154
+  },
+  {
+    "file": "367-130732-0001-clean",
+    "kind": "clean",
+    "different_samples": 282,
+    "count": 210240,
+    "max_delta": 2.711910005623986e-05,
+    "si": 15.862657,
+    "stoi": 0.9544727
+  },
+  {
+    "file": "3764-168670-0003-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 215280,
+    "max_delta": 0.0,
+    "si": 2.109584,
+    "stoi": 0.7147039
+  },
+  {
+    "file": "3764-168670-0003-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 215280,
+    "max_delta": 0.0,
+    "si": 4.944642,
+    "stoi": 0.8173954
+  },
+  {
+    "file": "3764-168670-0003-clean",
+    "kind": "clean",
+    "different_samples": 2251,
+    "count": 215280,
+    "max_delta": 0.0006785136521159883,
+    "si": 15.889423,
+    "stoi": 0.9527549
+  },
+  {
+    "file": "3997-180294-0001-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 275280,
+    "max_delta": 0.0,
+    "si": 7.651063,
+    "stoi": 0.7537436
+  },
+  {
+    "file": "3997-180294-0001-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 275280,
+    "max_delta": 0.0,
+    "si": -0.39767,
+    "stoi": 0.718672
+  },
+  {
+    "file": "3997-180294-0001-clean",
+    "kind": "clean",
+    "different_samples": 125,
+    "count": 275280,
+    "max_delta": 7.79895979886641e-06,
+    "si": 17.243184,
+    "stoi": 0.9689275
+  },
+  {
+    "file": "4198-12259-0000-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 273120,
+    "max_delta": 0.0,
+    "si": 0.49991,
+    "stoi": 0.7004848
+  },
+  {
+    "file": "4198-12259-0000-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 273120,
+    "max_delta": 0.0,
+    "si": 1.369301,
+    "stoi": 0.7717111
+  },
+  {
+    "file": "4198-12259-0000-clean",
+    "kind": "clean",
+    "different_samples": 4999,
+    "count": 273120,
+    "max_delta": 0.0014040999527197735,
+    "si": 12.054792,
+    "stoi": 0.9596213
+  },
+  {
+    "file": "4294-14317-0008-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 285360,
+    "max_delta": 0.0,
+    "si": 7.054098,
+    "stoi": 0.774674
+  },
+  {
+    "file": "4294-14317-0008-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 285360,
+    "max_delta": 0.0,
+    "si": -0.380581,
+    "stoi": 0.7242622
+  },
+  {
+    "file": "4294-14317-0008-clean",
+    "kind": "clean",
+    "different_samples": 292,
+    "count": 285360,
+    "max_delta": 8.585579437135615e-05,
+    "si": 17.688911,
+    "stoi": 0.9659333
+  },
+  {
+    "file": "4350-10919-0000-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 247437,
+    "max_delta": 0.0,
+    "si": 0.634275,
+    "stoi": 0.526116
+  },
+  {
+    "file": "4350-10919-0000-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 247437,
+    "max_delta": 0.0,
+    "si": 2.418298,
+    "stoi": 0.7021792
+  },
+  {
+    "file": "4350-10919-0000-clean",
+    "kind": "clean",
+    "different_samples": 0,
+    "count": 247437,
+    "max_delta": 0.0,
+    "si": 15.136239,
+    "stoi": 0.9673211
+  },
+  {
+    "file": "4852-28311-0001-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 239040,
+    "max_delta": 0.0,
+    "si": 6.543764,
+    "stoi": 0.7481574
+  },
+  {
+    "file": "4852-28311-0001-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 239040,
+    "max_delta": 0.0,
+    "si": -1.312929,
+    "stoi": 0.7012795
+  },
+  {
+    "file": "4852-28311-0001-clean",
+    "kind": "clean",
+    "different_samples": 1431,
+    "count": 239040,
+    "max_delta": 0.0003240743557002407,
+    "si": 14.731347,
+    "stoi": 0.9690056
+  },
+  {
+    "file": "533-1066-0003-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 279840,
+    "max_delta": 0.0,
+    "si": 2.782286,
+    "stoi": 0.5821662
+  },
+  {
+    "file": "533-1066-0003-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 279840,
+    "max_delta": 0.0,
+    "si": 3.681763,
+    "stoi": 0.6923499
+  },
+  {
+    "file": "533-1066-0003-clean",
+    "kind": "clean",
+    "different_samples": 1655,
+    "count": 279840,
+    "max_delta": 0.00011566321539257333,
+    "si": 15.813645,
+    "stoi": 0.9508737
+  },
+  {
+    "file": "5442-32873-0005-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 273603,
+    "max_delta": 0.0,
+    "si": 6.194749,
+    "stoi": 0.741701
+  },
+  {
+    "file": "5442-32873-0005-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 273603,
+    "max_delta": 0.0,
+    "si": -2.035556,
+    "stoi": 0.6402532
+  },
+  {
+    "file": "5442-32873-0005-clean",
+    "kind": "clean",
+    "different_samples": 2,
+    "count": 273603,
+    "max_delta": 1.2324742218107723e-06,
+    "si": 17.329786,
+    "stoi": 0.968495
+  },
+  {
+    "file": "5484-24317-0003-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 200880,
+    "max_delta": 0.0,
+    "si": 4.578261,
+    "stoi": 0.6447415
+  },
+  {
+    "file": "5484-24317-0003-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 200880,
+    "max_delta": 0.0,
+    "si": 4.918176,
+    "stoi": 0.7506411
+  },
+  {
+    "file": "5484-24317-0003-clean",
+    "kind": "clean",
+    "different_samples": 0,
+    "count": 200880,
+    "max_delta": 0.0,
+    "si": 16.229076,
+    "stoi": 0.9306254
+  },
+  {
+    "file": "5764-299665-0002-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 192960,
+    "max_delta": 0.0,
+    "si": 6.336021,
+    "stoi": 0.8378305
+  },
+  {
+    "file": "5764-299665-0002-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 192960,
+    "max_delta": 0.0,
+    "si": -3.046657,
+    "stoi": 0.66602
+  },
+  {
+    "file": "5764-299665-0002-clean",
+    "kind": "clean",
+    "different_samples": 815,
+    "count": 192960,
+    "max_delta": 4.843550388320848e-05,
+    "si": 14.989306,
+    "stoi": 0.9700174
+  },
+  {
+    "file": "6070-63485-0007-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 247440,
+    "max_delta": 0.0,
+    "si": 1.500837,
+    "stoi": 0.4937707
+  },
+  {
+    "file": "6070-63485-0007-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 247440,
+    "max_delta": 0.0,
+    "si": 3.504655,
+    "stoi": 0.6924644
+  },
+  {
+    "file": "6070-63485-0007-clean",
+    "kind": "clean",
+    "different_samples": 954,
+    "count": 247440,
+    "max_delta": 0.00010972577566952142,
+    "si": 14.309978,
+    "stoi": 0.9520813
+  },
+  {
+    "file": "6128-63240-0001-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 207600,
+    "max_delta": 0.0,
+    "si": 6.139949,
+    "stoi": 0.6709075
+  },
+  {
+    "file": "6128-63240-0001-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 207600,
+    "max_delta": 0.0,
+    "si": -2.870612,
+    "stoi": 0.5605322
+  },
+  {
+    "file": "6128-63240-0001-clean",
+    "kind": "clean",
+    "different_samples": 666,
+    "count": 207600,
+    "max_delta": 6.873490251288314e-05,
+    "si": 13.306236,
+    "stoi": 0.9491674
+  },
+  {
+    "file": "6432-63722-0000-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 205920,
+    "max_delta": 0.0,
+    "si": -0.856607,
+    "stoi": 0.6289482
+  },
+  {
+    "file": "6432-63722-0000-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 205920,
+    "max_delta": 0.0,
+    "si": 2.121176,
+    "stoi": 0.8340988
+  },
+  {
+    "file": "6432-63722-0000-clean",
+    "kind": "clean",
+    "different_samples": 0,
+    "count": 205920,
+    "max_delta": 6.006226944126333e-07,
+    "si": 13.379528,
+    "stoi": 0.957555
+  },
+  {
+    "file": "6938-70848-0001-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 193440,
+    "max_delta": 0.0,
+    "si": 5.317223,
+    "stoi": 0.7351823
+  },
+  {
+    "file": "6938-70848-0001-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 193440,
+    "max_delta": 0.0,
+    "si": -1.52881,
+    "stoi": 0.7152047
+  },
+  {
+    "file": "6938-70848-0001-clean",
+    "kind": "clean",
+    "different_samples": 0,
+    "count": 193440,
+    "max_delta": 0.0,
+    "si": 17.798939,
+    "stoi": 0.9632913
+  },
+  {
+    "file": "7018-75788-0001-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 283680,
+    "max_delta": 0.0,
+    "si": 0.47956,
+    "stoi": 0.6457422
+  },
+  {
+    "file": "7018-75788-0001-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 283680,
+    "max_delta": 0.0,
+    "si": 3.647132,
+    "stoi": 0.8229767
+  },
+  {
+    "file": "7018-75788-0001-clean",
+    "kind": "clean",
+    "different_samples": 0,
+    "count": 283680,
+    "max_delta": 0.0,
+    "si": 15.49501,
+    "stoi": 0.9662852
+  },
+  {
+    "file": "7105-2330-0000-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 262800,
+    "max_delta": 0.0,
+    "si": 5.920168,
+    "stoi": 0.7936933
+  },
+  {
+    "file": "7105-2330-0000-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 262800,
+    "max_delta": 0.0,
+    "si": -2.14206,
+    "stoi": 0.7406446
+  },
+  {
+    "file": "7105-2330-0000-clean",
+    "kind": "clean",
+    "different_samples": 177,
+    "count": 262800,
+    "max_delta": 1.7235300220711186e-05,
+    "si": 15.581034,
+    "stoi": 0.9682989
+  },
+  {
+    "file": "7902-96591-0002-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 240960,
+    "max_delta": 0.0,
+    "si": -0.757119,
+    "stoi": 0.6893021
+  },
+  {
+    "file": "7902-96591-0002-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 240960,
+    "max_delta": 0.0,
+    "si": 3.36763,
+    "stoi": 0.8181172
+  },
+  {
+    "file": "7902-96591-0002-clean",
+    "kind": "clean",
+    "different_samples": 497,
+    "count": 240960,
+    "max_delta": 5.1873730923644604e-05,
+    "si": 13.873773,
+    "stoi": 0.9670999
+  },
+  {
+    "file": "7975-280057-0000-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 231840,
+    "max_delta": 0.0,
+    "si": 4.793739,
+    "stoi": 0.614782
+  },
+  {
+    "file": "7975-280057-0000-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 231840,
+    "max_delta": 0.0,
+    "si": -3.534581,
+    "stoi": 0.5217639
+  },
+  {
+    "file": "7975-280057-0000-clean",
+    "kind": "clean",
+    "different_samples": 324,
+    "count": 231840,
+    "max_delta": 2.4642160812623484e-05,
+    "si": 15.079117,
+    "stoi": 0.967001
+  },
+  {
+    "file": "8131-117016-0007-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 276000,
+    "max_delta": 0.0,
+    "si": -1.148177,
+    "stoi": 0.7016795
+  },
+  {
+    "file": "8131-117016-0007-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 276000,
+    "max_delta": 0.0,
+    "si": 2.278779,
+    "stoi": 0.7952055
+  },
+  {
+    "file": "8131-117016-0007-clean",
+    "kind": "clean",
+    "different_samples": 584,
+    "count": 276000,
+    "max_delta": 0.0002014890208750196,
+    "si": 14.941154,
+    "stoi": 0.9721453
+  },
+  {
+    "file": "8188-269288-0001-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 219600,
+    "max_delta": 0.0,
+    "si": 6.10733,
+    "stoi": 0.7922433
+  },
+  {
+    "file": "8188-269288-0001-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 219600,
+    "max_delta": 0.0,
+    "si": -2.121726,
+    "stoi": 0.7266733
+  },
+  {
+    "file": "8188-269288-0001-clean",
+    "kind": "clean",
+    "different_samples": 2275,
+    "count": 219600,
+    "max_delta": 0.0004357348129507164,
+    "si": 14.657343,
+    "stoi": 0.9756158
+  },
+  {
+    "file": "8280-266249-0004-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 281760,
+    "max_delta": 0.0,
+    "si": 4.10406,
+    "stoi": 0.5491937
+  },
+  {
+    "file": "8280-266249-0004-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 281760,
+    "max_delta": 0.0,
+    "si": 4.098763,
+    "stoi": 0.7176645
+  },
+  {
+    "file": "8280-266249-0004-clean",
+    "kind": "clean",
+    "different_samples": 0,
+    "count": 281760,
+    "max_delta": 0.0,
+    "si": 17.623987,
+    "stoi": 0.9615565
+  },
+  {
+    "file": "8461-258277-0003-fan",
+    "kind": "fan",
+    "different_samples": 0,
+    "count": 200880,
+    "max_delta": 0.0,
+    "si": 7.432117,
+    "stoi": 0.7773364
+  },
+  {
+    "file": "8461-258277-0003-gust",
+    "kind": "gust",
+    "different_samples": 0,
+    "count": 200880,
+    "max_delta": 0.0,
+    "si": -0.93557,
+    "stoi": 0.7234676
+  },
+  {
+    "file": "8461-258277-0003-clean",
+    "kind": "clean",
+    "different_samples": 0,
+    "count": 200880,
+    "max_delta": 0.0,
+    "si": 17.697523,
+    "stoi": 0.9702958
+  }
+]
