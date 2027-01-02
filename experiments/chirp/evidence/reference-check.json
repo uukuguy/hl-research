@@ -1,0 +1,17 @@
+{
+  "learn": {
+    "clips": 138,
+    "bins": 565248,
+    "max_absolute_error": 2.8448789901602822e-06
+  },
+  "cal": {
+    "clips": 87,
+    "bins": 356352,
+    "max_absolute_error": 2.1285203963827826e-06
+  },
+  "test": {
+    "clips": 225,
+    "bins": 921600,
+    "max_absolute_error": 1.9851653867419827e-06
+  }
+}

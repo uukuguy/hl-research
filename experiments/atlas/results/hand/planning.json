@@ -1,0 +1,46 @@
+{
+  "myopic": {
+    "nodes": 4814,
+    "changed": 3954,
+    "bytes": 265576,
+    "estimated_value": 0.901083,
+    "lookahead": false,
+    "limit": [
+      255,
+      255
+    ]
+  },
+  "plan": {
+    "nodes": 4814,
+    "changed": 4083,
+    "bytes": 265576,
+    "estimated_value": 0.588406,
+    "lookahead": true,
+    "limit": [
+      255,
+      255
+    ]
+  },
+  "trim": {
+    "nodes": 2032,
+    "changed": 1720,
+    "bytes": 112566,
+    "estimated_value": 0.513308,
+    "lookahead": true,
+    "limit": [
+      9,
+      6
+    ]
+  },
+  "small": {
+    "nodes": 544,
+    "changed": 393,
+    "bytes": 30726,
+    "estimated_value": 0.315931,
+    "lookahead": true,
+    "limit": [
+      4,
+      3
+    ]
+  }
+}

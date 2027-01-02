@@ -1,0 +1,47 @@
+{
+  "artifact": {
+    "m4-D.npy": "cd849374060d22eb882bfb257e0b458d472546d9dd050ccf6ec1007568e5efb9",
+    "m4-H.npy": "1ca9dc86a58a61ecb28a3708c5eb922e9934147e50d0316c6214659a694df3fe",
+    "m4-M.npy": "e3af72ba7026726f8723cca3fd2bd358da68043f0e188e8b5ba0ca05a801bf47",
+    "m4-Q.npy": "8b24e4281e88646f65bdf0f874e31011b71373ccc5fb42b21a28766db88618b1",
+    "m4-W.npy": "8d3ff40d88404972eba31a5cf9d6b2a918e6c1935396e0f472938d0e53acbe76",
+    "m4-Y.npy": "99e4bf99f497fe853b3e602286eedbd75faf1fbce7924f288ce1da1fdd0ec938",
+    "m4-selection.bin": "78b1db268f36daac934ee7aae439161bea80395a2c3945f32c7157d59b416fba"
+  },
+  "settings": {
+    "groups": [
+      "Y",
+      "Q",
+      "M",
+      "W",
+      "D",
+      "H"
+    ],
+    "official": [
+      "Naive2",
+      "MLP",
+      "RNN",
+      "Theta",
+      "Com",
+      "118",
+      "245",
+      "248"
+    ],
+    "program_bytes": 96,
+    "rows": 100000,
+    "scalars": 1277717,
+    "training_origins": [
+      1,
+      2
+    ]
+  },
+  "source": {
+    "PROTOCOL.md": "81f44c5386b76f6159801d62193e2cb846e6c4e496b32e91aea03147d1c9fffd",
+    "audit.py": "2d1144fbf25ebda21938e6679657fa5ae49fdf275bdefa7dc107c41486354ed0",
+    "m4/files.json": "5a97067c001a898e7e2c88fa74219f3f2f60e5d24dc818fd930cce588064d3b6",
+    "m4/files.py": "e2a672abf898d3dc76dc671252eb64bc84692b16beea1b146ed97ea412455c91",
+    "m4/forecast.py": "dc9d9138f2e03e986349c633aa6fb4a792742bd3395dd7d7225cfcef1777d497",
+    "m4/learn.py": "561f73a7b6e9a9a14c4503e696a69c2ea0d6493c7658037288d69724a74b8921",
+    "m4/submit.py": "edc01594004aa54cedbfc3b26443ff0c3a48c969b9ba9767839dc95d7f81b9e2"
+  }
+}

@@ -1,0 +1,151 @@
+header {
+  top: 6.6%;
+}
+.art {
+  width: 68%;
+  top: -0.5%;
+  margin-right: -0.6%;
+}
+.rig .sight,
+.rig .ghost {
+  display: none;
+}
+.rig .grasp {
+  filter: none;
+}
+.clock {
+  position: absolute;
+  right: 5.4%;
+  top: 6.6%;
+  display: flex;
+  gap: 1.5vw;
+  align-items: baseline;
+  font: 500 1.2vw Plex;
+}
+.clock b {
+  font: 500 2.12vw Plex;
+}
+.clock span {
+  color: #a5aeb5;
+}
+section {
+  top: 23%;
+}
+.kicker {
+  font-size: 1.2vw;
+  font-family: Plex, "Noto Sans CJK SC";
+  letter-spacing: 0.09em;
+}
+h1 {
+  font-size: 4.65vw;
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  margin: 1.34vw 0 0.9vw -0.18vw;
+  line-height: 1.18;
+}
+h1 strong {
+  font-weight: inherit;
+}
+h1 span {
+  padding: 0;
+  color: #ff8241;
+}
+h1 span.held {
+  color: #a7e3cb;
+}
+p {
+  font-size: 1.61vw;
+  color: #b2bac2;
+  margin: 1.21vw 0;
+}
+.readings {
+  margin-top: 2.4vw;
+  font-size: 1.42vw;
+  color: #c0c8d2;
+  width: 24vw;
+  border-top: 1px solid #444b53;
+  padding: 0.65vw 0;
+}
+.reading {
+  display: flex;
+  align-items: center;
+  gap: 0.98vw;
+  height: 3.36vw;
+}
+.readings em {
+  font-style: normal;
+}
+.readings i {
+  width: 0.68vw;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #ff7730;
+  box-shadow: 0 0 0.66vw #ff6e3344;
+}
+.readings b {
+  margin-left: auto;
+  color: #ff965d;
+  font: 500 1.89vw Plex;
+  letter-spacing: -0.05em;
+}
+.readings .pass i {
+  background: #a7e3cb;
+  box-shadow: 0 0 0.66vw #93dfc244;
+}
+.readings .pass b {
+  color: #a7e3cb;
+}
+.tape {
+  position: absolute;
+  left: 5.4%;
+  right: 5.4%;
+  bottom: 12%;
+  height: 0.25vw;
+  background: linear-gradient(90deg, #373e46 75%, #536d65 75%);
+}
+#progress {
+  background: linear-gradient(
+    90deg,
+    #ff7834 0 20.5%,
+    #a7e3cb 20.5% 22%,
+    #ff7834 22% 30.5%,
+    #a7e3cb 30.5% 100%
+  );
+  width: 100%;
+  height: 100%;
+}
+#cursor {
+  position: absolute;
+  top: 50%;
+  width: 0.27vw;
+  height: 1.28vw;
+  transform: translate(-50%, -50%);
+  background: #fff;
+}
+footer {
+  bottom: 4.9%;
+  right: 5.4%;
+  gap: 1.2vw;
+}
+footer strong,
+footer label {
+  font: 400 1.25vw "Noto Sans CJK SC";
+  color: #b1b9c3;
+}
+footer label {
+  margin-left: auto;
+  color: #e1e8eb;
+}
+#checks {
+  display: grid;
+  grid-template-columns: repeat(50, 1fr);
+  gap: 0.16vw;
+  width: 21.5vw;
+  height: 1.1vw;
+}
+#checks i {
+  background: #3f494f;
+}
+#checks .done {
+  background: #a7e3cb;
+}

@@ -1,0 +1,16 @@
+{
+  "annotated_beats": 86026,
+  "files": {
+    "hl_forecast.py": {
+      "bytes": 10028,
+      "sha256": "c9e1c4f994a105fdd8be45f6f753f99617e8d026aab83bcbcf89b5acadb2e454"
+    },
+    "hl_heartbeat.py": {
+      "bytes": 2969,
+      "sha256": "1521fd04e6a0e7c1a124291a4b11116fbb89bec6c80406f0c7a005e893860ff2"
+    }
+  },
+  "max_relative_forecast_difference": 0.0,
+  "series": 131,
+  "waveform_records": 39
+}

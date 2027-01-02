@@ -1,0 +1,147 @@
+@font-face {
+  font-family: Space;
+  src: url(assets/fonts/space-grotesk.woff2);
+}
+@font-face {
+  font-family: Plex;
+  src: url(assets/fonts/plex.woff2);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #050709;
+  display: grid;
+  align-items: center;
+  min-height: 100svh;
+  color: #f7f7f5;
+  font-family: Space, "Noto Sans CJK SC", "PingFang SC", sans-serif;
+}
+main {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 70% 42%, #12171c 0%, #090c10 50%, #06080a 80%);
+}
+.art {
+  position: absolute;
+  width: 73%;
+  top: 1.5%;
+  right: 0;
+}
+header,
+footer {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 0.93vw;
+  font-size: 1.57vw;
+  left: 5.4%;
+}
+header {
+  top: 7.5%;
+}
+header b {
+  font-weight: 600;
+  letter-spacing: -0.045em;
+}
+header svg {
+  width: 2.48vw;
+  color: #ff6b28;
+}
+header span {
+  padding-left: 1.08vw;
+  font: 500 0.78vw Plex;
+  letter-spacing: 0.14em;
+  color: #a19f9d;
+  border-left: 1px solid #454648;
+}
+section {
+  position: absolute;
+  left: 5.4%;
+  top: 24%;
+}
+.kicker {
+  color: #ff844a;
+  font: 500 1vw Plex;
+  letter-spacing: 0.135em;
+  display: flex;
+  align-items: center;
+  gap: 0.8vw;
+}
+.kicker:before {
+  content: "";
+  width: 1.8vw;
+  height: 0.11vw;
+  background: currentColor;
+}
+h1 {
+  font-size: 5.55vw;
+  letter-spacing: -0.05em;
+  line-height: 1.23;
+  margin: 0.95vw 0 1vw;
+  font-weight: 750;
+}
+h1 span {
+  color: #ff702a;
+  padding-left: 0.15em;
+}
+p {
+  font-size: 1.65vw;
+  line-height: 1.64;
+  color: #dddfe2;
+  font-weight: 400;
+  margin: 0.95vw 0;
+}
+.rule {
+  margin: 2.1vw 0 1.9vw;
+  width: 5.6vw;
+  height: 1px;
+  background: #88533b;
+}
+.stats {
+  display: grid;
+  gap: 0.27vw;
+  margin-top: 1.5vw;
+}
+.stats span {
+  font-size: 1vw;
+  color: #959fac;
+  letter-spacing: 0.03em;
+}
+.stats b {
+  font: 500 1.52vw Plex;
+  color: #f6f6f6;
+  letter-spacing: -0.045em;
+}
+.stats em {
+  font-style: normal;
+  color: #ff793e;
+}
+footer {
+  bottom: 5.7%;
+  gap: 2vw;
+  right: 5%;
+  font: 500 0.78vw Plex;
+  letter-spacing: 0.04em;
+  color: #92969b;
+}
+footer strong {
+  font:
+    400 0.79vw "Noto Sans CJK SC",
+    sans-serif;
+  color: #b8bcc0;
+}
+footer span {
+  margin-left: auto;
+}
+.frame {
+  position: absolute;
+  bottom: 11%;
+  left: 5.4%;
+  right: 5%;
+  height: 1px;
+  background: linear-gradient(90deg, #83899351, #83899321);
+}

@@ -1,0 +1,44 @@
+{
+  "artifact": {
+    "cpu/hl_reflex.c": "34dbe82c6c1f98e277b193d689f92da9253451579c21f270437b0dd2328d6d44",
+    "cpu/hl_reflex.wasm": "2f3b66747c504dc03eda18cf2527ace47f4cf194f8da8df78679ed8aaa121998",
+    "plan.bin": "4b7f369c3c2557fda823fd1700ba8c12b1f1accba3652ed2f05a5b7e45db4593",
+    "wrist-first.npz": "fbda481f98c75a818f3983f459b33a1a9505791f42bd9029a9660ce14ab9bb98",
+    "wrist-fit.npz": "901d4163fc833a33cb9953f658a5eddaba59caa8f5ab5cc33b3d4db03d5e92c7",
+    "wrist.json": "ec736fb9bc20e478c329fbbd01fbdf8de13681247dedd2afc972054e62c06def"
+  },
+  "settings": {
+    "programs": [
+      "graph",
+      "reflex"
+    ],
+    "splits": {
+      "push": [
+        18300000,
+        512,
+        1.0
+      ],
+      "strong": [
+        18400000,
+        256,
+        1.5
+      ],
+      "switch": [
+        18300000,
+        512,
+        1.0
+      ]
+    }
+  },
+  "source": {
+    "audit.py": "2d1144fbf25ebda21938e6679657fa5ae49fdf275bdefa7dc107c41486354ed0",
+    "freeze/adroit-v1.json": "e101951ef38839d99da301c00ba1b28d54821f1cdaf98feba91bb6293badc9fd",
+    "generalize/make.py": "df595ffcdd3d9092a02f757e904f2d354158b1880a75fde490b027d9c71867e4",
+    "reflex/PROTOCOL.md": "55d71d579d7f1fdf8b6becf59031d669164e6da5d832fc101e20520e7238e3b6",
+    "reflex/compare.py": "714b53d957ea4b573c67c86f96ec9a357326006eccf9a8b4d54b1411c7c7fc6e",
+    "reflex/embed.py": "5bf1169cf1eb05a4a3e994ca5796d70ef0d05f04e74c400057e0d5365356f18c",
+    "reflex/formula.h": "77abbd3561de1c393574462e28c409b274844680f22f4579f94685526dfd2e3b",
+    "reflex/study.py": "56deca1bf29be35377ef0ca759b8738f1f12f204139fbd1274c39a219b31647a",
+    "reflex/tune.py": "37e1db9994d74c28e262f6ce5adca92be9bc6eb19f1dd9cb0dfe8cdeb635226e"
+  }
+}

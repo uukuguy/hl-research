@@ -1,0 +1,29 @@
+{
+  "sha": "6c1067e5a57161249b17289a565178dc7a3fb3ca",
+  "files": {
+    "Benchmarks and Evaluation.R": "07469ad917eae947b97b1ac6a1b18dd2a8a1fb0a",
+    "Dataset/M4-info.csv": "d0986ff35cf03e736efdd6bf1ed46b74d9e52280",
+    "Dataset/Test/Daily-test.csv": "141594f92a932b99000c0566d94f0130ee3ec635",
+    "Dataset/Test/Hourly-test.csv": "34fa4fbedbba8263e12d52f321a01235c23404d3",
+    "Dataset/Test/Monthly-test.csv": "c27ca44ca20b15a40da9e96ca1867f1fff7aeecb",
+    "Dataset/Test/Quarterly-test.csv": "841cd91e32a95756e1d8a639997eafa448de9150",
+    "Dataset/Test/Weekly-test.csv": "36cdf6284b397ecef9a054838630f51ffdf5cc1f",
+    "Dataset/Test/Yearly-test.csv": "b569724085746120559790ebe26ce05b83b698a1",
+    "Dataset/Train/Daily-train.csv": "2393f4c26e7e002b3df8d173d83902ab26596928",
+    "Dataset/Train/Hourly-train.csv": "8c30294d79ac2b2f4c71b2769b74057d86143fbf",
+    "Dataset/Train/Monthly-train.csv": "d956904cd5991422f70598453571572f5e6ba7f3",
+    "Dataset/Train/Quarterly-train.csv": "94ce474ab74463e3db3edb616b5948be6af5079c",
+    "Dataset/Train/Weekly-train.csv": "8760c8b31bba7da2d2e495ccb06909267a4b900a",
+    "Dataset/Train/Yearly-train.csv": "639f4aa455f07fe83776ba2459be782730b45ed6",
+    "Evaluation and Ranks.xlsx": "6872d701afb0af8878d5559fd63243216b6317cd",
+    "Point Forecasts/Submission Info.xlsx": "f4331c4ccdf0a8f3710a66c1da2b8f3506ff6c75",
+    "Point Forecasts/submission-118.rar": "6dd646d81ada6a3fc04a9469429eee1009422c63",
+    "Point Forecasts/submission-245.rar": "af1264b9e79574c46259235e25c7054ede04f650",
+    "Point Forecasts/submission-248.rar": "32e456d1c77fa4e5472353b2e56248bfd10998c5",
+    "Point Forecasts/submission-Com.rar": "887d4794967f705b03890fb365161927c571c621",
+    "Point Forecasts/submission-MLP.rar": "a03b896f98e309e0a27f931bb7cb0e397cffb1a7",
+    "Point Forecasts/submission-Naive2.rar": "959c91094c71f1991651fa34ebd5ade2f1c1063e",
+    "Point Forecasts/submission-RNN.rar": "cedb4fd639a03e247ff604cd0294eddee23eb44c",
+    "Point Forecasts/submission-Theta.rar": "250476282fd604cf12ab37c8ad20579100d79e31"
+  }
+}

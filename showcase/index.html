@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="theme-color" content="#07090b">
+    <title>Heuristic Learning · 启发式学习研究</title>
+    <meta name="description" content="智能解决过一个问题之后，能给下一次留下什么？从仿真灵巧手到真实引力波观测，一起检验解法、经验和学习方法如何成为可执行的程序。">
+    <meta property="og:title" content="Heuristic Learning · 启发式学习研究">
+    <meta property="og:description" content="从一支笔开始，研究智能怎样交出解法，再交出改进解法的方法。第一季 00 — 12">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="__BASE__/assets/cover.jpg">
+    <meta property="og:image:alt" content="Heuristic Learning 研究，灵巧手与一支橙色的笔">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="900">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Heuristic Learning Research">
+    <meta name="twitter:description" content="Can intelligence pass on a solution, then pass on how to improve it?">
+    <link rel="canonical" href="__BASE__/">
+    <link rel="icon" href="assets/hl.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" crossorigin>
+    <link rel="preload" href="assets/pen.webp" as="image" fetchpriority="high">
+    <link rel="stylesheet" href="composition.css">
+    <link rel="stylesheet" href="landing.css">
+    <script src="main.mjs" type="module"></script>
+  </head>
+  <body>
+    <svg class="symbols" aria-hidden="true">
+      <symbol id="mark" viewBox="0 0 44 32"><path d="M12 1H20L9 31H1ZM25 1H33L22 31H14ZM34 14H42L36 31H28Z"/></symbol>
+      <symbol id="ext" viewBox="0 0 20 20"><path d="M4 16 16 4M5 4H16V15" stroke-width="1.6" stroke="currentColor" fill="none"/></symbol>
+      <symbol id="ar" viewBox="0 0 22 20"><path d="M1 10H20M13 3L20 10 13 17" stroke-width="1.6" stroke="currentColor" fill="none"/></symbol>
+      <symbol id="play" viewBox="0 0 20 20"><path d="M5 2L18 10L5 18Z"/></symbol>
+      <symbol id="down" viewBox="0 0 20 20"><path d="M10 1V14M4 8L10 14L16 8M2 16V19H18V16" stroke-width="1.4" stroke="currentColor" fill="none"/></symbol>
+      <symbol id="git" viewBox="0 0 24 24"><path d="M12 .4a12 12 0 0 0-3.8 23.4c.6.1.82-.27.82-.58v-2.3c-3.34.73-4.04-1.42-4.04-1.42-.55-1.38-1.34-1.75-1.34-1.75-1.1-.75.09-.73.09-.73 1.2.08 1.84 1.24 1.84 1.24 1.08 1.84 2.82 1.3 3.51 1 .11-.78.42-1.3.76-1.61-2.67-.3-5.47-1.34-5.47-5.94 0-1.31.47-2.39 1.24-3.23-.12-.31-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.4 11.4 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.18a4.65 4.65 0 0 1 1.24 3.23c0 4.61-2.81 5.63-5.49 5.93.43.37.81 1.11.81 2.24v3.34c0 .32.22.69.83.57A12 12 0 0 0 12 .4"/></symbol>
+    </svg>
+    <a class="skip" href="#origin" data-en="Skip to research">跳到研究内容</a>
+    <header class="mast">
+      <div class="inner">
+        <a href="#start" class="brand"><svg><use href="#mark"/></svg>HL Research</a>
+        <nav id="links" aria-label="站内导航" data-en-label="Navigation">
+          <a href="#origin" data-en="Origins">缘起</a>
+          <a href="#works" data-en="Experiments">交互实验</a>
+          <a href="#season" data-en="Season 01">第一季</a>
+          <a href="#method" data-en="Research">研究主张</a>
+        </nav>
+        <div class="actions">
+          <button id="language" aria-label="Switch to English" lang="en">EN</button>
+          <a class="github" href="https://github.com/uukuguy/hl-research" aria-label="GitHub"><svg><use href="#git"/></svg><span>GitHub</span><svg><use href="#ext"/></svg></a>
+          <button id="navTrigger" aria-expanded="false" aria-controls="links" aria-label="导航" data-en-label="Menu"><i></i><i></i></button>
+        </div>
+      </div>
+    </header>
+    <main id="start">
+      <section class="lead" aria-labelledby="title">
+        <div class="image-shell"><img class="hero-image" src="assets/pen.webp" width="1672" height="941" fetchpriority="high" alt="灵巧手转笔启发研究的概念图" data-en-alt="Concept illustration of the pen-spinning demonstration that inspired this project."></div>
+        <div class="inner lead-body">
+          <div class="lead-text">
+           <div class="eyeline"><span class="sig"></span><span data-en="Independent research">启发式学习研究</span></div>
+           <h1 id="title">Heuristic<br>Learning<span>.</span></h1>
+           <p class="lead-question" data-en="What can intelligence leave behind for the next problem it faces?">智能解决过一个问题之后，<br>能给下一次留下什么？</p>
+           <div class="hero-actions">
+             <a class="hot" href="#works"><span data-en="Run the experiments">进入交互实验</span><svg><use href="#ar"/></svg></a>
+             <a class="textlink" href="#origin"><span data-en="How it began">从缘起读起</span><svg class="tilt"><use href="#ar"/></svg></a>
+           </div>
+          </div>
+          <div class="lead-foot">
+            <a class="series-link" href="#season"><span class="dot"></span><span>SEASON 01</span><span class="divider"></span><span class="season-title">NN <em>→</em> Code</span></a>
+            <span class="concept"><span data-en="Inspiration · Pen spinning　/　Concept art">缘起 · 灵巧手转笔　/　概念图</span><i></i></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="origin inner" id="origin">
+        <div class="section-no"><i></i> 01　/　<span data-en="ORIGINS">缘起</span></div>
+        <div class="origin-copy">
+          <h2 data-en="A pen, a policy and a second question.">一支笔，<br>两个问题<span>。</span></h2>
+          <div class="origin-text">
+            <p data-en="Watching a robot spin a pen raised a question. If a neural network can learn a skill, can it help us build a program that performs it on its own?">看灵巧手在指间转笔，我们有了第一个问题。神经网络能学会一项本领，它能帮我们写出一个独立掌握这项本领的程序吗？</p>
+            <p class="bright" data-en="Now take it a step further. Can the program inherit the ability to find and improve solutions, too?">再往前一步，模型能把发现和改进解法的能力，也交给程序吗？</p>
+            <p data-en="We let models, people and search algorithms work together. They can train, experiment and rewrite the policy itself. We then remove the original model, change the conditions and check what survives. That experiment is what we call NN → Code.">我们让模型、人和搜索算法一起做研究。可以训练，可以试错，也可以根据反馈改写策略本身。随后让原模型退出，改变条件，检验留下的程序还能做什么。我们用 NN → Code 来概括这条实验路线。</p>
+            <details class="reading">
+              <summary><span data-en="Where pen spinning fits in">关于转笔的三种不同任务</span></summary>
+              <p><a href="https://github.com/unitreerobotics/unitree_dex5s_pen_spin/tree/c94e1e8496f743f469d14475475166b14923747c" data-en="Unitree's public project">宇树公开的项目</a><span data-en=" studies trajectory tracking. ">涉及示范轨迹跟踪。</span><a href="https://trinkle23897.github.io/beating-neural-nets/#zh-appendix-unitree" data-en="Jiayi Weng's experiment">Jiayi Weng 的转笔实验</a><span data-en=" explores catching and continuous spinning. The original 365-byte Python implementation is specific to that setup. We study orienting and holding a pen in Adroit. The tasks and byte counts use different conventions.">另设自由接笔与连续转动的目标，文章中的 365 字节指当时的 Python 实现。我们使用 Adroit 仿真手，要求把笔转到给定方向并保持。任务和体积统计口径各有不同。</span></p>
+              <a href="https://trinkle23897.github.io/learning-beyond-gradients/#zh" class="source-link">Learning Beyond Gradients <svg><use href="#ext"/></svg></a>
+              <a href="https://trinkle23897.github.io/beating-neural-nets/#zh" class="source-link">Beating Neural Nets with Code <svg><use href="#ext"/></svg></a>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section id="works" aria-labelledby="works-head">
+        <div class="inner section-no" id="works-head"><i></i> 02　/　<span data-en="INTERACTIVE EXPERIMENTS">交互实验</span></div>
+        <article class="experiment" id="adroit">
+          <div class="inner work-head">
+            <div class="work-sig"><span>00</span>ADROIT</div>
+            <div class="art-links"><span class="topic" data-en="Physics simulation">物理仿真</span><a href="assets/adroit/alignment.png" target="_blank" rel="noopener"><span data-en="Poster">宣传画</span> ↗</a></div>
+          </div>
+          <div class="inner stage">
+            <div class="work-copy">
+              <h2 data-en="Hold it steady.">指间定向<span>.</span></h2>
+              <p data-en="Stand a horizontal pen upright and hold it there. Can a 432-byte program drive 24 actuators and pass every one of the final 50 steps?">把横放的笔立起来，稳住。一个 432 字节的程序控制 24 路电机，最后 50 步要步步达标。</p>
+              <div class="work-buttons">
+                <a href="lab/hand.html" class="hot" target="_blank" rel="noopener"><span data-en="Run simulation · 中文">亲手控制方向</span><svg><use href="#ext"/></svg></a>
+                <button class="play" data-film="Alignment"><svg><use href="#play"/></svg><span data-en="Watch">看全过程</span><small>00:16</small></button>
+              </div>
+              <div class="storyboard" role="group" aria-label="点击查看动作" data-en-label="Select a pose">
+                <button data-step="0"><img src="assets/adroit/0.webp" width="1920" height="1440" loading="lazy" alt=""><span data-en="Horizontal">横放</span> <small>0.00 s</small></button>
+                <svg><use href="#ar"/></svg>
+                <button data-step="30"><img src="assets/adroit/30.webp" width="1920" height="1440" loading="lazy" alt=""><span data-en="Lift">扶正</span> <small>0.30 s</small></button>
+                <svg><use href="#ar"/></svg>
+                <button data-step="200"><img src="assets/adroit/200.webp" width="1920" height="1440" loading="lazy" alt=""><span data-en="Hold">立稳</span> <small>2.00 s</small></button>
+              </div>
+              <div class="metric"><span data-en="Pen angle to vertical">笔轴与竖直方向的夹角</span><strong id="angleReading">89.95° <em>→</em> 49.41° <em>→</em> 2.84°</strong></div>
+              <p class="legend" id="poseNote" data-en="One trial, three poses. The gold line follows the pen cap. All of the final 50 steps pass.">三帧取自同一局，金线是笔端轨迹。最后 50 步全部通过。</p>
+            </div>
+            <div class="pose-frame">
+              <!-- COMPOSITION -->
+              <div class="pose-tools">
+                <button id="poseRun" aria-label="慢放" data-en-label="Slow replay"><svg><use href="#play"/></svg></button>
+                <div class="pose-track"><input id="poseInput" type="range" value="200" min="0" max="200" aria-label="仿真时间步" data-en-label="Simulation step"></div>
+                <output for="poseInput" id="poseTick">2.00 s</output>
+                <button id="superpose" aria-pressed="true"><span data-en="Overlay">叠影</span></button>
+              </div>
+              <div class="pose-status"><span id="poseHint" data-en="Quarter speed · compare steps 60 and 61.">四倍慢放 · 试着比较第 60、61 步。</span><a href="assets/adroit/three-poses.png" target="_blank" rel="noopener"><span data-en="Trajectory">轨迹图</span> ↗</a></div>
+              <div class="pose-jumps" role="group" aria-label="对照关键帧" data-en-label="Compare key steps">
+                <button data-step="41"><b>41</b><span data-en="First pass">首次达标</span></button>
+                <button data-step="60"><b>60</b><span data-en="Just outside">差一点</span></button>
+                <button data-step="61"><b>61</b><span data-en="Steady">持续达标</span></button>
+                <button data-step="151"><b>151</b><span data-en="Final 50">末段检验开始</span></button>
+              </div>
+            </div>
+          </div>
+          <div class="inner evidence hand-evidence">
+            <div>
+              <div class="micro-label" data-en="WHAT CHANGED">一次失败怎样改写程序</div>
+              <h3 data-en="Move the pen by two millimetres.">把笔移开两毫米。</h3>
+              <p data-en="Our 432-byte controller picked a motion using only the target and time. From a fixed start, it passed 1,024 of 1,024 trials. A two-millimetre shift left it with just 61 of 256.">432 字节的极简控制器只读目标和时钟。固定起点时，1,024 局全部通过。起点平移两毫米后，256 局只过了 61 局。</p>
+              <p data-en="We searched for new motions and let the program observe the initial shift. On a fresh set of 384 trials, revealing that single measurement recovered 36 cases and lost 4. This version grew to 24,631 bytes.">我们重新搜索动作，让程序能看见初始偏移。在新一批 384 局里，仅恢复这一项观测，就救回了 36 局，也丢掉了 4 局。新版程序增至 24,631 字节。</p>
+              <button class="textlink orange" id="bytesOpen"><span data-en="Run the original 432 bytes">运行最初的 432 字节</span><svg><use href="#ar"/></svg></button>
+            </div>
+            <div class="matrix-wrap">
+             <div class="chart-label"><span data-en="SECOND EVALUATION / SHIFTED STARTS">第二轮　/　起点平移</span><span data-en="Archived results">逐局记录</span></div>
+             <div class="chart-count" id="chartCount" aria-live="polite">371 <small>/ 384</small></div>
+             <div class="grid-matrix" id="matrix" role="img" aria-label="384 局的逐局结果" data-en-label="Results for 384 trials"></div>
+             <div class="matrix-key"><span data-en="Kept">仍成功</span><span data-en="Recovered">救回</span><span data-en="Lost">丢失</span><span data-en="Failed">未通过</span></div>
+             <div class="segments" id="selectPolicy">
+               <button data-policy="hold" aria-pressed="false" data-en="Earlier">原稳健版</button>
+               <button data-policy="blind" aria-pressed="false" data-en="Shift hidden">遮住偏移</button>
+               <button data-policy="robust" aria-pressed="true" data-en="Shift visible">恢复观测</button>
+             </div>
+             <small id="chartLegend" data-en="One square per trial. Colour changes are relative to the same program with the offset hidden.">每格一局。救回和丢失以遮住偏移的新版为参照。</small>
+            </div>
+          </div>
+          <div class="inner downloads">
+           <a href="https://github.com/uukuguy/hl-research/tree/main/experiments/atlas"><svg><use href="#git"/></svg><span data-en="Study &amp; code">研究与源码</span></a>
+           <button class="play" data-film="Adroit"><svg><use href="#play"/></svg><span data-en="Study film">实验实录</span><small>00:58</small></button>
+           <a href="assets/films/HL-Atlas.pdf" target="_blank" rel="noopener"><span data-en="Research brief">研究简报</span> <small>PDF</small><svg><use href="#ext"/></svg></a>
+           <a href="lab/hand.html" download="HL-Adroit.html"><span data-en="Offline lab">离线实验</span> <small>HTML</small><svg><use href="#down"/></svg></a>
+          </div>
+        </article>
+        <!-- CHIRP -->
+      </section>
+      <!-- CATALOG -->
+    </main>
+    <!-- MORE -->
+  </body>
+</html>

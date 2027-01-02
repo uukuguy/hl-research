@@ -1,0 +1,39 @@
+<footer class="footer inner">
+ <a href="#start" class="brand"><svg><use href="#mark"/></svg>HL Research</a>
+ <a href="https://github.com/uukuguy/hl-research/blob/main/NOTICE.md" data-en="Sources &amp; credits">来源与致谢</a>
+ <a href="https://github.com/uukuguy/hl-research" class="github"><svg><use href="#git"/></svg>GitHub</a>
+ <a href="#start"><span data-en="Back to top">回到顶部</span> ↑</a>
+</footer>
+<dialog id="theater" aria-labelledby="movieName">
+  <div class="dialog-head"><span id="movieName"></span><button data-close aria-label="关闭" data-en-label="Close">×</button></div>
+  <video controls playsinline preload="none" id="movie"></video>
+  <div class="dialog-foot"><span id="filmNote"></span><a id="getFilm" download><span data-en="Download film">下载影片</span> <svg><use href="#down"/></svg></a></div>
+</dialog>
+<dialog id="bytes" aria-labelledby="micro">
+  <div class="dialog-head"><span>00　/　ADROIT　·　WASM</span><button data-close aria-label="关闭" data-en-label="Close">×</button></div>
+  <div class="micro">
+   <h2 id="micro" data-en="Inside 432 bytes">432 字节里有什么？</h2>
+   <p data-en="Change the target angles and step. The original module chooses one of 20 motions and sets 24 actuator bits. The full simulation tests whether the pen stays aligned.">移动目标角和时钟。本机执行原模块，从 20 组动作中选一组，给出 24 路电机指令。要判断笔能否稳住，请进入物理仿真。</p>
+   <div class="inside">
+    <div class="byte-left">
+     <label><span data-en="Target X">目标角 X</span><output for="goalX"></output></label><input id="goalX" aria-label="X" type="range" min="-1" max="1" step=".01" value="0">
+     <label><span data-en="Target Y">目标角 Y</span><output for="goalY"></output></label><input id="goalY" aria-label="Y" type="range" min="-1" max="1" step=".01" value="0">
+     <label><span data-en="Step">时间步</span><output for="step"></output></label><input id="step" aria-label="step" type="range" min="0" max="199" value="0">
+     <div class="byte-steps"><button value="0">0 – 8</button><button value="9">9 – 24</button><button value="25">25 – 199</button></div>
+     <div class="bitread" id="bitread" aria-live="polite"></div>
+     <div class="motor" id="motor"></div>
+     <small data-en="24 motors　 /　orange +1　 /　grey −1">24 路电机　/　橙色 +1　/　灰色 −1</small>
+    </div>
+    <div class="byte-right">
+     <div class="all-bytes" id="allBytes" role="img" aria-label="原模块的 432 字节" data-en-label="432 bytes of the original module"></div>
+     <div class="byte-key"><span data-en="192 B · logic &amp; structure">192 B · 逻辑与结构</span><span data-en="240 B · motions">240 B · 动作库</span><span data-en="Active 3 B">本步指令 3 B</span></div>
+    </div>
+   </div>
+   <small class="microNote" data-en="Module size excludes the host, 64 KiB linear memory and MuJoCo. The table includes learned parameters.">体积只计控制器，包含学得的参数。宿主、64 KiB 线性内存和 MuJoCo 仿真另计。</small>
+  </div>
+  <div class="dialog-foot">
+   <a href="assets/demo/hl_tiny.wasm" download>hl_tiny.wasm <svg><use href="#down"/></svg></a>
+   <a href="https://github.com/uukuguy/hl-research/blob/main/experiments/atlas/artifacts/cpu/hl_tiny.wat" data-en="Source">模块源码 ↗</a>
+   <a href="lab/hand.html" target="_blank" rel="noopener" data-en="Physics lab ↗">物理仿真 ↗</a>
+  </div>
+</dialog>

@@ -1,0 +1,72 @@
+.rig {
+  position: relative;
+  aspect-ratio: 4/3;
+  isolation: isolate;
+  overflow: hidden;
+  --accent: #ff8b4e;
+}
+.rig img,
+.rig .sight,
+.rig .cap-track,
+.rig video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  user-select: none;
+  pointer-events: none;
+}
+.rig .cap-track {
+  z-index: 3;
+  overflow: visible;
+}
+.rig .sight {
+  color: #ffa575;
+  z-index: 3;
+}
+.rig .grasp {
+  z-index: 2;
+  filter: drop-shadow(0 0.3em 1.5em #0006);
+}
+.rig .ghost {
+  opacity: 0;
+  filter: saturate(0.82) drop-shadow(0 0 15px #e4782c36);
+  transition: opacity 0.32s;
+}
+.rig.overlap .horizontal {
+  opacity: 0.35;
+}
+.rig.overlap .rising {
+  opacity: 0.56;
+}
+.rig:not(.overlap) .previous {
+  display: none;
+}
+.rig .dust {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse 29% 38% at 47% 46%, #9f492225, transparent),
+    radial-gradient(ellipse 48% 56% at 56% 54%, #354e6136, transparent);
+}
+.rig .dust:before,
+.rig .dust:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  mask-image: radial-gradient(ellipse at 51% 50%, #000 0%, transparent 69%);
+  background-image:
+    linear-gradient(to bottom, #869ca91a 1px, transparent 1px),
+    linear-gradient(to right, #869ca91a 1px, transparent 1px);
+  background-size: 8.333% 11.111%;
+}
+.rig .dust:after {
+  background-image: radial-gradient(circle, #d1ebff2e 0.9px, transparent 1.25px);
+  background-size: 2.777% 3.7037%;
+  background-position: 1.388% 1.8518%;
+}

@@ -1,0 +1,37 @@
+<section class="catalog inner" id="season">
+  <div class="section-no"><i></i> 03　/　<span data-en="THE SERIES">系列作品</span></div>
+  <div class="intro">
+    <h2 data-en="Season one.">第一季<span>.</span></h2>
+    <div><p data-en="13 episodes, starting at 00. The first two are playable. For each challenge, see what failed, what feedback changed in the program and how we test it on new cases.">共 13 集，前两集已可体验，另有十一项研究设计。每集追踪一次具体的学习。旧版错在哪里？反馈改了哪段程序？遇到新题还有用吗？</p>
+      <a class="textlink orange season-guide" href="assets/films/HL-Season-01.pdf" target="_blank" rel="noopener"><span data-en="Illustrated guide · Chinese PDF">第一季图解 · PDF</span><svg><use href="#ext"/></svg></a></div>
+  </div>
+  <div class="season-grid">
+    <div class="chapter-art">
+      <div class="visual-stage">
+       <canvas id="chapterCanvas" aria-hidden="true" width="720" height="400"></canvas>
+       <span class="chapter-id" id="chId">02</span>
+       <span id="chStatus" data-en="PROPOSED">研究设计</span>
+      </div>
+      <div class="concept-info" aria-live="polite">
+       <div id="chArea"></div><h3 id="chTitle"></h3><p id="chQuestion"></p>
+       <p id="chTest"></p>
+       <a class="textlink" id="chLink" href="https://github.com/uukuguy/hl-research/blob/main/docs/NN-TO-CODE.md"><span data-en="Read the research plan">查看实验设计</span><svg><use href="#ext"/></svg></a>
+      </div>
+    </div>
+    <div id="chapters" aria-label="选择一集" data-en-label="Select an episode"></div>
+    <noscript><a href="https://github.com/uukuguy/hl-research/blob/main/docs/NN-TO-CODE.md">阅读第一季完整研究计划 ↗</a></noscript>
+  </div>
+</section>
+<section id="method" class="method">
+ <div class="inner">
+  <div class="section-no"><i></i> 04　/　<span data-en="OUR THESIS">研究主张</span></div>
+  <h2 data-en="One hundred solutions. Who learns the next one?">交出一百个解法之后，<br>谁来学会第一百零一个<span>？</span></h2>
+  <p data-en="A capable model might write one hundred excellent programs for one hundred tasks. We want to know whether it can build a learner that takes on task 101 after its creator leaves. We test three claims separately.">一个强模型可以为一百个任务分别写出一百个好程序。我们想知道，它能否构造出一个学习者，在它离开后，自己学会第一百零一个任务？我们把这个猜想拆成三次可以分别失败的检验。</p>
+  <div class="tests">
+    <div><small>01 / SOLVE</small><h3 data-en="Pass on a solution">交出解法</h3><p data-en="Freeze the program and remove the original model. Can it solve new cases independently? Check both the wins and the regressions.">冻结程序，让原模型退出。遇到没见过的输入，它能独立解决多少，丢了哪些本领？</p></div>
+    <div><small>02 / REUSE</small><h3 data-en="Pass on experience">交出经验</h3><p data-en="Carry over the assumptions, tests and failure cases. Does the next program learn faster? Remove that knowledge and compare.">把适用条件、试验和反例一起留下。换一个任务后，拿掉这些经验，学会它是否要付出更多代价？</p></div>
+    <div><small>03 / LEARN</small><h3 data-en="Pass on how to learn">交出学习方法</h3><p data-en="Change the environment. Can the learner design experiments, rewrite a strategy and roll back mistakes without its creator? This is still open.">换一个环境，程序能否自己设计试验、改写策略、检验并撤销错误？这仍是开放问题。</p></div>
+  </div>
+  <a class="hot" href="https://github.com/uukuguy/hl-research/blob/main/docs/THESIS.md"><span data-en="Read the thesis">阅读完整研究主张</span><svg><use href="#ext"/></svg></a>
+ </div>
+</section>

@@ -1,7 +1,7 @@
 [project]
 name = "hl-research"
 version = "0.1.0"
-description = "Add your description here"
+description = "Heuristic Learning research on executable policies, reusable experience and independent learning."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = []

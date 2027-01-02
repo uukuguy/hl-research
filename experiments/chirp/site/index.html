@@ -1,0 +1,95 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#060d16">
+<title>听见黑洞 · 关掉神经网络之后 01</title>
+<style>/* SKIN */</style></head>
+<body>
+<header><div class="wrap top">
+  <div class="brand"><svg width="39" height="26" viewBox="0 0 45 28" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M1 14H7L10 11L13 17L16 8L19 20L22 3L25 25L28 6L31 18L34 11L37 14H44"/></svg><span>HL <b>RESEARCH</b></span></div>
+  <span class="chapter">关掉神经网络之后　/　01</span>
+  <nav><button data-tab="lab" class="active">实验台</button><button data-tab="evidence">研究结果</button><button data-tab="source">看代码</button></nav>
+</div></header>
+<main class="wrap">
+<section id="lab" class="tab">
+  <div class="hero">
+    <div class="stars" aria-hidden="true"></div>
+    <div class="heroCopy">
+      <div class="eyebrow"><i></i> NN <em>→</em> CODE　 /　01　·　CHIRP</div>
+      <h1>听见黑洞</h1>
+      <p>两座探测站，三段噪声。<br>只用 <strong>3,642 字节</strong>的程序，找到双黑洞合并的瞬间。</p>
+    </div>
+    <span class="artNote">双黑洞示意图　/　下方为实测信号</span>
+  </div>
+  <div class="tools">
+    <label class="picker"><span>观测事件</span><select id="event" aria-label="选择观测事件"></select></label>
+    <div class="chips">
+      <button id="story">复现一次误判</button>
+      <button id="blind">盲选挑战</button>
+      <button id="reset" title="清除改动">重置</button>
+    </div>
+  </div>
+  <div id="instruction" class="hint" hidden></div>
+  <div class="workbench">
+    <article class="display">
+      <div id="segments"></div>
+      <div class="scopeTitle">
+        <div class="legend"><b><i class="h1"></i>H1 汉福德</b><b><i class="l1"></i>L1 利文斯顿</b><b class="fitLabel"><i></i>匹配曲线</b></div>
+        <button class="zoom" id="zoom">放大峰值</button>
+      </div>
+      <canvas id="trace" aria-label="两台站的白化信号、联合时频图和代码响应。点击图像移动播放位置"></canvas>
+      <div class="listen">
+        <button id="hear"><span class="play">▶</span> 听实测信号</button>
+        <button id="tone"><span class="play">▶</span> 听匹配曲线</button>
+        <span id="timecap"></span>
+      </div>
+    </article>
+    <aside>
+      <div class="labelrow"><span>运行程序</span><b><i></i>本机 CPU</b></div>
+      <select id="variant" aria-label="选择检测程序">
+        <option value="relative">04　按本段背景调整尺度</option>
+        <option value="stable">03　屏蔽尖峰周围 31 ms</option>
+        <option value="guard">02　只清除越线样本</option>
+        <option value="chirp">01　初版 · 绝对峰值</option>
+        <option value="joint">复盘 · 保护双站同时增强</option>
+        <option value="pure">对照 · 无教师的物理程序</option>
+        <option value="relative_physics">对照 · 物理程序调整尺度</option>
+        <option value="relative_reverse">对照 · 反转网络反馈</option>
+      </select>
+      <div class="switches"><button id="glitch" aria-pressed="false"><span>加单站尖峰</span><i></i></button><button id="reverse" aria-pressed="false"><span>倒放</span><i></i></button></div>
+      <hr>
+      <div id="outcome" aria-live="polite"></div>
+      <button id="primary" class="primary">查看三段的判断</button>
+      <div class="runtime" id="runtime"></div>
+    </aside>
+  </div>
+  <div id="detail" hidden></div>
+  <div class="fine"><span>实测应变来自 GWOSC，已降采样、白化和裁切。每段 8 秒，图中橙线是程序的估计。</span><button id="next">查看完整测试 →</button></div>
+</section>
+<section id="evidence" class="tab prose" hidden>
+  <div class="eyebrow"><i></i> BENCHMARK　 /　研究记录</div>
+  <h2>找得到，和敢报警，是两道题。</h2>
+  <p>先把合并时刻藏起来。程序每次只接收两路数组，分别来自美国汉福德和利文斯顿。它给每段一个峰值和候选时刻，看不到文件名、天文目录或另外两段。</p>
+  <div id="tables"></div>
+  <h3>程序怎样从网络学到曲线</h3>
+  <div class="lessons">
+    <article><b>01　探测</b><p>给 635,318 个参数的公开 CNN 输入 1,024 组双路白噪声，测量它最敏感的频段。再用人工波形改变相位，记录 17,280 次带扰动的响应。</p></article>
+    <article><b>02　生成</b><p>程序在升频和降频中搜索，惩罚相邻曲线的突变。最后 24 条曲线由三段指数和 33 个频带常量生成，现场用 FFT 对两座台站联合打分。</p></article>
+    <article><b>03　改写</b><p>单站尖峰让初版阈值过高。让网络评价加干扰前后的片段，程序学会屏蔽尖峰。到了新观测期，整段响应的尺度仍会漂移，于是加入按片段均值归一化。</p></article>
+  </div>
+  <p>第一代选取曲线时只给网络人工探针。研究者看过旧观测期开发数据，并设计了候选公式、匹配滤波和双站时差限制。科学界长期使用匹配滤波。即使完全不用神经网络，也有很强的物理对照。</p>
+  <details><summary>评分方法和使用边界</summary><p>三选一要求含事件片段严格胜过两段背景，且定位误差不超过 200 毫秒。报警则要求单段峰值严格超过该方法用旧背景定出的 95% 分位线，并且时间正确。表中的误报为另两段背景过线的总数。已知事件附近的短背景代表性有限，不能据此估计每年误警率。</p><p>每组原始信号为 32 秒。三段互不重叠但共用同一段数据估计的噪声谱。用较小成员源系质量点估计至少 5 个太阳质量、两站数据完整的事件。时间差按公开目录，精度受目录舍入和搜索步长影响。没有发现新的天体。</p></details>
+  <details><summary>数据来源、许可和致谢</summary><div id="credits"></div></details>
+</section>
+<section id="source" class="tab prose" hidden>
+  <div class="eyebrow"><i></i> SOURCE　 /　可执行的结果</div>
+  <h2>整段程序就在这里。</h2>
+  <p>下方是第四版的完整 C 源码。它接收已经白化的两路信号。Wasm 共 3,642 字节，线性内存约 1.94 MiB，含输入区，另计宿主。没有模型权重、逐题答案表或外部函数导入。网页保留的 CNN 分数只作对照。</p>
+  <div class="codeTools"><button id="copy">复制 C 源码</button><button id="saveC">保存 .c</button><button id="saveWasm">保存 .wasm</button></div>
+  <p id="copyInfo" role="status" hidden></p>
+  <pre id="program" tabindex="0"></pre>
+</section>
+<footer><span>HL RESEARCH　 /　NN → CODE　01</span><span>GWOSC　 ·　LIGO H1 + L1　 ·　CC BY 4.0</span></footer>
+</main>
+<script id="payload" type="application/json">__PAYLOAD__</script>
+<script>/* CODE */</script>
+</body></html>

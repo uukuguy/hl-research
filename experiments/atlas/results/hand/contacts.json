@@ -1,0 +1,1794 @@
+{
+  "tiny": {
+    "rows": [
+      {
+        "row": 0,
+        "points": 481,
+        "held": [
+          481,
+          481,
+          481
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 5,
+        "geoms": [
+          "C_lfmiddle",
+          "C_palm0",
+          "C_thdistal",
+          "C_thmiddle",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 3.7416,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5805,
+        "peak_joint_speed": 26.3474
+      },
+      {
+        "row": 1,
+        "points": 455,
+        "held": [
+          455,
+          455,
+          455
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_lfmetacarpal",
+          "C_lfproximal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 1.8161,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.581,
+        "peak_joint_speed": 26.4622
+      },
+      {
+        "row": 2,
+        "points": 620,
+        "held": [
+          620,
+          620,
+          620
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_palm0",
+          "C_thdistal",
+          "C_wrist"
+        ],
+        "max_penetration_mm": 10.1854,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 6.7166,
+        "peak_joint_speed": 26.8831
+      },
+      {
+        "row": 3,
+        "points": 405,
+        "held": [
+          405,
+          405,
+          405
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_mfdistal",
+          "C_palm0",
+          "C_rfdistal"
+        ],
+        "max_penetration_mm": 4.9706,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.6095,
+        "peak_joint_speed": 20.8811
+      },
+      {
+        "row": 4,
+        "points": 497,
+        "held": [
+          497,
+          497,
+          497
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_lfproximal",
+          "C_mfproximal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 3.6288,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5805,
+        "peak_joint_speed": 21.0249
+      },
+      {
+        "row": 5,
+        "points": 525,
+        "held": [
+          525,
+          525,
+          525
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_mfdistal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 3.6042,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5736,
+        "peak_joint_speed": 22.0492
+      },
+      {
+        "row": 6,
+        "points": 515,
+        "held": [
+          515,
+          515,
+          515
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_mfdistal",
+          "C_mfproximal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 1.7367,
+        "last50_max_mm": 0.2607,
+        "peak_actuator_force": 7.571,
+        "peak_joint_speed": 21.0392
+      },
+      {
+        "row": 7,
+        "points": 412,
+        "held": [
+          412,
+          412,
+          412
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_lfproximal",
+          "C_mfproximal"
+        ],
+        "max_penetration_mm": 10.0523,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 12.7431,
+        "peak_joint_speed": 22.3365
+      },
+      {
+        "row": 8,
+        "points": 713,
+        "held": [
+          713,
+          713,
+          713
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_lfdistal",
+          "C_lfmetacarpal",
+          "C_lfproximal"
+        ],
+        "max_penetration_mm": 6.1257,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.59,
+        "peak_joint_speed": 24.9459
+      },
+      {
+        "row": 9,
+        "points": 639,
+        "held": [
+          639,
+          639,
+          639
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_mfproximal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 3.5911,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5805,
+        "peak_joint_speed": 21.0254
+      },
+      {
+        "row": 10,
+        "points": 499,
+        "held": [
+          499,
+          499,
+          499
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_ffdistal",
+          "C_lfmiddle",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 5.1373,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.6041,
+        "peak_joint_speed": 26.9429
+      },
+      {
+        "row": 11,
+        "points": 568,
+        "held": [
+          568,
+          568,
+          568
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_ffproximal",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 7.0907,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5931,
+        "peak_joint_speed": 21.0987
+      },
+      {
+        "row": 12,
+        "points": 476,
+        "held": [
+          476,
+          476,
+          476
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_lfmetacarpal",
+          "C_mfproximal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 4.8835,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.6012,
+        "peak_joint_speed": 22.4306
+      },
+      {
+        "row": 13,
+        "points": 614,
+        "held": [
+          614,
+          614,
+          614
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_ffproximal",
+          "C_mfdistal",
+          "C_palm0",
+          "C_palm1"
+        ],
+        "max_penetration_mm": 7.7696,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5805,
+        "peak_joint_speed": 21.16
+      },
+      {
+        "row": 14,
+        "points": 533,
+        "held": [
+          533,
+          533,
+          533
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 1,
+        "geoms": [
+          "C_mfdistal",
+          "C_palm0",
+          "C_palm1"
+        ],
+        "max_penetration_mm": 4.6524,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5664,
+        "peak_joint_speed": 21.0895
+      },
+      {
+        "row": 15,
+        "points": 333,
+        "held": [
+          333,
+          333,
+          333
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_ffproximal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 3.8599,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5767,
+        "peak_joint_speed": 22.2053
+      },
+      {
+        "row": 16,
+        "points": 442,
+        "held": [
+          442,
+          442,
+          442
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_lfproximal",
+          "C_palm0",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 4.8752,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5805,
+        "peak_joint_speed": 21.1624
+      },
+      {
+        "row": 17,
+        "points": 633,
+        "held": [
+          633,
+          633,
+          633
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_lfmetacarpal",
+          "C_lfproximal",
+          "C_thmiddle"
+        ],
+        "max_penetration_mm": 6.1954,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5733,
+        "peak_joint_speed": 21.0899
+      },
+      {
+        "row": 18,
+        "points": 408,
+        "held": [
+          408,
+          408,
+          408
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 4,
+        "geoms": [
+          "C_lfproximal",
+          "C_palm0",
+          "C_thdistal",
+          "C_thmiddle"
+        ],
+        "max_penetration_mm": 3.9385,
+        "last50_max_mm": 0.3484,
+        "peak_actuator_force": 7.6086,
+        "peak_joint_speed": 25.766
+      },
+      {
+        "row": 19,
+        "points": 433,
+        "held": [
+          433,
+          433,
+          433
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_ffproximal",
+          "C_palm0",
+          "C_rfdistal"
+        ],
+        "max_penetration_mm": 6.3074,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5856,
+        "peak_joint_speed": 21.6612
+      }
+    ],
+    "n": 20,
+    "grid": 10201,
+    "held": [
+      10201,
+      10201,
+      10201
+    ],
+    "min_contacts": 1,
+    "min_frames": 50,
+    "max_penetration_mm": 10.1854,
+    "last50_max_mm": 0.3484,
+    "peak_joint_speed": 26.9429
+  },
+  "shield": {
+    "rows": [
+      {
+        "row": 0,
+        "points": 417,
+        "held": [
+          417,
+          417,
+          417
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 5,
+        "geoms": [
+          "C_ffproximal",
+          "C_mfdistal",
+          "C_mfproximal",
+          "C_palm0",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 7.947,
+        "last50_max_mm": 1.5238,
+        "peak_actuator_force": 7.5745,
+        "peak_joint_speed": 21.0923
+      },
+      {
+        "row": 1,
+        "points": 362,
+        "held": [
+          362,
+          362,
+          362
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 4,
+        "geoms": [
+          "C_mfdistal",
+          "C_thdistal",
+          "C_thmiddle",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 5.5057,
+        "last50_max_mm": 0.5722,
+        "peak_actuator_force": 7.6018,
+        "peak_joint_speed": 23.6322
+      },
+      {
+        "row": 2,
+        "points": 422,
+        "held": [
+          422,
+          422,
+          422
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_lfmiddle",
+          "C_mfdistal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 4.696,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.594,
+        "peak_joint_speed": 21.2887
+      },
+      {
+        "row": 3,
+        "points": 767,
+        "held": [
+          767,
+          767,
+          767
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_mfdistal",
+          "C_mfmiddle",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 4.9854,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5875,
+        "peak_joint_speed": 24.0665
+      },
+      {
+        "row": 4,
+        "points": 412,
+        "held": [
+          412,
+          412,
+          412
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_ffdistal",
+          "C_palm0",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 8.9784,
+        "last50_max_mm": 0.816,
+        "peak_actuator_force": 7.5991,
+        "peak_joint_speed": 25.5252
+      },
+      {
+        "row": 5,
+        "points": 437,
+        "held": [
+          437,
+          437,
+          437
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_lfproximal",
+          "C_mfmiddle",
+          "C_palm1"
+        ],
+        "max_penetration_mm": 3.9572,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5551,
+        "peak_joint_speed": 21.9517
+      },
+      {
+        "row": 6,
+        "points": 348,
+        "held": [
+          348,
+          348,
+          348
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_lfdistal",
+          "C_palm0",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 4.6677,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.6086,
+        "peak_joint_speed": 25.8717
+      },
+      {
+        "row": 7,
+        "points": 523,
+        "held": [
+          523,
+          523,
+          523
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_lfproximal",
+          "C_palm0",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 7.5978,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5931,
+        "peak_joint_speed": 26.096
+      },
+      {
+        "row": 8,
+        "points": 402,
+        "held": [
+          402,
+          402,
+          402
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 4,
+        "geoms": [
+          "C_ffproximal",
+          "C_mfdistal",
+          "C_mfproximal",
+          "C_rfproximal"
+        ],
+        "max_penetration_mm": 13.5541,
+        "last50_max_mm": 2.5354,
+        "peak_actuator_force": 7.5976,
+        "peak_joint_speed": 25.4982
+      },
+      {
+        "row": 9,
+        "points": 347,
+        "held": [
+          347,
+          347,
+          347
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_ffdistal",
+          "C_ffmiddle",
+          "C_thdistal",
+          "C_thmiddle"
+        ],
+        "max_penetration_mm": 4.5017,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5767,
+        "peak_joint_speed": 21.0847
+      },
+      {
+        "row": 10,
+        "points": 121,
+        "held": [
+          121,
+          121,
+          121
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_palm0",
+          "C_rfproximal",
+          "C_thmiddle"
+        ],
+        "max_penetration_mm": 3.72,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 13.3771,
+        "peak_joint_speed": 25.4213
+      },
+      {
+        "row": 11,
+        "points": 439,
+        "held": [
+          439,
+          439,
+          439
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_lfproximal",
+          "C_palm1"
+        ],
+        "max_penetration_mm": 4.2664,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5815,
+        "peak_joint_speed": 21.0907
+      },
+      {
+        "row": 12,
+        "points": 380,
+        "held": [
+          380,
+          380,
+          380
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 4,
+        "geoms": [
+          "C_ffdistal",
+          "C_lfdistal",
+          "C_lfproximal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 6.0959,
+        "last50_max_mm": 0.1545,
+        "peak_actuator_force": 7.5933,
+        "peak_joint_speed": 26.9583
+      },
+      {
+        "row": 13,
+        "points": 183,
+        "held": [
+          183,
+          183,
+          183
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_lfmiddle",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 10.3772,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5935,
+        "peak_joint_speed": 25.742
+      },
+      {
+        "row": 14,
+        "points": 529,
+        "held": [
+          529,
+          529,
+          529
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_lfmetacarpal",
+          "C_lfproximal",
+          "C_mfdistal"
+        ],
+        "max_penetration_mm": 4.6855,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5652,
+        "peak_joint_speed": 21.1816
+      },
+      {
+        "row": 15,
+        "points": 158,
+        "held": [
+          158,
+          158,
+          158
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_lfmiddle",
+          "C_lfproximal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 6.9452,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.578,
+        "peak_joint_speed": 21.8816
+      },
+      {
+        "row": 16,
+        "points": 288,
+        "held": [
+          288,
+          288,
+          287
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 4,
+        "geoms": [
+          "C_ffmiddle",
+          "C_ffproximal",
+          "C_lfdistal",
+          "C_rfproximal"
+        ],
+        "max_penetration_mm": 10.5322,
+        "last50_max_mm": 1.787,
+        "peak_actuator_force": 7.5765,
+        "peak_joint_speed": 21.0821
+      },
+      {
+        "row": 17,
+        "points": 466,
+        "held": [
+          466,
+          466,
+          466
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_lfmetacarpal",
+          "C_lfproximal",
+          "C_mfdistal"
+        ],
+        "max_penetration_mm": 3.8944,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.574,
+        "peak_joint_speed": 26.3586
+      },
+      {
+        "row": 18,
+        "points": 245,
+        "held": [
+          245,
+          245,
+          245
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_lfproximal",
+          "C_palm0",
+          "C_rfdistal"
+        ],
+        "max_penetration_mm": 5.6617,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.6044,
+        "peak_joint_speed": 26.9197
+      },
+      {
+        "row": 19,
+        "points": 319,
+        "held": [
+          319,
+          319,
+          319
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_rfproximal",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 1.6179,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5965,
+        "peak_joint_speed": 20.7621
+      },
+      {
+        "row": 20,
+        "points": 636,
+        "held": [
+          636,
+          636,
+          636
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 4,
+        "geoms": [
+          "C_ffdistal",
+          "C_mfdistal",
+          "C_thdistal",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 5.3366,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.6086,
+        "peak_joint_speed": 21.1077
+      },
+      {
+        "row": 21,
+        "points": 293,
+        "held": [
+          293,
+          293,
+          293
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_lfproximal",
+          "C_mfproximal",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 4.141,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5705,
+        "peak_joint_speed": 21.1694
+      },
+      {
+        "row": 22,
+        "points": 441,
+        "held": [
+          441,
+          441,
+          441
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_lfdistal",
+          "C_lfmetacarpal",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 6.4979,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5617,
+        "peak_joint_speed": 22.9506
+      },
+      {
+        "row": 23,
+        "points": 483,
+        "held": [
+          483,
+          483,
+          483
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_ffproximal",
+          "C_lfmiddle",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 6.0635,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5996,
+        "peak_joint_speed": 21.6796
+      },
+      {
+        "row": 24,
+        "points": 409,
+        "held": [
+          409,
+          409,
+          409
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_mfdistal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 8.0395,
+        "last50_max_mm": 0.5227,
+        "peak_actuator_force": 7.5985,
+        "peak_joint_speed": 21.1
+      },
+      {
+        "row": 25,
+        "points": 374,
+        "held": [
+          374,
+          374,
+          374
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_lfmetacarpal",
+          "C_mfdistal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 5.6816,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5962,
+        "peak_joint_speed": 21.1812
+      }
+    ],
+    "n": 26,
+    "grid": 10201,
+    "held": [
+      10201,
+      10201,
+      10200
+    ],
+    "min_contacts": 2,
+    "min_frames": 50,
+    "max_penetration_mm": 13.5541,
+    "last50_max_mm": 2.5354,
+    "peak_joint_speed": 26.9583
+  },
+  "stable": {
+    "rows": [
+      {
+        "row": 0,
+        "points": 316,
+        "held": [
+          316,
+          316,
+          316
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_lfproximal",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 2.6962,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5942,
+        "peak_joint_speed": 16.336
+      },
+      {
+        "row": 1,
+        "points": 271,
+        "held": [
+          271,
+          271,
+          271
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_ffdistal",
+          "C_lfmetacarpal"
+        ],
+        "max_penetration_mm": 2.7847,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 4.8773,
+        "peak_joint_speed": 17.665
+      },
+      {
+        "row": 2,
+        "points": 191,
+        "held": [
+          191,
+          191,
+          191
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_ffproximal",
+          "C_palm0",
+          "C_thdistal"
+        ],
+        "max_penetration_mm": 3.6461,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.3756,
+        "peak_joint_speed": 21.114
+      },
+      {
+        "row": 3,
+        "points": 284,
+        "held": [
+          284,
+          284,
+          284
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_ffproximal",
+          "C_mfproximal"
+        ],
+        "max_penetration_mm": 2.7509,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5932,
+        "peak_joint_speed": 20.7501
+      },
+      {
+        "row": 4,
+        "points": 587,
+        "held": [
+          587,
+          587,
+          587
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 4,
+        "geoms": [
+          "C_ffproximal",
+          "C_lfdistal",
+          "C_mfproximal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 2.6407,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5914,
+        "peak_joint_speed": 15.0977
+      },
+      {
+        "row": 5,
+        "points": 210,
+        "held": [
+          210,
+          210,
+          210
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_mfdistal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 2.4166,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.3262,
+        "peak_joint_speed": 14.5003
+      },
+      {
+        "row": 6,
+        "points": 195,
+        "held": [
+          195,
+          195,
+          195
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_mfproximal",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 3.0979,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5928,
+        "peak_joint_speed": 16.7665
+      },
+      {
+        "row": 7,
+        "points": 110,
+        "held": [
+          110,
+          110,
+          110
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_mfproximal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 2.7808,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.2188,
+        "peak_joint_speed": 19.6482
+      },
+      {
+        "row": 8,
+        "points": 364,
+        "held": [
+          364,
+          364,
+          364
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_lfproximal",
+          "C_thmiddle"
+        ],
+        "max_penetration_mm": 2.7154,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.0574,
+        "peak_joint_speed": 18.2585
+      },
+      {
+        "row": 9,
+        "points": 460,
+        "held": [
+          460,
+          460,
+          460
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_ffproximal",
+          "C_lfdistal"
+        ],
+        "max_penetration_mm": 3.5306,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 6.7407,
+        "peak_joint_speed": 20.7413
+      },
+      {
+        "row": 10,
+        "points": 274,
+        "held": [
+          274,
+          274,
+          274
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_ffproximal",
+          "C_lfmiddle",
+          "C_mfproximal",
+          "C_rfdistal"
+        ],
+        "max_penetration_mm": 2.7328,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.2682,
+        "peak_joint_speed": 16.4358
+      },
+      {
+        "row": 11,
+        "points": 255,
+        "held": [
+          255,
+          255,
+          255
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_mfmiddle",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 3.2207,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5949,
+        "peak_joint_speed": 20.9174
+      },
+      {
+        "row": 12,
+        "points": 228,
+        "held": [
+          228,
+          228,
+          228
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_mfproximal",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 3.4792,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5912,
+        "peak_joint_speed": 19.8274
+      },
+      {
+        "row": 13,
+        "points": 205,
+        "held": [
+          205,
+          205,
+          205
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_mfproximal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 3.2024,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 6.7435,
+        "peak_joint_speed": 18.5526
+      },
+      {
+        "row": 14,
+        "points": 334,
+        "held": [
+          334,
+          334,
+          334
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_lfproximal",
+          "C_rfproximal",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 3.3534,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 6.5221,
+        "peak_joint_speed": 16.4101
+      },
+      {
+        "row": 15,
+        "points": 321,
+        "held": [
+          321,
+          321,
+          321
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_mfdistal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 2.512,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.593,
+        "peak_joint_speed": 17.0388
+      },
+      {
+        "row": 16,
+        "points": 237,
+        "held": [
+          237,
+          237,
+          237
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_mfdistal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 3.0216,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5931,
+        "peak_joint_speed": 12.9899
+      },
+      {
+        "row": 17,
+        "points": 245,
+        "held": [
+          245,
+          245,
+          245
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 4,
+        "geoms": [
+          "C_lfmetacarpal",
+          "C_lfproximal",
+          "C_mfproximal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 9.1888,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 6.6316,
+        "peak_joint_speed": 22.1135
+      },
+      {
+        "row": 18,
+        "points": 232,
+        "held": [
+          232,
+          232,
+          232
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_mfproximal",
+          "C_palm0",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 3.4576,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5927,
+        "peak_joint_speed": 20.4519
+      },
+      {
+        "row": 19,
+        "points": 298,
+        "held": [
+          298,
+          298,
+          298
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_lfdistal",
+          "C_mfproximal"
+        ],
+        "max_penetration_mm": 3.4158,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 6.7936,
+        "peak_joint_speed": 20.4091
+      },
+      {
+        "row": 20,
+        "points": 197,
+        "held": [
+          197,
+          197,
+          197
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_lfproximal",
+          "C_thmiddle"
+        ],
+        "max_penetration_mm": 2.8865,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 6.4781,
+        "peak_joint_speed": 20.2576
+      },
+      {
+        "row": 21,
+        "points": 218,
+        "held": [
+          218,
+          218,
+          218
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_lfproximal",
+          "C_mfmiddle",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 2.9876,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.4885,
+        "peak_joint_speed": 15.7434
+      },
+      {
+        "row": 22,
+        "points": 334,
+        "held": [
+          334,
+          334,
+          334
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_mfproximal",
+          "C_palm1"
+        ],
+        "max_penetration_mm": 2.5847,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5872,
+        "peak_joint_speed": 19.8137
+      },
+      {
+        "row": 23,
+        "points": 334,
+        "held": [
+          334,
+          334,
+          334
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_ffproximal",
+          "C_lfmiddle",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 5.1354,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 9.4043,
+        "peak_joint_speed": 20.6176
+      },
+      {
+        "row": 24,
+        "points": 248,
+        "held": [
+          248,
+          248,
+          248
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_ffproximal",
+          "C_mfproximal",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 2.385,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5924,
+        "peak_joint_speed": 15.5952
+      },
+      {
+        "row": 25,
+        "points": 353,
+        "held": [
+          353,
+          353,
+          353
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_ffproximal",
+          "C_mfproximal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 3.1269,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5915,
+        "peak_joint_speed": 15.5961
+      },
+      {
+        "row": 26,
+        "points": 241,
+        "held": [
+          241,
+          241,
+          241
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_lfproximal",
+          "C_mfproximal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 2.9994,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.323,
+        "peak_joint_speed": 16.2039
+      },
+      {
+        "row": 27,
+        "points": 223,
+        "held": [
+          223,
+          223,
+          223
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_ffdistal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 2.9913,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.1202,
+        "peak_joint_speed": 19.3639
+      },
+      {
+        "row": 28,
+        "points": 333,
+        "held": [
+          333,
+          333,
+          333
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 4,
+        "geoms": [
+          "C_lfdistal",
+          "C_mfdistal",
+          "C_mfproximal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 2.32,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5946,
+        "peak_joint_speed": 13.7344
+      },
+      {
+        "row": 29,
+        "points": 205,
+        "held": [
+          205,
+          205,
+          205
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_mfdistal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 2.8853,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.2212,
+        "peak_joint_speed": 13.8653
+      },
+      {
+        "row": 30,
+        "points": 241,
+        "held": [
+          241,
+          241,
+          241
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_ffproximal",
+          "C_mfproximal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 2.3299,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5377,
+        "peak_joint_speed": 18.8132
+      },
+      {
+        "row": 31,
+        "points": 179,
+        "held": [
+          179,
+          179,
+          179
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_ffproximal",
+          "C_lfdistal"
+        ],
+        "max_penetration_mm": 3.635,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 6.5822,
+        "peak_joint_speed": 20.2472
+      },
+      {
+        "row": 32,
+        "points": 229,
+        "held": [
+          229,
+          229,
+          229
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_mfproximal",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 3.6732,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5401,
+        "peak_joint_speed": 20.8068
+      },
+      {
+        "row": 33,
+        "points": 215,
+        "held": [
+          215,
+          215,
+          215
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_ffproximal",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 3.6896,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.3793,
+        "peak_joint_speed": 17.7615
+      },
+      {
+        "row": 34,
+        "points": 187,
+        "held": [
+          187,
+          187,
+          187
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_mfproximal",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 2.1734,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.059,
+        "peak_joint_speed": 14.3025
+      },
+      {
+        "row": 35,
+        "points": 169,
+        "held": [
+          169,
+          169,
+          169
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_lfmetacarpal",
+          "C_mfmiddle",
+          "C_thmiddle"
+        ],
+        "max_penetration_mm": 1.5799,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 5.4599,
+        "peak_joint_speed": 19.7063
+      },
+      {
+        "row": 36,
+        "points": 172,
+        "held": [
+          172,
+          172,
+          172
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_mfproximal",
+          "C_palm0",
+          "C_thmiddle"
+        ],
+        "max_penetration_mm": 3.1812,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5893,
+        "peak_joint_speed": 19.1662
+      },
+      {
+        "row": 37,
+        "points": 203,
+        "held": [
+          203,
+          203,
+          203
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_mfproximal",
+          "C_palm0",
+          "C_thproximal"
+        ],
+        "max_penetration_mm": 2.8939,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5916,
+        "peak_joint_speed": 18.6693
+      },
+      {
+        "row": 38,
+        "points": 167,
+        "held": [
+          167,
+          167,
+          167
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 2,
+        "geoms": [
+          "C_lfdistal",
+          "C_lfproximal"
+        ],
+        "max_penetration_mm": 3.7838,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.4804,
+        "peak_joint_speed": 19.7009
+      },
+      {
+        "row": 39,
+        "points": 127,
+        "held": [
+          127,
+          127,
+          127
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_ffdistal",
+          "C_mfproximal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 1.8565,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 5.1187,
+        "peak_joint_speed": 21.0775
+      },
+      {
+        "row": 40,
+        "points": 8,
+        "held": [
+          8,
+          8,
+          8
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_ffproximal",
+          "C_mfproximal",
+          "C_palm0"
+        ],
+        "max_penetration_mm": 2.9541,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 7.5921,
+        "peak_joint_speed": 15.5967
+      },
+      {
+        "row": 41,
+        "points": 1,
+        "held": [
+          1,
+          1,
+          1
+        ],
+        "frames_in_contact": 50,
+        "min_contact": 3,
+        "geoms": [
+          "C_ffmiddle",
+          "C_palm0",
+          "C_rfdistal"
+        ],
+        "max_penetration_mm": 4.0944,
+        "last50_max_mm": 0.0,
+        "peak_actuator_force": 9.7282,
+        "peak_joint_speed": 21.0552
+      }
+    ],
+    "n": 42,
+    "grid": 10201,
+    "held": [
+      10201,
+      10201,
+      10201
+    ],
+    "min_contacts": 2,
+    "min_frames": 50,
+    "max_penetration_mm": 9.1888,
+    "last50_max_mm": 0.0,
+    "peak_joint_speed": 22.1135
+  }
+}

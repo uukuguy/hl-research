@@ -1,0 +1,23 @@
+# Sources, changes and attribution
+
+This is an independent research project. References identify the work we studied. No endorsement by the authors or data providers is implied. The license notices below apply to the corresponding third-party components. They do not grant a blanket license to the entire collection.
+
+## Ideas and artwork
+
+- Jiayi Weng, [Learning Beyond Gradients](https://trinkle23897.github.io/learning-beyond-gradients/) and [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/). The [Unitree demonstration](https://github.com/unitreerobotics/unitree_dex5s_pen_spin) and Weng's [spinning experiment](https://github.com/Trinkle23897/beating-neural-nets/tree/main/unitree) are background for the [research question](docs/THESIS.md). We conduct our own experiments with a different robot model and task.
+- The series cover uses an AI-generated concept illustration of pen spinning. The episode 00 poster pairs an AI-generated illustration of the goal with three frames from one Adroit simulation. The lower strip, interactive replay, 16-second film and [trajectory graphic](showcase/assets/adroit/three-poses.png) use recorded simulator transforms rendered in Blender. The gold trace on the replay, film and trajectory graphic follows the projected top centre of the pen cap at each step. The arc on the illustration is decorative. The [binary star illustration](experiments/chirp/site/sky.js) and proposed episode drawings are explanatory artwork.
+- The GitHub mark links to the source repository. GitHub and its logo are trademarks of GitHub, Inc. See the [logo guidelines](https://github.com/logos).
+
+## Adroit and Atlas
+
+The Adroit Pen model is copyright Vikash Kumar, licensed under Apache 2.0. See the [model header](https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/main/gymnasium_robotics/envs/assets/adroit_hand/adroit_pen.xml), [asset notices](https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/main/gymnasium_robotics/envs/assets/LICENSE.md) and [environment](https://robotics.farama.org/envs/adroit_hand/adroit_pen/). We used Gymnasium Robotics 1.4.3 and [MuJoCo 4.2.0](https://github.com/google-deepmind/mujoco). We compiled the environment configuration to a MuJoCo binary model and changed the presentation, camera and materials. The offline file embeds the engine, the adapted ESM wrapper, and the corresponding third-party notices under “来源与第三方许可”. The [build script](experiments/atlas/site/build.py) collects these notices from the installed distributions.
+
+The [reproduction guide](experiments/atlas/REPRODUCE.md) lists the DAPG, Minari, MIT-BIH and M4 sources and the scope of each comparison. The archival scripts and numerical results include additional experiments beyond episode 00. Heartbeat tests are research examples only, with no clinical use.
+
+## CHIRP
+
+See [GWOSC attribution, transforms and acknowledgements](experiments/chirp/NOTICE.md) and the [Apache 2.0 license](experiments/chirp/LICENSE-MLGWSC.txt) for the MLGWSC-1 reference work. The neural weights are fetched separately by the optional research pipeline. Our offline lab includes eight sets of processed H1/L1 samples from the [Gravitational Wave Open Science Center](https://gwosc.org/acknowledgement/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). These were resampled, whitened and cropped. The synthetic signal and optional disturbance in the orbit sandbox are generated separately at runtime. The audio uses instrument data and synthesized signals.
+
+## Typography
+
+[Space Grotesk](showcase/assets/fonts/space-grotesk-LICENSE.txt), [Manrope](showcase/assets/fonts/manrope-LICENSE.txt) and [IBM Plex Mono](showcase/assets/fonts/plex-LICENSE.txt) are included with their SIL Open Font License 1.1 notices. Chinese text uses local system fonts.

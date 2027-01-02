@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>432 字节之后 · 启发式学习的三组实验</title>
+<style>
+@page {size:A4;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;font:15px/1.75 'Noto Sans CJK SC',sans-serif;color:#182e40;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+article{width:210mm;height:296.9mm;position:relative;break-after:page;padding:13.8mm 16mm 0;counter-increment:folio}
+article:last-child{break-after:auto}
+header,footer,.row,.strip,.twins,.trio,.fact{display:flex;align-items:center;justify-content:space-between}
+header,footer{font-size:12px;color:#536c7b;letter-spacing:.06em}
+header{padding-bottom:14px;border-bottom:1px solid #c4d1d5}
+header b{letter-spacing:.145em;font:700 14px 'DejaVu Sans',sans-serif;color:#102f40}
+header b:before{content:"";display:inline-block;width:6px;height:14px;background:#20b59f;transform:skewX(-21deg);margin:0 19px -1px 3px;box-shadow:9px 0 #20b59f}
+footer{position:absolute;bottom:10mm;left:16mm;right:16mm;border-top:1px solid #c4d1d5;padding-top:12px;font-size:11.5px}
+footer:after{content:"0" counter(folio) "   /   06";font:12px 'DejaVu Sans Mono'}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:46px;line-height:1.3;letter-spacing:-.025em;color:#effbff}
+h2{font-size:31px;line-height:1.4;letter-spacing:-.02em;color:#132e42}
+h3{font-size:18px;line-height:1.4;margin:25px 0 10px}
+p{margin:10px 0 0}
+.lead{font-size:17px;line-height:1.72;color:#3c5567;margin:14px 0 20px}
+.kicker{font:bold 12px 'DejaVu Sans Mono';letter-spacing:.125em;color:#007d70;margin:32px 0 13px}
+.accent{color:#007d70}
+.note{color:#536c7b;font-size:13px;line-height:1.7}
+.box{border-left:3px solid #12a88d;background:#eaf6f3;padding:16px 19px;margin-top:22px;line-height:1.7}
+.box p{margin-top:4px}
+table{border-collapse:collapse;width:100%;margin:14px 0 9px;font-size:14px;font-variant-numeric:tabular-nums}
+td,th{padding:9px 10px;text-align:right;border-bottom:1px solid #d6e0e4;white-space:nowrap}
+th{font-size:13px;color:#526979;background:#eff3f5}
+tr.best{background:#dff5ef;color:#096557;font-weight:700}
+td:first-child,th:first-child{text-align:left}
+code,.num,.row strong{font-family:'DejaVu Sans Mono',monospace}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.65 'DejaVu Sans Mono';padding:13px 17px;background:#102234;color:#aef0e3;border-radius:7px;margin:12px 0}
+.row{font-size:14px;margin:13px 0;gap:14px}
+.row span{width:132px}
+.row div{background:#e2e9ed;flex:1}
+.row b{display:block;height:12px}
+.row strong{font-size:14px}
+.trio,.twins,.strip,.fact{gap:12px;align-items:stretch}
+.trio>*,.twins>*,.strip>*,.fact>*{flex:1;min-width:0}
+img{width:100%;display:block}
+figure{background:#15283c;border-radius:10px;overflow:hidden}
+figcaption{font-size:13px;letter-spacing:.035em;padding:8px 14px 13px;color:#c2d3e3}
+.trio{gap:5px;margin-top:21px}
+.trio figcaption{font-size:12px;padding-top:6px}
+.fact{gap:26px}
+.fact>div{padding-top:14px}
+.fact b,.strip strong{font-size:24px;display:block;line-height:1.5;color:#007d70}
+.strip {margin-top:22px}
+.strip>div{background:#f0f4f6;padding:13px 16px;font-size:13px;color:#44606f}
+.cover{background:#0c1826;color:#bed0e0}
+.cover header,.cover footer{border-color:#395063;color:#9bb4c6}
+.cover header b,.cover h3{color:white}
+.cover .kicker{color:#6ce1cb;margin-top:42px}
+.cover .lead{color:#bfcee0;font-size:18px;margin:18px 0 0}
+.cover .hero{height:345px;margin:14px 0 12px;border-radius:14px;background:radial-gradient(ellipse at 58% 46%,#2c4a66,#14263a 70%);position:relative;overflow:hidden}
+.hero img{width:610px;height:381px;position:absolute;left:0;top:-20px}
+.hero span{position:absolute;right:21px;bottom:12px;color:#a4c2d7;font-size:12px}
+.cover .strip>div{background:transparent;padding:0;color:#c3d3e0}
+.cover .strip strong{color:#79ead0;font:700 27px/1.7 'DejaVu Sans'}
+.cover p:last-child{font-size:14px}
+.cover .bottom{padding-top:19px;border-top:1px solid #2b4151;margin-top:30px}
+article:nth-of-type(2), article:nth-of-type(6){font-size:14.4px;line-height:1.66}
+article:nth-of-type(2) td,article:nth-of-type(2) th{padding-block:5px}
+article:nth-of-type(2) h3,article:nth-of-type(6) h3{margin-top:19px}
+article:nth-of-type(2) .fact b {font-size:22px}
+article:nth-of-type(2) .fact {gap:18px}
+article:nth-of-type(3) td,article:nth-of-type(3) th,article:nth-of-type(6) td,article:nth-of-type(6) th{padding-block:7px}
+article:nth-of-type(5) h3{margin-top:33px}
+article:nth-of-type(5) .box{margin-top:36px}
+</style>
+</head>
+<body>
+<article class="cover">
+<header><b>HL RESEARCH</b> 独立研究简报　·　2027.01.01</header>
+<main>
+<div class="kicker">HEURISTIC LEARNING　 /　 00　 指间定向</div>
+<h1>432 字节之后<br>程序能留下多少智能？</h1>
+<p class="lead">让大模型在研发时寻找解法，再移走模型、训练数据和 GPU。<br>我们用灵巧手、心搏定位和时间序列预测检验留下来的代码。</p>
+<div class="hero">@@END@@<span>原生 MuJoCo 仿真　·　开发样例 81591</span></div>
+<div class="strip"><div><strong>1,024 / 1,024</strong>固定初态，极简版定向通过</div><div><strong>61 / 256</strong>起点平移 2 毫米后通过</div><div><strong>44,032</strong>三轮配对实验总运行局数</div></div>
+<div class="bottom"><h3 style="margin-top:0">失败让我们看见了究竟学到什么</h3>
+<p>只读目标方向和时间，就能执行一套很小的动作库。起点换了，先读一次位置能改善选择。连续换向时，末段再读实际笔姿，能挽回一部分失败。七个发布程序全部在断网 CPU 环境完成测试。</p></div>
+</main>
+<footer>仿真定向与换向实验　/　无视觉输入，未在真实机器人上验证</footer>
+</article>
+
+<article>
+<header><b>HL RESEARCH</b> 灵巧手　/　动作表示</header>
+<main>
+<div class="kicker">01　/　REPRESENTATION</div>
+<h2>20 组手势，覆盖连续的目标方向</h2>
+<p class="lead">固定初始抓姿。只要一组动作能把笔稳在一小片方向内，就能把相邻目标交给它。搜索的任务变成找到能共同覆盖整个目标范围的动作。</p>
+<div class="trio"><figure>@@INITIAL@@<figcaption>0.00 秒　初始笔姿</figcaption></figure><figure>@@FLICK@@<figcaption>0.13 秒　第二段指令</figcaption></figure><figure>@@END@@<figcaption>1.60 秒　保持目标方向</figcaption></figure></div>
+<div class="fact"><div><b>20 × 12 = 240 B</b>每组用 3 字节记方向，另用 3 组各 24 位的掩码控制电机。每路只选 +1 或 −1。</div><div><b>240 + 192 = 432 B</b>加上选取动作的指令和 WebAssembly 模块结构。运行时按距离选一组，按时钟切换。</div></div>
+<h3>第一轮　每格为通过局数</h3>
+@@A@@
+<p class="note">标准环境 AdroitHandPen-v2 每局 200 步。最后 50 步全部满足夹角小于约 18.2°、笔心误差小于 7.5 厘米才算通过。三种压力条件依次为独立电机偏差 ±0.01、初态平移 2 毫米、质量和转动惯量变化 ±10%。</p>
+<div class="box"><b>随机二值动作也是强对照</b><p>同样试验 7,080 次，随机二值方案经编译已过 999/1,024，定向进化多过 25 局。极简版另做压缩。不能把表示本身带来的收益全归给搜索。</p></div>
+</main>
+<footer>第一轮共 20 种方法、66 个条件组合　/　网络与程序训练预算不同</footer>
+</article>
+
+<article>
+<header><b>HL RESEARCH</b> 灵巧手　/　泛化</header>
+<main>
+<div class="kicker">02　/　GENERALIZATION</div>
+<h2>起点差两毫米，程序应该多读什么？</h2>
+<p class="lead">原稳健版按目标方向做决定。新程序保留 88 个动作在 47 种物理条件下的表现。启动时再读一次笔心的水平偏移，优先选择在附近起点也可靠的动作。</p>
+<h3>相同的 384 个新目标，沿随机水平方向平移 2 毫米</h3>
+@@B@@
+<div class="fact"><div><b>+71 局</b>换动作库和排序方法，仍遮住起点偏移。这一步同时增加了开发试演与存储预算。</div><div><b>再多 32 局</b>只恢复起点观测，救回 36 局、损失 4 局。净增 8.33 个百分点，95% 区间为 5.21 至 11.46。</div></div>
+<h3>第二轮　每格分母均为 384</h3>
+@@C@@
+<p class="note">组合 A 同时施加三种压力。组合 B 另取目标，位移半径在 0 至 3 毫米之间均匀随机，质量与惯量倍数在 0.85 至 1.15 之间均匀随机，并加入电机偏差。实际质量和偏差值对程序不可见。</p>
+<div class="box"><b>稳定性也有价格</b><p>原稳健版为 4,091 字节，起点感知版为 24,631 字节。为适应这些变化，又做了 22,296 次开发试演。执行时只在起步选一次，不会在线试错。</p></div>
+</main>
+<footer>第二轮共 13,824 局　/　同一组内按目标与扰动逐局配对</footer>
+</article>
+
+<article>
+<header><b>HL RESEARCH</b> 灵巧手　/　闭环反馈</header>
+<main>
+<div class="kicker">03　/　FEEDBACK</div>
+<h2>只在末段调整手腕，能救回多少局？</h2>
+<p class="lead">一局连续给三个方向，相邻相差 35° 至 65°，每 1.5 秒切换，手和笔不复位。目标到切换时才揭示。考核三段各自末 20 步，全部合格才算完成。</p>
+<div class="twins"><figure>@@OPEN@@<figcaption>原动作树　·　末帧 25.2°　·　未通过</figcaption></figure><figure>@@CLOSED@@<figcaption>加腕部纠偏　·　末帧 15.8°　·　通过</figcaption></figure></div>
+<p class="note">同一开发样例 63315 的第三段。两版直到第 385 步发出命令前都相同。新程序从第三段第 85 步起，每 50 毫秒看一次笔姿和笔心，给原动作叠加有界腕部校正。</p>
+<h3>第三轮　从第一步重新积分物理环境</h3>
+@@D@@
+<p>有外力时，后两段各随机施加一次水平推力，持续 40 毫秒。1.5 N 组中，加纠偏后多过 63 局。配对净增的 95% 区间为 9.38 至 15.23 个百分点。更强推力组另取了种子。</p>
+<div class="box"><b>纠偏只解决了一部分问题</b><p>整棵树沿用原来的 4,814 个节点。增加 1,667 字节后，1.5 N 组仍有 216 局失败。程序只学了三段换向，不能由此推断持续转笔能力。</p></div>
+</main>
+<footer>第三轮共 1,280 对，2,560 局　/　推力方向和时刻不输入控制器</footer>
+</article>
+
+<article>
+<header><b>HL RESEARCH</b> 算力　/　部署</header>
+<main>
+<div class="kicker">04　/　COMPUTE</div>
+<h2>GPU 搜索，CPU 执行</h2>
+<p class="lead">A100 探索了一条单独的路线。程序每步根据传感量估计误差并修正动作。极简版、起点感知版和动作树则从 CPU 仿真中学得。</p>
+<div class="strip"><div><strong>1,536</strong>并行物理世界</div><div><strong>21,504</strong>GPU 搜索与复选局数</div><div><strong>3,510 B</strong>反馈版完整 Wasm 文件</div></div>
+<h3>为什么还要回到原生物理引擎复选？</h3>
+<p>先用 499,206 个公开示范动作拟合四套线性执行器映射，再在 A100 搜索误差积分、阻尼等控制参数。复选阶段的 16 个候选里，GPU 排第一的方案在 CPU 排第四。换了一批开发目标，用 CPU 独立选择最终程序。</p>
+<p>反馈版在标准定向上通过 634/1,024，加力换向通过 20/256。它比未调参的饱和映射多过 34 和 12 局，仍明显落后于为相应任务设计的动作库或动作树。</p>
+<h3>把模型拿走以后，还需要什么？</h3>
+<p>解压 CPU 运行包。用 Node.js 18 或更新版运行，无需 npm 安装。也可以从独立 C99 源文件编译。</p>
+<pre>node run.mjs
+node run.mjs hl_feedback.wasm --stream &lt; hl_feedback.txt</pre>
+<p>前者输出 24 路动作。后者重放 450 帧传感数据。要换目标并查看结果，打开配套 HTML，物理引擎会在本机重算整局。432 字节仅计控制器文件，另需宿主、输入输出和运行内存。</p>
+<div class="box"><b>七个模块零导入，断网的 C 进程也能运行</b><p>C 与 Node 版在 51,600 项输出上完全一致。不同物理引擎的积分误差仍可能改变判定。有一局控制指令完全相同，两个引擎的笔心轨迹最大相差 4.47 厘米。正式成绩均用原生引擎。</p></div>
+</main>
+<footer>硬件为 NVIDIA A100-SXM4-40GB 与 AMD EPYC 9V74　/　所有部署版本均无模型服务</footer>
+</article>
+
+<article>
+<header><b>HL RESEARCH</b> 跨域　/　两项真实数据检验</header>
+<main>
+<div class="kicker">05　/　BEYOND ROBOTICS</div>
+<h2>换一个任务，留下来的代码是什么？</h2>
+<h3>心搏定位　<span class="accent">三个条件，配合滤波与找峰</span></h3>
+<p>用 MIT-BIH 的 21 条双导联记录学习。七折选择判别树，消去重复分支，剩下峰突出度、跨通道支持和相邻强峰距离三个条件。普通留出集有 23 条记录、51,675 个标注心搏。</p>
+@@E@@
+<p class="note">表中为 F1。宽容差下命中 51,398，误报 55，漏报 277。起搏组四条记录在严口径下明显失效。完整源码 2,969 字节，依赖 NumPy 和 SciPy。使用未来窗口，不能用于实时监护或临床诊断。</p>
+<h3>时间序列　<span class="accent">为不同频率生成方法组合</span></h3>
+<p>在 M4 训练段滚动截断，从 59 种预测方法中为每种频率选 16 项。先冻结全部 10 万条序列的 1,277,717 个预测值，再读取测试段。综合误差 OWA 越小越好。</p>
+@@F@@
+<p class="note">96 字节为方法索引，完整 Python 源码 10,028 字节，依赖 NumPy。日频组 OWA 为 1.0012，略输 Naive2。公开竞赛的回顾性测试不代表新机构数据上的表现。</p>
+<div class="box"><b>仍需验证的是“如何学”的迁移</b><p>这些程序证明了特定能力可以离线交付。选择何时改表示、补观测、加反馈，仍由研发者主导。下一步应在陌生条件和相同预算下，让程序自己做这项选择。</p></div>
+</main>
+<footer>数据源、分组、逐局记录及复现步骤见配套研究包　/　HL Research</footer>
+</article>
+</body>
+</html>

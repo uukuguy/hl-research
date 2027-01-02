@@ -1,0 +1,69 @@
+<section class="tab" id="orbit" aria-label="双星交互实验">
+  <div class="o-head">
+   <div><div class="eyebrow"><i></i> 01　/　CHIRP　·　双黑洞合并</div>
+   <h1>听见黑洞</h1></div>
+   <p>拖动一颗黑洞，让它们合并。把这声短促的啁啾放进真实的引力波探测器噪声里，程序还能找到它吗？</p>
+  </div>
+  <div class="o-grid">
+   <div class="o-stage">
+    <div class="o-lens">
+      <canvas id="pair" role="img" aria-label="双黑洞示意。拖动改变起始距离和角度，也可使用旁边的滑杆调节。"></canvas>
+      <div class="o-stat"><b id="orbitHz"></b><span id="orbitState"></span></div>
+      <div class="o-mode">轨道示意　/　慢放</div>
+      <div class="o-drag" id="orbitTip">↔　拖动黑洞，改变初始轨道</div>
+    </div>
+    <div class="o-play">
+     <button id="merge" type="button">▶　让它们合并</button>
+     <button id="orbitStart" aria-label="回到起点" title="回到起点">↶</button>
+     <input type="range" min="0" max="1000" value="0" id="orbitTime" aria-label="拖动查看合并过程">
+     <button id="chirpAudio" type="button">▶　试听信号</button>
+    </div>
+    <div class="o-read"><div><span>总质量</span><b id="orbitMass"></b></div><div><span>初始距离</span><b id="orbitKm"></b></div><div><span>到轨道末端</span><b id="orbitSec"></b></div><div><span>啁啾频率</span><b id="orbitBand"></b></div></div>
+   </div>
+   <div id="o-result" role="status">
+    <div class="o-status-title"><span id="orbitMachine">本机 Wasm</span><span id="orbitLatency" title="本机本次检测用时"></span></div>
+    <strong id="orbitVerdict"></strong>
+    <div class="o-break"><span>峰值 / 报警线</span><b id="orbitScore"></b></div>
+    <div class="o-break"><span>程序峰时 / 注入</span><b id="orbitMoment"></b></div>
+    <p id="orbitWhy"></p>
+   </div>
+   <div class="o-settings">
+    <div class="o-title">改变条件 <button id="orbitClear">恢复默认</button></div>
+    <div class="o-controls">
+     <label><span>质量 A <output for="oa"></output></span><input id="oa" type="range" min="12" max="55" step="1" value="36"></label>
+     <label><span>质量 B <output for="ob"></output></span><input id="ob" type="range" min="10" max="50" step="1" value="24"></label>
+     <label><span>初始间距 <output for="or"></output></span><input id="or" type="range" min="8" max="16" step=".1" value="13"></label>
+     <label><span>起始角 <output for="oangle"></output></span><input id="oangle" type="range" min="-180" max="180" step=".1" value="-23.5"></label>
+     <label><span>注入强度 <output for="ostrength"></output></span><input id="ostrength" type="range" min="0" max="84" step="1" value="19"></label>
+     <label><span>双站时差 <output for="odelay"></output></span><input id="odelay" type="range" min="-9" max="9" step="1" value="6"></label>
+    </div>
+    <label class="o-noise"><span>真实背景</span><select id="onoise"></select></label>
+    <div class="o-switch"><button id="oGlitch" aria-pressed="false">单站尖峰</button><button id="oJoint" aria-pressed="false">双站保护</button></div>
+   </div>
+   <div class="o-track">
+    <div class="o-line"><b>检测器看见的 8 秒</b><span>双站背景 + 模拟注入</span></div>
+    <canvas id="orbitScope" aria-label="两路混合信号和检测得分。拖动改变注入时刻。"></canvas>
+    <div class="o-position"><label for="oat">注入时刻 <output for="oat"></output></label><input id="oat" type="range" value="4.8" min="1.2" max="7.25" step=".01"><button id="mixAudio">▶ 听混合</button></div>
+   </div>
+  </div>
+  <div class="o-test">
+   <div class="o-explain"><span class="eyebrow">COUNTEREXAMPLE　/　反例</span>
+    <h2>更响，就更容易听见吗？</h2>
+    <p>保持同一轨道和背景，把强度从 19 提高到 55。程序把强信号当作尖峰屏蔽了。再试试「双站保护」能否救回这次报警。</p>
+    <div class="o-buttons"><button data-preset="weak">强度 4</button><button data-preset="start">强度 19</button><button data-preset="loud">强度 55</button><button data-preset="safe">双站保护</button></div>
+   </div>
+   <div class="o-sweep">
+    <div class="o-line"><button id="sweepGo">扫描 43 档强度</button><span id="sweepInfo" role="status">每一档都重新运行检测器</span></div>
+    <canvas id="sweepPlot" aria-label="从零到八十四的强度扫描，点击柱子可选择一档"></canvas>
+    <div class="o-legend"><span>横轴为强度</span><b>正确报警</b><b>未过线</b><b>误报或错时</b></div>
+   </div>
+  </div>
+  <div class="o-note">
+   <details><summary>这场实验里的数据是怎么来的？</summary>
+    <p>每次从观测档案取事件前的一对 8 秒背景。双星质量使用探测器参考系的太阳质量 M☉，起始距离以 GM/c² 为单位。按最低阶四极矩公式推进至 6 GM/c²，之后手工接一段指数衰减振荡。图中轨道旋转沿用计算相位，合并和余辉是示意，大小与时间均经过调整。没有做数值相对论求解。</p>
+    <p>模拟信号按设定时差、反相与固定振幅比加到白化后的 H1 和 L1。强度是双路模拟样本的二范数除以 32，无法据此推断天体距离。时刻以 H1 的轨道末端为准。声音直接把波形变成音频，试听时自动调整响度。混合声取 H1 的局部带通信号。</p>
+    <p>判断使用本机的原版第四代程序，得分严格高于旧观测期 O3b 的阈值才报警，误差不超过 200 毫秒才算正确。双站保护是看过一次真信号失误后写的修订，沿用第四版阈值，尚未独立定标。这些模拟实验均不计入 145 组实测。</p>
+   </details>
+   <button id="toArchive">转到真实观测档案　→</button>
+  </div>
+</section>

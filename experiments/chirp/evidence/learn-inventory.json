@@ -1,0 +1,1049 @@
+[
+  {
+    "id": "GW150914-v3",
+    "gps": 1126259462.4,
+    "source": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW150914/v3",
+    "mass2": 30.6,
+    "snr": 25.2,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW150914/v3/H-H1_GWOSC_4KHZ_R1-1126259447-32.hdf5",
+        "sha256": "af12798296f63c2ec6f6ed3db7ef815493f0d2b196789ba4bef475eb4edc7477",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW150914/v3/L-L1_GWOSC_4KHZ_R1-1126259447-32.hdf5",
+        "sha256": "5e77861a40724fbfb2f1adf5d16e5c0e66ce51e9fef87379f8d35dfa88e2445d",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1126259447
+  },
+  {
+    "id": "GW151012-v3",
+    "gps": 1128678900.4,
+    "source": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW151012/v3",
+    "mass2": 13.6,
+    "snr": 10.0,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW151012/v3/H-H1_GWOSC_4KHZ_R1-1128678885-32.hdf5",
+        "sha256": "bfeb11be0f149db80ce1691940b29bee24907f6196f1a0971e30d61469e877bf",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW151012/v3/L-L1_GWOSC_4KHZ_R1-1128678885-32.hdf5",
+        "sha256": "b24181aaf89e7d10f01601cc656fc6d5ee07057615c441a93f91d0f6c95c2ee6",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1128678885
+  },
+  {
+    "id": "GW151226-v2",
+    "gps": 1135136350.6,
+    "source": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW151226/v2",
+    "mass2": 7.7,
+    "snr": 13.1,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW151226/v2/H-H1_GWOSC_4KHZ_R1-1135136335-32.hdf5",
+        "sha256": "c6117286e6cc551de1f9d1f390a173be2bb73e7c49f62725bd672675df1c568a",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW151226/v2/L-L1_GWOSC_4KHZ_R1-1135136335-32.hdf5",
+        "sha256": "eb93dae89973ed67ebb9b72b9da86a2bd53fc1861ab50ecc413cc785e5556c57",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1135136335
+  },
+  {
+    "id": "GW170104-v2",
+    "gps": 1167559936.6,
+    "source": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170104/v2",
+    "mass2": 20.0,
+    "snr": 13.0,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170104/v2/H-H1_GWOSC_4KHZ_R1-1167559921-32.hdf5",
+        "sha256": "d8292fbcc3a60ab3eb8e34980d72bdae12b1857a09c7ae9c1b6d8d74c6485feb",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170104/v2/L-L1_GWOSC_4KHZ_R1-1167559921-32.hdf5",
+        "sha256": "ce5077aa5a1f3718b9ca39e48e9a697a3aaf10a86e9bb0d3adb0e59b389c0d0e",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1167559921
+  },
+  {
+    "id": "GW170608-v3",
+    "gps": 1180922494.5,
+    "source": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170608/v3",
+    "mass2": 7.6,
+    "snr": 15.4,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170608/v3/H-H1_GWOSC_4KHZ_R1-1180922479-32.hdf5",
+        "sha256": "eda15703dbd8c0c194f61bb3f6d9e0d8a659d921fb53b3482609d6985f70c70e",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170608/v3/L-L1_GWOSC_4KHZ_R1-1180922479-32.hdf5",
+        "sha256": "4022edf9f745a7a2bc64f8ee4f6513de6f7b8c5918ce169dd457dd3f6938ff16",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1180922479
+  },
+  {
+    "id": "GW170729-v1",
+    "gps": 1185389807.3,
+    "source": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170729/v1",
+    "mass2": 34.0,
+    "snr": 10.8,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170729/v1/H-H1_GWOSC_4KHZ_R1-1185389792-32.hdf5",
+        "sha256": "74408d62ae1fea122b225936b24b51b24c010fb0dd06e820298885b71c00c0ad",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170729/v1/L-L1_GWOSC_4KHZ_R1-1185389792-32.hdf5",
+        "sha256": "2161177d4783cfe87c83b1cfa1cee1072e2ddbac424224c9730d87df8663d0a9",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1185389792
+  },
+  {
+    "id": "GW170809-v1",
+    "gps": 1186302519.8,
+    "source": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170809/v1",
+    "mass2": 23.8,
+    "snr": 12.4,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170809/v1/H-H1_GWOSC_4KHZ_R1-1186302504-32.hdf5",
+        "sha256": "b2e57a2a17141494934480ed9080e93350056c44ac42c9410199b49806625671",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170809/v1/L-L1_GWOSC_4KHZ_R1-1186302504-32.hdf5",
+        "sha256": "7303c919ec20b2cd0016cfe121701740c780ea42ac2b2a6ace9fe7ae1e43b1a2",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1186302504
+  },
+  {
+    "id": "GW170814-v3",
+    "gps": 1186741861.5,
+    "source": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170814/v3",
+    "mass2": 25.2,
+    "snr": 17.2,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170814/v3/H-H1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
+        "sha256": "11a42b4295cdccbaabba314bcd7d1455ba85a18ab58ea7460f263177ae6c74aa",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170814/v3/L-L1_GWOSC_4KHZ_R1-1186741846-32.hdf5",
+        "sha256": "eb7131640e596d2cbc304867c6e3ed0adac1814355081afca658c71561c0c3af",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1186741846
+  },
+  {
+    "id": "GW170817-v3",
+    "gps": 1187008882.4,
+    "source": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170817/v3",
+    "mass2": 1.27,
+    "snr": 33.0,
+    "files": {},
+    "status": "mass cut"
+  },
+  {
+    "id": "GW170818-v1",
+    "gps": 1187058327.1,
+    "source": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170818/v1",
+    "mass2": 26.7,
+    "snr": 11.3,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170818/v1/H-H1_GWOSC_4KHZ_R1-1187058312-32.hdf5",
+        "sha256": "a353eed5d0b343342aa9c662cb7790028c711ffca1c93bbb74211575c5010676",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170818/v1/L-L1_GWOSC_4KHZ_R1-1187058312-32.hdf5",
+        "sha256": "bdc3036d47904cf77402f6de881797e31e7f00d8d61adf5847b1b9ea12d2737b",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1187058312
+  },
+  {
+    "id": "GW170823-v1",
+    "gps": 1187529256.5,
+    "source": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170823/v1",
+    "mass2": 29.0,
+    "snr": 11.5,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170823/v1/H-H1_GWOSC_4KHZ_R1-1187529241-32.hdf5",
+        "sha256": "d90d60c07dfb6888505a711f2057faa1c1efc8c434f1a7a552b679515aa8cd41",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW170823/v1/L-L1_GWOSC_4KHZ_R1-1187529241-32.hdf5",
+        "sha256": "8504aa110a489bbd3a2a7872a87c9aaf164c67e444a99c6720ec1ec8df890b80",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1187529241
+  },
+  {
+    "id": "GW190403_051519-v1",
+    "gps": 1238303737.2,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190403_051519/v1",
+    "mass2": 20.0,
+    "snr": 7.6,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190403_051519/v1/H-H1_GWOSC_4KHZ_R1-1238303722-32.hdf5",
+        "sha256": "a1191498a37e55992bcf01c3cd730abc1a49f0f4bb6636a459244119fce00974",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190403_051519/v1/L-L1_GWOSC_4KHZ_R1-1238303722-32.hdf5",
+        "sha256": "ddd0b8875dd41fcadbf7ff052dd803272dcee8b2a5e169af93d4158fde2ff195",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1238303722
+  },
+  {
+    "id": "GW190408_181802-v2",
+    "gps": 1238782700.2,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190408_181802/v2",
+    "mass2": 18.5,
+    "snr": 14.6,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190408_181802/v2/H-H1_GWOSC_4KHZ_R1-1238782685-32.hdf5",
+        "sha256": "1c649d4b13674c7ea725978145c2a6d3d4b4f7eff75f32f7c9ccbf291ee643b1",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190408_181802/v2/L-L1_GWOSC_4KHZ_R1-1238782685-32.hdf5",
+        "sha256": "4cd269ff529a26147bc2c3563c3c86e6ca090422e40c2529e9e370ef7785c4dd",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1238782685
+  },
+  {
+    "id": "GW190412_053044-v4",
+    "gps": 1239082262.1,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190412/v4",
+    "mass2": 9.0,
+    "snr": 19.8,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190412/v4/H-H1_GWOSC_4KHZ_R1-1239082247-32.hdf5",
+        "sha256": "60165f859450b7af969a27e5a1e413ef44d484af963d2fd1a9fca6bdb95b0066",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190412/v4/L-L1_GWOSC_4KHZ_R1-1239082247-32.hdf5",
+        "sha256": "1649c5fd8c05f9c134dbdb087cbbc1d913a9cc24eeac50c83ec219ad764990af",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1239082247
+  },
+  {
+    "id": "GW190413_052954-v2",
+    "gps": 1239168612.5,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190413_052954/v2",
+    "mass2": 24.2,
+    "snr": 9.0,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190413_052954/v2/H-H1_GWOSC_4KHZ_R1-1239168597-32.hdf5",
+        "sha256": "93f613b24630506ab49b4efc302b4f9d7a1560cb0fe354d47a757e5db59cc031",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190413_052954/v2/L-L1_GWOSC_4KHZ_R1-1239168597-32.hdf5",
+        "sha256": "9d7dcb7efe5a57d3f7436767bb0524203e1893a855315d6b1480e78cf11e12a4",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1239168597
+  },
+  {
+    "id": "GW190413_134308-v2",
+    "gps": 1239198206.7,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190413_134308/v2",
+    "mass2": 30.4,
+    "snr": 10.6,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190413_134308/v2/H-H1_GWOSC_4KHZ_R1-1239198191-32.hdf5",
+        "sha256": "7164f68127a45b99987b5a35cc6789a3349d2b9c6c7ce645b1ef4f16ee789e01",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190413_134308/v2/L-L1_GWOSC_4KHZ_R1-1239198191-32.hdf5",
+        "sha256": "f407225deef1ec75ed5f96f55bbc1b212db5da5fcd66c2634eb41778cea5ffc9",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1239198191
+  },
+  {
+    "id": "GW190421_213856-v2",
+    "gps": 1239917954.2,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190421_213856/v2",
+    "mass2": 32.0,
+    "snr": 10.7,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190421_213856/v2/H-H1_GWOSC_4KHZ_R1-1239917939-32.hdf5",
+        "sha256": "d810b3def76025b8e5aa169a093de97048e225b1a66c77cf46430038c35fe087",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190421_213856/v2/L-L1_GWOSC_4KHZ_R1-1239917939-32.hdf5",
+        "sha256": "877e1e697ecf0b0743189b68527fe3bcb08fbdf60928ad4b093c3cdd86a899d4",
+        "dq": 19
+      }
+    },
+    "status": "eligible",
+    "start": 1239917939
+  },
+  {
+    "id": "GW190425_081805-v3",
+    "gps": 1240215503.0,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190425/v3",
+    "mass2": 1.3,
+    "snr": 12.4,
+    "files": {},
+    "status": "mass cut"
+  },
+  {
+    "id": "GW190426_190642-v1",
+    "gps": 1240340820.6,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190426_190642/v1",
+    "mass2": 76.0,
+    "snr": 8.7,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190426_190642/v1/H-H1_GWOSC_4KHZ_R1-1240340805-32.hdf5",
+        "sha256": "6d76dffb968fd24bc84076ef2a3f651fc314d6a4387ac1d7cc09532716b4db10",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190426_190642/v1/L-L1_GWOSC_4KHZ_R1-1240340805-32.hdf5",
+        "sha256": "ce74658ba6708d2ae24562532b45758a4a58be899cb7a510539c19574df2758d",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1240340805
+  },
+  {
+    "id": "GW190503_185404-v2",
+    "gps": 1240944862.2,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190503_185404/v2",
+    "mass2": 28.3,
+    "snr": 12.2,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190503_185404/v2/H-H1_GWOSC_4KHZ_R1-1240944847-32.hdf5",
+        "sha256": "178f80bc8a40194d05b041278859d66214f48743e09ba7cf389b22cb8ad04123",
+        "dq": 31
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190503_185404/v2/L-L1_GWOSC_4KHZ_R1-1240944847-32.hdf5",
+        "sha256": "5ae95493604707b44fc66f4084ebd1bdcd3b17aebd8ce772c4c016b4712d6f91",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1240944847
+  },
+  {
+    "id": "GW190512_180714-v2",
+    "gps": 1241719652.4,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190512_180714/v2",
+    "mass2": 12.5,
+    "snr": 12.7,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190512_180714/v2/H-H1_GWOSC_4KHZ_R1-1241719637-32.hdf5",
+        "sha256": "61585c31e77f19cb5e593b3da940785495e1992ba0a2ff63b2cb785d25337d2b",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190512_180714/v2/L-L1_GWOSC_4KHZ_R1-1241719637-32.hdf5",
+        "sha256": "b06f53e99ecf4ed8e80f77c09f9267d9821ae158767d33037f50278188818315",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1241719637
+  },
+  {
+    "id": "GW190513_205428-v2",
+    "gps": 1241816086.7,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190513_205428/v2",
+    "mass2": 18.3,
+    "snr": 12.5,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190513_205428/v2/H-H1_GWOSC_4KHZ_R1-1241816071-32.hdf5",
+        "sha256": "36ea094522255ecd568bfc7426e0c14ee1fc764bc76706ae95ac8ad35e11524f",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190513_205428/v2/L-L1_GWOSC_4KHZ_R1-1241816071-32.hdf5",
+        "sha256": "8e2bc91baba31879f39e1b3427c36e18a5c9c15e4652264219ab41dcac08bba0",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1241816071
+  },
+  {
+    "id": "GW190514_065416-v2",
+    "gps": 1241852074.8,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190514_065416/v2",
+    "mass2": 28.4,
+    "snr": 8.0,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190514_065416/v2/H-H1_GWOSC_4KHZ_R1-1241852059-32.hdf5",
+        "sha256": "99191177dec02cd916ecc9671d19ec6724e63ebacea15ebf4616665cd40e90a5",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190514_065416/v2/L-L1_GWOSC_4KHZ_R1-1241852059-32.hdf5",
+        "sha256": "e7973ad56537e4c359dc811ccb7af03aefc64d4120aff8d7af30a87839f7ebcb",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1241852059
+  },
+  {
+    "id": "GW190517_055101-v2",
+    "gps": 1242107479.8,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190517_055101/v2",
+    "mass2": 24.0,
+    "snr": 10.8,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190517_055101/v2/H-H1_GWOSC_4KHZ_R1-1242107464-32.hdf5",
+        "sha256": "b9dde5cef807329fbd30ed7ba1f941e9b1d9dae0163a4c74fbf50943398a6079",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190517_055101/v2/L-L1_GWOSC_4KHZ_R1-1242107464-32.hdf5",
+        "sha256": "6294f4adf77040e237351e2e375c3ea87fb5f64a5b622bbae6635acee8809925",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1242107464
+  },
+  {
+    "id": "GW190519_153544-v2",
+    "gps": 1242315362.3,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190519_153544/v2",
+    "mass2": 40.8,
+    "snr": 15.9,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190519_153544/v2/H-H1_GWOSC_4KHZ_R1-1242315347-32.hdf5",
+        "sha256": "910c700e4ce885e9d21deaaeb0eb37e5f1b9afa0037cee381d5855272e56f38a",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190519_153544/v2/L-L1_GWOSC_4KHZ_R1-1242315347-32.hdf5",
+        "sha256": "31a4328369ce13679aaef5b14f13c676ef2dce19c6dd46a1cc5cf60b40b6d9c2",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1242315347
+  },
+  {
+    "id": "GW190521_030229-v4",
+    "gps": 1242442967.4,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190521/v4",
+    "mass2": 57.2,
+    "snr": 14.3,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190521/v4/H-H1_GWOSC_4KHZ_R1-1242442952-32.hdf5",
+        "sha256": "9a9f1ba5a7f24086da26398e4a5cd55a43ce95c94a9cb7f81e393f0a9bd68cec",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190521/v4/L-L1_GWOSC_4KHZ_R1-1242442952-32.hdf5",
+        "sha256": "4b4f7dd8464f0f852c8c63233782b59ee8ffa460e39b23e09d359f5127dae3e8",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1242442952
+  },
+  {
+    "id": "GW190521_074359-v2",
+    "gps": 1242459857.4,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190521_074359/v2",
+    "mass2": 33.4,
+    "snr": 25.9,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190521_074359/v2/H-H1_GWOSC_4KHZ_R1-1242459842-32.hdf5",
+        "sha256": "7d067c125710fb500d0910a808e9f05d5db0bc93a0a6d136a4fe13d57c8773a2",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190521_074359/v2/L-L1_GWOSC_4KHZ_R1-1242459842-32.hdf5",
+        "sha256": "223d85b89d47e2ce15006217a0b7fd4e780b4a111ff3f984b5676bb6e55a484a",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1242459842
+  },
+  {
+    "id": "GW190527_092055-v2",
+    "gps": 1242984073.7,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190527_092055/v2",
+    "mass2": 22.2,
+    "snr": 8.0,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190527_092055/v2/H-H1_GWOSC_4KHZ_R1-1242984058-32.hdf5",
+        "sha256": "9b1d610211b02aba8d084b0e01305d78cd0eb76a9251e5576c4e154fac79d494",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190527_092055/v2/L-L1_GWOSC_4KHZ_R1-1242984058-32.hdf5",
+        "sha256": "2ad89cc06aec70d01412387507d063a45f057e5e1788b036ae121d077ea4cd4d",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1242984058
+  },
+  {
+    "id": "GW190602_175927-v2",
+    "gps": 1243533585.0,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190602_175927/v2",
+    "mass2": 44.8,
+    "snr": 13.2,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190602_175927/v2/H-H1_GWOSC_4KHZ_R1-1243533569-32.hdf5",
+        "sha256": "e4c79c25a4d0057406908797ab45d8ed70a0674cc42ebf26ac48a741594dc983",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190602_175927/v2/L-L1_GWOSC_4KHZ_R1-1243533569-32.hdf5",
+        "sha256": "3de5d563b70a60d3f2dbb1f035bd41d73f26c64da0d77cd9df2cd9f10ee448b7",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1243533569
+  },
+  {
+    "id": "GW190620_030421-v2",
+    "gps": 1245035079.3,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190620_030421/v2",
+    "mass2": 35.0,
+    "snr": 12.1,
+    "files": {},
+    "status": "no pair"
+  },
+  {
+    "id": "GW190630_185205-v2",
+    "gps": 1245955943.1,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190630_185205/v2",
+    "mass2": 24.0,
+    "snr": 16.4,
+    "files": {},
+    "status": "no pair"
+  },
+  {
+    "id": "GW190701_203306-v2",
+    "gps": 1246048404.5,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190701_203306/v2",
+    "mass2": 40.5,
+    "snr": 11.2,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190701_203306/v2/H-H1_GWOSC_4KHZ_R1-1246048389-32.hdf5",
+        "sha256": "498886eab9d1d1b915d931b474c20631e125f0efa9ebb2f0324fca660c521010",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190701_203306/v2/L-L1_GWOSC_4KHZ_R1-1246048389-32.hdf5",
+        "sha256": "3df814aa2a469b36edefc62be1845642667005ee916909dae8fdf0fb9da9a05f",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1246048389
+  },
+  {
+    "id": "GW190706_222641-v2",
+    "gps": 1246487219.3,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190706_222641/v2",
+    "mass2": 39.4,
+    "snr": 13.4,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190706_222641/v2/H-H1_GWOSC_4KHZ_R1-1246487204-32.hdf5",
+        "sha256": "a0dc32e7e814b152dc8eed8bfee89761202b7da00f4597351e12def7198dda63",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190706_222641/v2/L-L1_GWOSC_4KHZ_R1-1246487204-32.hdf5",
+        "sha256": "7a8fd6f8b38cf570328260730c8f85da9a352486f2177719c36872d884780b48",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1246487204
+  },
+  {
+    "id": "GW190707_093326-v2",
+    "gps": 1246527224.1,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190707_093326/v2",
+    "mass2": 7.9,
+    "snr": 13.1,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190707_093326/v2/H-H1_GWOSC_4KHZ_R1-1246527209-32.hdf5",
+        "sha256": "a6789d97f90585b6712388244d0c376f6dd27f78050c90aa47528f4ef443fc3f",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190707_093326/v2/L-L1_GWOSC_4KHZ_R1-1246527209-32.hdf5",
+        "sha256": "1dccf268197fed08c892fde720d9709ad170165b1051c39a430320e1897040c9",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1246527209
+  },
+  {
+    "id": "GW190708_232457-v2",
+    "gps": 1246663515.3,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190708_232457/v2",
+    "mass2": 11.6,
+    "snr": 13.4,
+    "files": {},
+    "status": "no pair"
+  },
+  {
+    "id": "GW190719_215514-v2",
+    "gps": 1247608532.9,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190719_215514/v2",
+    "mass2": 19.9,
+    "snr": 7.9,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190719_215514/v2/H-H1_GWOSC_4KHZ_R1-1247608517-32.hdf5",
+        "sha256": "07de9c7f67a172729627472bfc0f2a6fbcdc22570b4006f7a44af18a9865d26d",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190719_215514/v2/L-L1_GWOSC_4KHZ_R1-1247608517-32.hdf5",
+        "sha256": "873bfd864911379e76d3600aa2e6c5837cdc6dad2ac90a27025949a5532409f2",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1247608517
+  },
+  {
+    "id": "GW190720_000836-v2",
+    "gps": 1247616534.7,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190720_000836/v2",
+    "mass2": 7.5,
+    "snr": 10.9,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190720_000836/v2/H-H1_GWOSC_4KHZ_R1-1247616519-32.hdf5",
+        "sha256": "d363e82d34a919a717aed9f771c26b437984f5f5e2664942a4b39e93a359a8b7",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190720_000836/v2/L-L1_GWOSC_4KHZ_R1-1247616519-32.hdf5",
+        "sha256": "3a96f715ccd9c0429b16a547952ce35a0b3d8e1e4db024f7fd55bc96bce0fecf",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1247616519
+  },
+  {
+    "id": "GW190725_174728-v1",
+    "gps": 1248112066.4,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190725_174728/v1",
+    "mass2": 6.3,
+    "snr": 9.1,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190725_174728/v1/H-H1_GWOSC_4KHZ_R1-1248112051-32.hdf5",
+        "sha256": "c00f7147eab235b3645a5d89753e6f2a985caba6f20b80290d425abaf449851d",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190725_174728/v1/L-L1_GWOSC_4KHZ_R1-1248112051-32.hdf5",
+        "sha256": "d09b4a1e362db0b16dde5caa985df5857556e4589f7be45e7b38f79be726a14b",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1248112051
+  },
+  {
+    "id": "GW190727_060333-v2",
+    "gps": 1248242631.9,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190727_060333/v2",
+    "mass2": 30.2,
+    "snr": 11.7,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190727_060333/v2/H-H1_GWOSC_4KHZ_R1-1248242616-32.hdf5",
+        "sha256": "472a2a94856af52b7a3645ded8e7d37f1c8077b1223b2a000a8b08b77fe66932",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190727_060333/v2/L-L1_GWOSC_4KHZ_R1-1248242616-32.hdf5",
+        "sha256": "94e61cdfd249ef334a93246cef543605c85088bfbd6265881b6c73a5a71e383e",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1248242616
+  },
+  {
+    "id": "GW190728_064510-v2",
+    "gps": 1248331528.5,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190728_064510/v2",
+    "mass2": 8.0,
+    "snr": 13.1,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190728_064510/v2/H-H1_GWOSC_4KHZ_R1-1248331513-32.hdf5",
+        "sha256": "200158acc7096afd2dced9a5511108128de6eefb1f0043d4a29d9e4f456f6baf",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190728_064510/v2/L-L1_GWOSC_4KHZ_R1-1248331513-32.hdf5",
+        "sha256": "3f003d6e73acaf6848c6ab5093519fd2ac62208d92152d95b7292b96718f17a6",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1248331513
+  },
+  {
+    "id": "GW190731_140936-v2",
+    "gps": 1248617394.6,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190731_140936/v2",
+    "mass2": 29.0,
+    "snr": 8.8,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190731_140936/v2/H-H1_GWOSC_4KHZ_R1-1248617379-32.hdf5",
+        "sha256": "e536be1a4ca2110224b135ba3bf8a6e1622d239f7ecd7c687b51e0372f5c5f41",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190731_140936/v2/L-L1_GWOSC_4KHZ_R1-1248617379-32.hdf5",
+        "sha256": "c9a6e434255bba845027cec4b7ec404d64548e1d0b805a21790dc27d6773a8f1",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1248617379
+  },
+  {
+    "id": "GW190803_022701-v2",
+    "gps": 1248834439.8,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190803_022701/v2",
+    "mass2": 27.6,
+    "snr": 9.3,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190803_022701/v2/H-H1_GWOSC_4KHZ_R1-1248834424-32.hdf5",
+        "sha256": "4745958511d54f7a874f970a52716993958825b0056c4f991272d83fb5615ff4",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190803_022701/v2/L-L1_GWOSC_4KHZ_R1-1248834424-32.hdf5",
+        "sha256": "e26c70c27899aa1c031ae9010119b65808ade14547dfd9852a67fd831239b2fe",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1248834424
+  },
+  {
+    "id": "GW190805_211137-v1",
+    "gps": 1249074715.3,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190805_211137/v1",
+    "mass2": 30.6,
+    "snr": 8.1,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190805_211137/v1/H-H1_GWOSC_4KHZ_R1-1249074700-32.hdf5",
+        "sha256": "eed1f69707247ca0765e916434c5ecbc5aaec519e2e44fc00e10ad2bf22c8c0c",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190805_211137/v1/L-L1_GWOSC_4KHZ_R1-1249074700-32.hdf5",
+        "sha256": "e508f5d3d3bcc9c7e11c16e7d86de4968be4336aad1c30e6fc05e1661f1922c8",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1249074700
+  },
+  {
+    "id": "GW190814_211039-v3",
+    "gps": 1249852257.0,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190814/v3",
+    "mass2": 2.6,
+    "snr": 25.3,
+    "files": {},
+    "status": "mass cut"
+  },
+  {
+    "id": "GW190828_063405-v2",
+    "gps": 1251009263.7,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190828_063405/v2",
+    "mass2": 25.8,
+    "snr": 16.5,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190828_063405/v2/H-H1_GWOSC_4KHZ_R1-1251009248-32.hdf5",
+        "sha256": "fbda5a1389bad97f1e13fb77ef36e192521012012e71748b17f7450edf75af6f",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190828_063405/v2/L-L1_GWOSC_4KHZ_R1-1251009248-32.hdf5",
+        "sha256": "7303cd43bb4c29c1829e2ae4d6528d12a37e5dc31354b71f068752e5fe76d128",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1251009248
+  },
+  {
+    "id": "GW190828_065509-v2",
+    "gps": 1251010527.8,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190828_065509/v2",
+    "mass2": 10.4,
+    "snr": 10.2,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190828_065509/v2/H-H1_GWOSC_4KHZ_R1-1251010512-32.hdf5",
+        "sha256": "19af42d49a5da5de2fe10ca9d52017ac59b3281b20ade204156450ea62f026b3",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190828_065509/v2/L-L1_GWOSC_4KHZ_R1-1251010512-32.hdf5",
+        "sha256": "1cef2b3b5c84a1d223e30573d72f4e5f65bf23b11b7f573840b2621c90f2a46a",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1251010512
+  },
+  {
+    "id": "GW190910_112807-v2",
+    "gps": 1252150105.3,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190910_112807/v2",
+    "mass2": 34.2,
+    "snr": 14.5,
+    "files": {},
+    "status": "no pair"
+  },
+  {
+    "id": "GW190915_235702-v2",
+    "gps": 1252627040.6,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190915_235702/v2",
+    "mass2": 24.5,
+    "snr": 13.1,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190915_235702/v2/H-H1_GWOSC_4KHZ_R1-1252627025-32.hdf5",
+        "sha256": "46256da764f3d196dc1f35352c505392885eb6da6942a138c9cb78bc944751a0",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190915_235702/v2/L-L1_GWOSC_4KHZ_R1-1252627025-32.hdf5",
+        "sha256": "6bae2606b02ba980d10edf3e1b63012cdae14fd4f9f12dd52b33b18bd07669c2",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1252627025
+  },
+  {
+    "id": "GW190916_200658-v1",
+    "gps": 1252699636.9,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190916_200658/v1",
+    "mass2": 23.3,
+    "snr": 8.1,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190916_200658/v1/H-H1_GWOSC_4KHZ_R1-1252699621-32.hdf5",
+        "sha256": "47a0936083e0c1629fba31ab0510eae613fdb3225cd41cc0e216b8fb93fc0427",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190916_200658/v1/L-L1_GWOSC_4KHZ_R1-1252699621-32.hdf5",
+        "sha256": "cff2e15f7de11c418882ee7255352a0786b970316d62d5940f14c9f156c9991f",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1252699621
+  },
+  {
+    "id": "GW190917_114630-v1",
+    "gps": 1252756008.0,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190917_114630/v1",
+    "mass2": 2.1,
+    "snr": 8.3,
+    "files": {},
+    "status": "mass cut"
+  },
+  {
+    "id": "GW190924_021846-v2",
+    "gps": 1253326744.8,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190924_021846/v2",
+    "mass2": 5.1,
+    "snr": 12.0,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190924_021846/v2/H-H1_GWOSC_4KHZ_R1-1253326729-32.hdf5",
+        "sha256": "713f2c9ee19f13aa353432838357c81ead6e8b09249566925c667ccf0e05207c",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190924_021846/v2/L-L1_GWOSC_4KHZ_R1-1253326729-32.hdf5",
+        "sha256": "480f7186115bbee1a91baa8720e9a15919d3b9ff3e84087084536d90da1eed1f",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1253326729
+  },
+  {
+    "id": "GW190925_232845-v1",
+    "gps": 1253489343.1,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190925_232845/v1",
+    "mass2": 15.5,
+    "snr": 9.7,
+    "files": {},
+    "status": "no pair"
+  },
+  {
+    "id": "GW190926_050336-v1",
+    "gps": 1253509434.0,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190926_050336/v1",
+    "mass2": 20.4,
+    "snr": 8.1,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190926_050336/v1/H-H1_GWOSC_4KHZ_R1-1253509418-32.hdf5",
+        "sha256": "64afbe1c46b7e109007c63a49b04a6c6927b179a5c2b997e8a7ed5a116102bcd",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190926_050336/v1/L-L1_GWOSC_4KHZ_R1-1253509418-32.hdf5",
+        "sha256": "4587026af39098c05afd1a460b070b042189cee6bd8df402bb0ea5bf977329f1",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1253509418
+  },
+  {
+    "id": "GW190929_012149-v2",
+    "gps": 1253755327.4,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190929_012149/v2",
+    "mass2": 26.8,
+    "snr": 9.7,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190929_012149/v2/H-H1_GWOSC_4KHZ_R1-1253755312-32.hdf5",
+        "sha256": "0b90895cc765ecf9369470202bd7aff439a93c46eca68a773e26bd8496d16caa",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190929_012149/v2/L-L1_GWOSC_4KHZ_R1-1253755312-32.hdf5",
+        "sha256": "b713f197ecc287764f63fe917bd9bd197a857f1636a30976da751f44c284b8b7",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1253755312
+  },
+  {
+    "id": "GW190930_133541-v2",
+    "gps": 1253885759.2,
+    "source": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190930_133541/v2",
+    "mass2": 6.9,
+    "snr": 9.7,
+    "files": {
+      "H1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190930_133541/v2/H-H1_GWOSC_4KHZ_R1-1253885744-32.hdf5",
+        "sha256": "6b7207b077535111d462be94512fa6301c7bff97b669c655d72e2303aafb8dbe",
+        "dq": 127
+      },
+      "L1": {
+        "url": "https://gwosc.org/eventapi/json/GWTC-2.1-confident/GW190930_133541/v2/L-L1_GWOSC_4KHZ_R1-1253885744-32.hdf5",
+        "sha256": "0904f8bd182ccf49769e4330b55c7fac0b1094033034603eab5c0639468e5f2e",
+        "dq": 127
+      }
+    },
+    "status": "eligible",
+    "start": 1253885744
+  }
+]

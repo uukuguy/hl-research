@@ -1,0 +1,47 @@
+{
+  "episode": "CHIRP-01",
+  "utc": "2027-01-02T10:18:07.807781+00:00",
+  "stage": "v4 fixed before any O4b or O4c scoring",
+  "sha256": {
+    "TRANSFER.md": "00d9263ef476f3dfe96fd4448c379ef6efd8db20da591b61ea88502961e80c6d",
+    "transfer.py": "0f90395af7a74cea90b59a5607ec1c57e01f357194857491e6e36f7bca431867",
+    "later.py": "9c89943de3490b35564187c6ea7b2b903c548fa2940e9b1053d96dad2c8b378e",
+    "evidence/revision-lock.json": "ccb43a760fc845014ba723a299f6aa5b88f1e6b391d2fcac111eb5a3dbae53f7",
+    "evidence/freeze.json": "d1299626f2c60c74a562861695655318540a4d335239fdf54fa9623eb5f62fcd",
+    "evidence/test-guard-summary.json": "24ae5b62cb807c43e5d6560f32ca67791c8816b4fed18f98cc580828ac802c93",
+    "evidence/test-summary.json": "8cc1548aff6b003cfb416c7c4fffb052da89dc8905810ba08afd426e39dcdb7e",
+    "cpu/relative.c": "8ced6724ece9de7eab89135c603634ec7b64ea73834f9c90cb59a2985145ef20",
+    "cpu/relative.wasm": "52baa12a538b2e9e842615146900e3b3a259267f02f6e11edb4ad6eeab0657f7",
+    "cpu/relative_physics.wasm": "0abb43b5e620bd780b0fbd34685277efc37d5bd5be3b0241fa70a154ff4d5a7b",
+    "cpu/relative_reverse.wasm": "0d8163135c2528ee1a21d26e473ccf86453e79574379291697558121eea370a5",
+    "evidence/cal-relative.json.gz": "bc58cf415eac69c91c67830867fc9f1b1c3d775da793c079345c44c51aeaf8cc",
+    "evidence/learn-relative.json.gz": "db82e2cd9d15bc47121c1cebb23ef9cf4cb6fd996730ecb1e029c89079442387",
+    "evidence/test-relative.json.gz": "4e4690691922acb14d054111768dd75aca04ebc68c8dfab5749ef28f2224cf38"
+  },
+  "thresholds": {
+    "learn": {
+      "cnn": 1.6740798950195312,
+      "stable": 6.1632161140441895,
+      "pure": 6.098819255828857,
+      "relative": 1.6506109237670898,
+      "relative_physics": 1.6374366283416748,
+      "relative_reverse": 1.6441855430603027
+    },
+    "cal": {
+      "cnn": 0.6177623271942139,
+      "stable": 5.8207526206970215,
+      "pure": 5.752892971038818,
+      "relative": 1.6533901691436768,
+      "relative_physics": 1.6716641187667847,
+      "relative_reverse": 1.6979178190231323
+    },
+    "test": {
+      "cnn": -8.000191688537598,
+      "stable": 4.81325101852417,
+      "pure": 4.786821365356445,
+      "relative": 1.6510676145553589,
+      "relative_physics": 1.6278798580169678,
+      "relative_reverse": 1.643241286277771
+    }
+  }
+}

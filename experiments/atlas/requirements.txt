@@ -1,0 +1,14 @@
+# Python 3.12, CPU reference environment. Install PyTorch CPU separately for ECG CNN and retraining.
+numpy==2.5.5
+scipy==1.18.1
+gymnasium==1.4.0
+gymnasium-robotics==1.4.3
+mujoco==4.2.0
+wasmtime==51.0.0
+wfdb==7.2.1
+numba==0.68.1
+openpyxl==3.1.5
+h5py==3.16.0
+ziglang==0.14.1
+nbformat==5.11.1
+playwright==1.62.0

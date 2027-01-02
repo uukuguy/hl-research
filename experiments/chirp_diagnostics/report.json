@@ -1,0 +1,424 @@
+{
+  "status": "retrospective, not a new holdout",
+  "bit_order": [
+    "cnn",
+    "relative",
+    "relative_physics"
+  ],
+  "development_n": 46,
+  "development_signed_bias_ms": {
+    "cnn": -47.4609,
+    "relative": 40.9669,
+    "relative_physics": 42.627
+  },
+  "original": {
+    "o4b": {
+      "metrics": {
+        "cnn": {
+          "n": 86,
+          "correct_clip": 74,
+          "correct_clip_and_time": 63,
+          "timed_alert": 45,
+          "background_alert": 4,
+          "median_abs_error_ms": 105.078
+        },
+        "relative": {
+          "n": 86,
+          "correct_clip": 74,
+          "correct_clip_and_time": 69,
+          "timed_alert": 62,
+          "background_alert": 9,
+          "median_abs_error_ms": 29.395
+        },
+        "relative_physics": {
+          "n": 86,
+          "correct_clip": 74,
+          "correct_clip_and_time": 73,
+          "timed_alert": 65,
+          "background_alert": 8,
+          "median_abs_error_ms": 28.564
+        }
+      },
+      "counts": {
+        "000": 10,
+        "001": 2,
+        "010": 0,
+        "011": 11,
+        "100": 2,
+        "101": 3,
+        "110": 1,
+        "111": 57
+      },
+      "disagreements": {
+        "001": [
+          "GW240512_024139-v1",
+          "GW241210_120900-v1"
+        ],
+        "010": [],
+        "011": [
+          "GW240507_041632-v1",
+          "GW240527_183429-v1",
+          "GW240527_230910-v1",
+          "GW240530_012417-v1",
+          "GW240618_071627-v1",
+          "GW240627_131622-v1",
+          "GW240825_055146-v1",
+          "GW240925_005809-v2",
+          "GW241009_084816-v1",
+          "GW241130_110422-v1",
+          "GW241229_155844-v1"
+        ],
+        "100": [
+          "GW240601_061200-v1",
+          "GW250114_082203-v2"
+        ],
+        "101": [
+          "GW240908_082628-v1",
+          "GW240908_125134-v1",
+          "GW241124_024914-v1"
+        ],
+        "110": [
+          "GW240930_234614-v1"
+        ]
+      }
+    },
+    "o4c": {
+      "metrics": {
+        "cnn": {
+          "n": 59,
+          "correct_clip": 54,
+          "correct_clip_and_time": 47,
+          "timed_alert": 30,
+          "background_alert": 1,
+          "median_abs_error_ms": 88.477
+        },
+        "relative": {
+          "n": 59,
+          "correct_clip": 52,
+          "correct_clip_and_time": 49,
+          "timed_alert": 44,
+          "background_alert": 4,
+          "median_abs_error_ms": 26.66
+        },
+        "relative_physics": {
+          "n": 59,
+          "correct_clip": 54,
+          "correct_clip_and_time": 53,
+          "timed_alert": 47,
+          "background_alert": 0,
+          "median_abs_error_ms": 25.977
+        }
+      },
+      "counts": {
+        "000": 5,
+        "001": 2,
+        "010": 0,
+        "011": 5,
+        "100": 1,
+        "101": 2,
+        "110": 0,
+        "111": 44
+      },
+      "disagreements": {
+        "001": [
+          "GW250202_184902-v1",
+          "GW250327_015331-v1"
+        ],
+        "010": [],
+        "011": [
+          "GW250205_103541-v1",
+          "GW250629_121304-v1",
+          "GW250702_133200-v1",
+          "GW250704_043048-v1",
+          "GW251021_032215-v1"
+        ],
+        "100": [
+          "GW250211_043543-v1"
+        ],
+        "101": [
+          "GW250304_062245-v1",
+          "GW250818_020858-v1"
+        ],
+        "110": []
+      }
+    },
+    "combined": {
+      "metrics": {
+        "cnn": {
+          "n": 145,
+          "correct_clip": 128,
+          "correct_clip_and_time": 110,
+          "timed_alert": 75,
+          "background_alert": 5,
+          "median_abs_error_ms": 93.848
+        },
+        "relative": {
+          "n": 145,
+          "correct_clip": 126,
+          "correct_clip_and_time": 118,
+          "timed_alert": 106,
+          "background_alert": 13,
+          "median_abs_error_ms": 28.32
+        },
+        "relative_physics": {
+          "n": 145,
+          "correct_clip": 128,
+          "correct_clip_and_time": 126,
+          "timed_alert": 112,
+          "background_alert": 8,
+          "median_abs_error_ms": 28.32
+        }
+      },
+      "counts": {
+        "000": 15,
+        "001": 4,
+        "010": 0,
+        "011": 16,
+        "100": 3,
+        "101": 5,
+        "110": 1,
+        "111": 101
+      },
+      "disagreements": {
+        "001": [
+          "GW240512_024139-v1",
+          "GW241210_120900-v1",
+          "GW250202_184902-v1",
+          "GW250327_015331-v1"
+        ],
+        "010": [],
+        "011": [
+          "GW240507_041632-v1",
+          "GW240527_183429-v1",
+          "GW240527_230910-v1",
+          "GW240530_012417-v1",
+          "GW240618_071627-v1",
+          "GW240627_131622-v1",
+          "GW240825_055146-v1",
+          "GW240925_005809-v2",
+          "GW241009_084816-v1",
+          "GW241130_110422-v1",
+          "GW241229_155844-v1",
+          "GW250205_103541-v1",
+          "GW250629_121304-v1",
+          "GW250702_133200-v1",
+          "GW250704_043048-v1",
+          "GW251021_032215-v1"
+        ],
+        "100": [
+          "GW240601_061200-v1",
+          "GW250114_082203-v2",
+          "GW250211_043543-v1"
+        ],
+        "101": [
+          "GW240908_082628-v1",
+          "GW240908_125134-v1",
+          "GW241124_024914-v1",
+          "GW250304_062245-v1",
+          "GW250818_020858-v1"
+        ],
+        "110": [
+          "GW240930_234614-v1"
+        ]
+      }
+    }
+  },
+  "time_offset": {
+    "o4b": {
+      "metrics": {
+        "cnn": {
+          "n": 86,
+          "correct_clip": 74,
+          "correct_clip_and_time": 68,
+          "timed_alert": 47,
+          "background_alert": 4,
+          "median_abs_error_ms": 60.156
+        },
+        "relative": {
+          "n": 86,
+          "correct_clip": 74,
+          "correct_clip_and_time": 70,
+          "timed_alert": 63,
+          "background_alert": 9,
+          "median_abs_error_ms": 54.785
+        },
+        "relative_physics": {
+          "n": 86,
+          "correct_clip": 74,
+          "correct_clip_and_time": 73,
+          "timed_alert": 65,
+          "background_alert": 8,
+          "median_abs_error_ms": 51.27
+        }
+      },
+      "counts": {
+        "000": 10,
+        "001": 2,
+        "010": 0,
+        "011": 6,
+        "100": 1,
+        "101": 3,
+        "110": 2,
+        "111": 62
+      },
+      "disagreements": {
+        "001": [
+          "GW240512_024139-v1",
+          "GW241210_120900-v1"
+        ],
+        "010": [],
+        "011": [
+          "GW240527_183429-v1",
+          "GW240618_071627-v1",
+          "GW240627_131622-v1",
+          "GW240825_055146-v1",
+          "GW241130_110422-v1",
+          "GW241229_155844-v1"
+        ],
+        "100": [
+          "GW250114_082203-v2"
+        ],
+        "101": [
+          "GW240908_082628-v1",
+          "GW240908_125134-v1",
+          "GW241124_024914-v1"
+        ],
+        "110": [
+          "GW240601_061200-v1",
+          "GW240930_234614-v1"
+        ]
+      }
+    },
+    "o4c": {
+      "metrics": {
+        "cnn": {
+          "n": 59,
+          "correct_clip": 54,
+          "correct_clip_and_time": 49,
+          "timed_alert": 30,
+          "background_alert": 1,
+          "median_abs_error_ms": 44.629
+        },
+        "relative": {
+          "n": 59,
+          "correct_clip": 52,
+          "correct_clip_and_time": 49,
+          "timed_alert": 44,
+          "background_alert": 4,
+          "median_abs_error_ms": 57.178
+        },
+        "relative_physics": {
+          "n": 59,
+          "correct_clip": 54,
+          "correct_clip_and_time": 53,
+          "timed_alert": 47,
+          "background_alert": 0,
+          "median_abs_error_ms": 53.271
+        }
+      },
+      "counts": {
+        "000": 5,
+        "001": 2,
+        "010": 0,
+        "011": 3,
+        "100": 1,
+        "101": 2,
+        "110": 0,
+        "111": 46
+      },
+      "disagreements": {
+        "001": [
+          "GW250202_184902-v1",
+          "GW250327_015331-v1"
+        ],
+        "010": [],
+        "011": [
+          "GW250629_121304-v1",
+          "GW250702_133200-v1",
+          "GW251021_032215-v1"
+        ],
+        "100": [
+          "GW250211_043543-v1"
+        ],
+        "101": [
+          "GW250304_062245-v1",
+          "GW250818_020858-v1"
+        ],
+        "110": []
+      }
+    },
+    "combined": {
+      "metrics": {
+        "cnn": {
+          "n": 145,
+          "correct_clip": 128,
+          "correct_clip_and_time": 117,
+          "timed_alert": 77,
+          "background_alert": 5,
+          "median_abs_error_ms": 51.953
+        },
+        "relative": {
+          "n": 145,
+          "correct_clip": 126,
+          "correct_clip_and_time": 119,
+          "timed_alert": 107,
+          "background_alert": 13,
+          "median_abs_error_ms": 56.299
+        },
+        "relative_physics": {
+          "n": 145,
+          "correct_clip": 128,
+          "correct_clip_and_time": 126,
+          "timed_alert": 112,
+          "background_alert": 8,
+          "median_abs_error_ms": 52.197
+        }
+      },
+      "counts": {
+        "000": 15,
+        "001": 4,
+        "010": 0,
+        "011": 9,
+        "100": 2,
+        "101": 5,
+        "110": 2,
+        "111": 108
+      },
+      "disagreements": {
+        "001": [
+          "GW240512_024139-v1",
+          "GW241210_120900-v1",
+          "GW250202_184902-v1",
+          "GW250327_015331-v1"
+        ],
+        "010": [],
+        "011": [
+          "GW240527_183429-v1",
+          "GW240618_071627-v1",
+          "GW240627_131622-v1",
+          "GW240825_055146-v1",
+          "GW241130_110422-v1",
+          "GW241229_155844-v1",
+          "GW250629_121304-v1",
+          "GW250702_133200-v1",
+          "GW251021_032215-v1"
+        ],
+        "100": [
+          "GW250114_082203-v2",
+          "GW250211_043543-v1"
+        ],
+        "101": [
+          "GW240908_082628-v1",
+          "GW240908_125134-v1",
+          "GW241124_024914-v1",
+          "GW250304_062245-v1",
+          "GW250818_020858-v1"
+        ],
+        "110": [
+          "GW240601_061200-v1",
+          "GW240930_234614-v1"
+        ]
+      }
+    }
+  }
+}

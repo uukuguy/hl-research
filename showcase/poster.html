@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>指间定向 · 把横放的笔立稳　/　Heuristic Learning</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="Heuristic Learning　/　00 指间定向　·　把横放的笔立起来，稳住。">
+<meta property="og:description" content="432 字节的控制器如何让仿真灵巧手把笔立稳？同一局的第 0、30、200 步。">
+<meta property="og:image" content="__BASE__/assets/adroit/alignment.png">
+<meta property="og:image:width" content="2560">
+<meta property="og:image:height" content="1440">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="__BASE__/poster.html">
+<link rel="icon" type="image/svg+xml" href="assets/hl.svg">
+<link rel="stylesheet" href="poster.css">
+<link rel="stylesheet" href="sequence.css">
+</head>
+<body>
+<main class="sequence">
+  <div class="key-art"><img src="assets/adroit/alignment.webp" alt="机械手用两指轻扶住竖直的笔，弧光在笔帽上方收住。动作概念图。"></div>
+  <header><svg viewBox="0 0 44 32" fill="currentColor"><path d="M12 1H20L9 31H1ZM25 1H33L22 31H14ZM34 14H42L36 31H28Z"/></svg><b>Heuristic Learning</b><span>RESEARCH</span></header>
+  <section>
+    <div class="kicker">S01　/　00　　指间定向　 ADROIT</div>
+    <h1>把横放的笔<br>立起来，<span>稳住。</span></h1>
+    <p>432 字节的程序，控制 24 路电机。<br>最后 50 步，步步达标。</p>
+  </section>
+  <div class="key-note">定向动作概念图</div>
+  <div class="reel">
+    <div class="ribbon"><strong>同一次物理仿真</strong><i></i><span>笔轴与竖直方向的夹角</span><b>AdroitHandPen-v2　 /　 MuJoCo 4.2.0</b></div>
+    <div class="stages">
+      <figure><figcaption><small>0.00 s</small>横放<b>89.95°</b></figcaption><img src="assets/adroit/0.webp" alt="初始姿态，笔横放在掌心上方"></figure>
+      <svg viewBox="0 0 56 32" fill="none"><path d="M2 16H52M40 4L52 16L40 28"/></svg>
+      <figure><figcaption><small>0.30 s</small>扶正<b>49.41°</b></figcaption><img src="assets/adroit/30.webp" alt="仿真中的笔斜向上抬起"></figure>
+      <svg viewBox="0 0 56 32" fill="none"><path d="M2 16H52M40 4L52 16L40 28"/></svg>
+      <figure><figcaption><small>2.00 s</small>立稳<b>2.84°</b></figcaption><img src="assets/adroit/200.webp" alt="仿真结束，笔保持在接近竖直的方向"></figure>
+    </div>
+  </div>
+</main>
+</body></html>

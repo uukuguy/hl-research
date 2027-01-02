@@ -1,0 +1,48 @@
+<article class="experiment" id="chirp">
+  <div class="inner work-head">
+    <div class="work-sig"><span>01</span>CHIRP</div>
+    <div class="topic" data-en="Signal detection　 /　 GWOSC">引力波探测　/　GWOSC</div>
+  </div>
+  <div class="cosmos">
+   <img src="assets/sky.webp" width="1664" height="560" loading="lazy" alt="双黑洞合并示意" data-en-alt="Illustration of a black hole binary.">
+   <div class="inner">
+     <div class="work-copy">
+       <h2 data-en="Hear a black hole.">听见黑洞<span>.</span></h2>
+       <p data-en="What did a trained neural network hear in all that noise? Drag two black holes together. Place their synthetic chirp in a real detector background, then try to make our program miss it.">一个训练过的网络能从噪声里听出什么？拖动两颗黑洞，把模拟的合并信号放进真实观测背景，试着让学来的检测规则失手。</p>
+       <div class="work-buttons">
+         <a class="hot" href="lab/chirp.html" target="_blank" rel="noopener"><span data-en="Try the binary · 中文">进入双星实验</span><svg><use href="#ext"/></svg></a>
+         <button class="play" data-film="Chirp"><svg><use href="#play"/></svg><span data-en="Film">看实录</span><small>01:04</small></button>
+       </div>
+     </div>
+     <div class="credit" data-en="Illustration · real observations and simulated injections are separate.">双黑洞示意　/　观测档案与模拟注入分开呈现</div>
+   </div>
+  </div>
+  <div class="inner evidence">
+    <div>
+      <div class="micro-label" data-en="WHAT TRANSFERRED">一次对照改变了结论</div>
+      <h3 data-en="What came from the network?">哪些本领来自网络？</h3>
+      <p data-en="We probed a convolutional network with noise and 17,280 interventions. Using its responses and known physics, we built a detector for two LIGO stations. It works independently on whitened signals.">我们用噪声和 17,280 次人工干预探测卷积网络。根据网络的反应和已有物理知识，写出了一段能独立处理双站白化信号的程序。</p>
+      <p data-en="It retained 102 of the 110 cases the network got right and solved 16 others. A physics-only method also solved all 16. The advantage of the neural feedback remains an open question.">网络做对的 110 组里，程序保住了 102 组。程序额外做对的 16 组，无教师的物理程序也全部答对。网络反馈的额外价值仍待证明。</p>
+      <a href="https://github.com/uukuguy/hl-research/tree/main/experiments/chirp_diagnostics" class="textlink orange"><span data-en="Compare all three methods">逐题比较三份答卷</span><svg><use href="#ext"/></svg></a>
+    </div>
+    <div class="matrix-wrap chart-wave">
+     <div class="chart-label"><span>O4b + O4c</span><span data-en="145 sets of real observations">145 组真实观测</span></div>
+     <div class="series-bars" id="bars">
+       <div><div><span data-en="Neural reference">卷积网络</span><b>110</b></div><meter min="0" max="145" value="110">110/145</meter></div>
+       <div><div><span data-en="Teacher-guided program">教师引导的程序</span><b>118</b></div><meter min="0" max="145" value="118">118/145</meter></div>
+       <div><div><span data-en="Physics only">无教师物理程序</span><b>126</b></div><meter min="0" max="145" value="126">126/145</meter></div>
+     </div>
+     <div class="segments" id="metricButtons">
+      <button data-metric="wins" aria-pressed="true" data-en="Locate">选段且定位</button>
+      <button data-metric="timed_trigger" aria-pressed="false" data-en="Alerts">正确报警</button>
+      <button data-metric="false" aria-pressed="false" data-en="False alarms">背景误报</button>
+     </div>
+     <small id="metricNote" aria-live="polite" data-en="Choose the segment containing the event out of three and locate it within 200 ms. Higher is better.">三选一认出含事件的片段，定位误差不超过 200 毫秒。越多越好。</small>
+    </div>
+  </div>
+  <div class="inner downloads">
+   <a href="https://github.com/uukuguy/hl-research/tree/main/experiments/chirp"><svg><use href="#git"/></svg><span data-en="Study &amp; code">研究与源码</span></a>
+   <a href="assets/films/HL-Chirp.pdf" target="_blank" rel="noopener"><span data-en="Research brief">研究简报</span> <small>PDF</small><svg><use href="#ext"/></svg></a>
+   <a href="lab/chirp.html" download="HL-Chirp-Orbit.html"><span data-en="Offline lab">离线实验</span> <small>HTML</small><svg><use href="#down"/></svg></a>
+  </div>
+</article>

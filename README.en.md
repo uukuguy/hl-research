@@ -1,0 +1,65 @@
+<a href="https://heuristic-learning.vercel.app/?lang=en"><img src="showcase/assets/cover.jpg" width="100%" alt="Heuristic Learning. Concept art inspired by a dexterous hand spinning a pen."></a>
+
+<p align="center"><a href="https://heuristic-learning.vercel.app/?lang=en"><b>Explore the series</b></a>　 · 　<a href="README.md">简体中文</a>　 · 　<a href="NOTICE.md">Credits</a></p>
+
+# Heuristic Learning
+
+**After intelligence solves a problem, what can it leave behind for the next one?**
+
+Imagine a model that writes a hundred excellent programs for a hundred tasks. Once the model leaves, who learns task 101?
+
+We study how feedback changes a policy expressed as a program. A model can suggest a new observation, a person can design a counterexample, and a search algorithm can choose parameters. We freeze what they produce, remove the original model and change the conditions. What still works? Can the next program reuse the experience? Could it eventually inherit the ability to improve itself?
+
+**NN → Code** is our first season of experiments. Training, learned constants, GPUs and expert knowledge are all available during research. Each release identifies the part of the task handed to an independent program, the cost it still carries, and the cases where it fails. The [original essays](docs/TASK.md) inspired this independent project. The [research statement](docs/THESIS.md) and [season plan](docs/NN-TO-CODE.md) are in Chinese, as are the detailed labs.
+
+[Illustrated guide · 中文](https://heuristic-learning.vercel.app/assets/films/HL-Season-01.pdf) · [Six proposed challenges · 中文](docs/FLAGSHIPS.md)
+
+## 00　Hold it steady
+
+<a href="https://heuristic-learning.vercel.app/?lang=en#adroit"><img src="showcase/assets/adroit/alignment.png" width="100%" alt="Stand a horizontal pen upright and hold it steady. Concept artwork above. Steps 0, 30 and 200 of one simulation below. The angle from vertical falls from 89.95° to 49.41° to 2.84°."></a>
+
+[Watch in 16 seconds](https://heuristic-learning.vercel.app/assets/films/HL-Alignment.mp4) · [Run the simulation](https://heuristic-learning.vercel.app/lab/hand.html) · [Scrub the motion](https://heuristic-learning.vercel.app/?lang=en#adroit) · [Evidence](experiments/atlas/) · [Poster and trajectory](experiments/adroit_study/)
+
+Pen spinning was the inspiration. Our task is to orient a pen to a given axis in AdroitHandPen-v2 and stay within tolerance for the last 50 control steps.
+
+A **432-byte WebAssembly module** reads the target and clock. It passed 1,024 of 1,024 fixed-start trials. Moving the initial position by two millimetres dropped that to 61 of 256. The controller had no way to tell the starts apart.
+
+We searched for new motions and let the program measure the initial offset. On a fresh set of 384 paired shifted starts, hiding that offset gave 339 successes. Restoring it recovered 36 trials and lost four, for 371 in total. This version is 24,631 bytes. The original 432 bytes include 240 bytes of learned motion data. Both sizes exclude the host, runtime memory and simulator. A model helped design the search. Neural policies served as comparisons.
+
+## 01　Hear a black hole
+
+<a href="https://heuristic-learning.vercel.app/lab/chirp.html"><img src="showcase/assets/sky.webp" width="100%" alt="Concept illustration of a black hole binary. Open the lab to change the orbit and inject a synthetic signal into real detector noise."></a>
+
+[Change the orbit](https://heuristic-learning.vercel.app/lab/chirp.html) · [Explore results](https://heuristic-learning.vercel.app/?lang=en#chirp) · [Detector](experiments/chirp/) · [Paired outcomes](experiments/chirp_diagnostics/)
+
+We probed a trained convolutional network with noise, gradients and 17,280 interventions. Combining those responses with physics led to a **3,642-byte WebAssembly detector** for pairs of whitened signals.
+
+| O4b and O4c | Pick and localise / 145 ↑ | Timed alert / 145 ↑ | Background alerts / 290 ↓ |
+| --- | ---: | ---: | ---: |
+| Neural reference | 110 | 75 | 5 |
+| Teacher-guided program | 118 | 106 | 13 |
+| Physics-only control | 126 | 112 | 8 |
+
+The first task asks for the correct clip out of three and a time within 200 ms. The program retained 102 of the 110 cases the network solved. A physics-only control also solved all 16 additional wins. These results demonstrate independent execution. The incremental benefit of the network's feedback remains open.
+
+The [binary lab](experiments/chirp_orbit/) adds synthetic signals to real backgrounds. Those demonstrations are separate from the recorded observations in the table.
+
+## Reproduce locally
+
+From the repository root, run either program with Node.js 18+ and no packages, online model or GPU.
+
+~~~sh
+node experiments/atlas/hand/cpu/run.mjs experiments/atlas/artifacts/cpu/hl_tiny.wasm 0 0 1 0
+node experiments/chirp/cpu/run.mjs
+~~~
+
+The first command returns 24 actuator values. The second scores three real clips surrounding GW150914. Use Python 3.12's standard library to build the [site](showcase/) in an empty directory and serve it locally.
+
+~~~sh
+python3 -B scripts/build.py
+python3 -m http.server 4174 --bind 127.0.0.1 --directory dist
+~~~
+
+[Local site](http://127.0.0.1:4174/?lang=en) · [Adroit reproduction](experiments/atlas/REPRODUCE.md) · [CHIRP reproduction](experiments/chirp/REPRODUCE.md) · [Data and software notices](NOTICE.md)
+
+Season one runs from 00 through 12. Two episodes are playable. The remaining eleven are proposed experiments, starting with stereo depth under occlusion and ending with the question of who learns task 101.

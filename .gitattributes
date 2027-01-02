@@ -1,0 +1,16 @@
+# Keep checksums of recorded inputs and executable modules independent of checkout settings.
+*.wasm binary
+*.f32 binary
+*.bin binary
+*.gz binary
+*.npy binary
+*.npz binary
+*.woff2 binary
+*.webp binary
+*.mp4 binary
+*.pdf binary
+experiments/atlas/artifacts/** linguist-generated
+experiments/atlas/results/** linguist-generated
+experiments/chirp/evidence/** linguist-generated
+experiments/adroit_study/trace.json linguist-generated
+showcase/assets/** linguist-generated

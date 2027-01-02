@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' blob:; worker-src blob:; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>指间定向 · Heuristic Learning 00</title>
+<style>@@STYLES@@</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden"><defs>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M4 16v4h16v-4 M12 3v12m-5-5 5 5 5-5"/></symbol>
+ <symbol id="shuffle" viewBox="0 0 24 24"><path d="M3 6h2c6 0 7 12 13 12h3l-3-3m3 3-3 3M3 18h2c2 0 3-1 5-3M14 9c2-3 3-3 5-3h2l-3-3m3 3-3 3"/></symbol>
+ <symbol id="reset" viewBox="0 0 24 24"><path d="M5 9a8 8 0 1 1-.3 5M5 3v6h6"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l14-8z" style="fill:currentColor;stroke:none"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" style="stroke-width:4"/></symbol>
+ <symbol id="drag" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="5" transform="rotate(-25 12 12)"/><path d="M12 2v20"/></symbol>
+</defs></svg>
+<header class="head">
+ <div class="shell bar">
+  <div class="brand"><svg viewBox="0 0 34 30" class="logo"><path d="M0 27 10 3h6L6 27zm10 0L20 3h6L16 27zm11 0 4-10h6l-4 10z"/></svg> HL <span>RESEARCH</span></div>
+  <div class="lab">S01 / 00 <i></i> 指间定向</div>
+  <div class="runtime" id="status" role="status">载入本地引擎</div>
+  <button id="save" class="button"><svg><use href="#down"/></svg>下载控制器</button>
+ </div>
+</header>
+<main class="shell">
+ <div class="intro">
+  <h1>从横放到立稳，<em>432 字节</em>如何指挥一只手？</h1>
+  <p>从海报中的竖直目标开始。改变方向，或把起点挪开 2 毫米。每次操作都由本机重新计算物理过程。</p>
+ </div>
+ <section class="grid">
+  <div class="viewer card">
+   <div class="stage" id="stage">
+    <canvas id="scene" tabindex="0" aria-label="模型视图，拖动旋转，方向键旋转，加减键缩放"></canvas>
+    <div class="readout"><div class="eyebrow" id="trial">ADROIT HAND &nbsp; / &nbsp; 200 STEPS</div>
+     <div class="verdict" id="result" aria-live="polite">准备中</div>
+     <div class="sub" id="held">正在载入手部模型</div>
+    </div>
+    <div class="orbital"><button id="minus" aria-label="缩小">−</button><button id="plus" aria-label="放大">+</button><button id="home" aria-label="复原视角" title="复原视角"><svg><use href="#reset"/></svg></button></div>
+    <div class="telemetry"><span>当前夹角 <b id="angle">—</b><small>&lt; 18.2°</small></span><span>笔心偏移 <b id="gap">—</b><small>&lt; 75 mm</small></span></div>
+    <div class="legend"><label><input type="checkbox" id="goal" checked>目标方向</label><label><input type="checkbox" id="trail" checked>笔尖轨迹</label></div>
+    <div id="busy"><div class="loader"></div><span>正在载入本地物理引擎…</span></div>
+   </div>
+   <div class="transport">
+    <div class="trackrow"><span class="eyebrow">逐帧判定</span><span class="tracklegend"><i></i>合格 <i></i>未达标 <i></i>考核区</span><span id="stepTime"></span></div>
+    <div class="track"><canvas id="bars"></canvas><input type="range" id="scrub" min="0" max="200" step="1" value="0" aria-label="时间线"></div>
+    <div class="playrow"><button id="playButton" class="primary" aria-label="播放或暂停"><svg><use id="stateIcon" href="#play"/></svg><span id="playCopy">播放</span></button>
+    <div class="rate" role="group" aria-label="播放速度"><button data-rate=".25">¼×</button><button data-rate=".5" class="on">½×</button><button data-rate="1">1×</button></div>
+    <span class="hint"><svg><use href="#drag"/></svg>拖动模型旋转视角</span><span id="timer">0.00 / 2.00 s</span></div>
+   </div>
+  </div>
+  <aside class="card panel">
+   <div class="seg" role="group" aria-label="实验场景"><button id="single" class="on">单次定向</button><button id="multi">连续换向</button></div>
+   <div class="row"><label for="method">程序</label><span class="mono" id="fileSize"></span></div>
+   <div class="select"><select id="method" aria-label="选择控制器"></select></div>
+   <div class="explain" id="description"></div>
+   <div class="row"><span>目标方向</span><div class="spacer"></div><button class="link" id="posterRun">复现海报</button><button class="link" id="random"><svg><use href="#shuffle"/></svg><span>随机目标</span></button></div>
+   <div class="tabs" hidden id="segments"><button data-id="0" class="on">第 1 段</button><button data-id="1">第 2 段</button><button data-id="2">第 3 段</button></div>
+   <div id="mapbox"><canvas id="map" tabindex="0" aria-label="目标角度图，可点选、拖动或用方向键调整"></canvas><span class="maptext" id="maptext"></span></div>
+   <div class="angles">
+    <label>α <input id="alpha" type="number" min="-1" max="1" step=".01" value="0" aria-label="α 弧度"></label>
+    <label>β <input id="beta" type="number" min="-1" max="1" step=".01" value="0" aria-label="β 弧度"></label>
+    <span>rad</span>
+   </div>
+   <div class="noise"><div><label id="noiseName" for="stress">电机偏差 ±1%</label><small id="noiseHelp">各电机独立偏移，全程固定</small></div><label class="switch"><input type="checkbox" id="stress"><i></i></label></div>
+   <div class="noise" id="offsetRow"><label for="offset">笔心沿 X 轴平移 2 mm</label><label class="switch"><input type="checkbox" id="offset"><i></i></label></div>
+   <div class="row patch"><button id="example" class="button">复现偏差失败</button><button id="compare" class="button">换 504 B 对照</button></div>
+   <div id="note" class="note" aria-live="polite"></div>
+  </aside>
+ </section>
+ <div class="strip card">
+   <div class="sectionhead"><div><div class="eyebrow">ACTUATOR COMMANDS</div><h2>电机指令</h2></div><p id="cmdLabel"></p></div>
+   <div id="drives" class="drives"></div>
+   <p id="cmdInfo" class="fine"></p>
+ </div>
+ <section class="paper">
+  <div class="eyebrow">METHOD &amp; EVIDENCE</div>
+  <h2>这段程序学会了什么？</h2>
+  <div class="story">
+   <div><h3><b>01</b> 探索动作</h3><p>固定初始手势和笔的位置。离线搜索 7,080 组动作，每路电机只选正负两个极值。让物理引擎告诉程序，哪些动作可以把笔稳在一个方向。</p></div>
+   <div><h3><b>02</b> 压缩选择</h3><p>保留 20 组能共同覆盖目标范围的动作。每组用 3 字节记方向、9 字节记三段指令。运行时挑最近的方向，在第 9 和第 25 个时间步切换指令。</p></div>
+   <div><h3><b>03</b> 让失败改变程序</h3><p>部分手势会因很小的执行误差失效。对 610 组候选加偏差试验，再优先保留稳定的动作，得到 26 组动作的 504 字节版本。两者均不读取实际笔姿。</p></div>
+  </div>
+  <div id="outcomes">@@REPORT@@</div>
+  <details><summary>怎样判定通过？</summary>
+   <p>原始任务为 Gymnasium Robotics 的 AdroitHandPen-v2。两个角分别在 [−1, 1] 弧度内取值。每步 10 毫秒，笔的有向轴和目标轴点积大于 0.95，且笔心距固定参考点小于 7.5 厘米时计为合格。页面角度为近似显示，判定始终使用原始点积。单次定向要求最后 50 步连续合格。</p>
+   <p>自定义连续实验中，每 150 步换一个目标，手和笔保持原状态。随机选取的相邻目标相差 35° 至 65°。若打开外力，后两段各受一次持续 40 毫秒、大小为 1.5 牛的水平推力。三段的最后 20 步必须全部合格。手动设置的角度可以超出这组换向限制。</p>
+   <p>青色箭头平移到当前笔心，表示三维目标方向在屏幕上的投影。实际夹角按三维向量计算。橙色曲线记录有向笔端的近期轨迹。笔心偏移相对固定参考点，和箭头在屏幕上的位置无关。</p>
+  </details>
+  <details><summary>432 字节包含什么？为什么演示文件更大？</summary>
+   <p>432 字节是可独立执行的 WebAssembly 模块大小，含 240 字节动作数据和 192 字节指令及模块结构。它导出 step(gx, gy, gz, tick)，返回值高 8 位表示动作行号，低 24 位控制电机。它没有导入项，声明 64 KiB 的线性内存。</p>
+   <p>页面另含 MuJoCo 4.2.0 物理引擎、手模型、绘图代码、其他控制器和说明。无需联网、LLM 或专用 GPU。所有物理过程和绘制均可由 CPU 完成。浏览器和原生物理引擎的浮点误差可能造成轨迹或判定差异。下方文件信息可用于核对当前控制器。</p>
+   <pre id="hash"></pre>
+  </details>
+  <details><summary>搜索预算和限制</summary>
+   <p>432 和 504 字节程序由 CPU 上的仿真搜索得到。A100 上另行探索带反馈的控制器，搜索和复选共运行 21,504 局，再在 CPU 上复核候选。反馈版使用公开示范拟合的系数和显式纠偏规则。它和单次定向程序各有独立结果。</p>
+   <p>起始手势固定。单次定向可让笔心沿世界坐标的 X 轴平移 2 毫米，批量评测则随机选择水平方向。没有视觉、实物转笔、真实机器人安全控制或跨手型验证。页面的预设示例来自开发期，不能代替批量留出评测。</p>
+  </details>
+  <details><summary>来源与第三方许可</summary><pre class="license">@@LICENSE@@</pre></details>
+ </section>
+ <footer><span>HL RESEARCH &nbsp; / &nbsp; ADROIT PEN</span><span>离线研究演示 · 仅限仿真</span></footer>
+</main>
+<script id="payload" type="application/json">@@PAYLOAD@@</script>
+<script type="module">
+function localPhysics(port){
+@@WORKER@@
+}
+@@APP@@
+</script>
+</body></html>

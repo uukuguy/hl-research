@@ -1,0 +1,225 @@
+{
+  "artifact": {
+    "basis.bin": "7622ce4674a83c7703c2383deaa369728c45cbbd1ee7acf48d458929e5e7238a",
+    "bc.npz": "6c793aafedef098451b98cf9a5cfd8a796e68156e943ac3b238f85930be43289",
+    "bits.bin": "b936b94eef36e1ed656085f880d365bd42e43243eb694637afe9407a5acbfd8f",
+    "constant.bin": "aa82c6d2d5b222bd6d7b5f002edf6649de17a23b8abe29ba8e8c9b29ee78992e",
+    "cpu/hl_feedback.c": "552ee8504b19711f6b11efec6f6e7185ea9bc256a67f52db1b5d75e77b62aa6d",
+    "cpu/hl_feedback.wasm": "4935c6fec3d24728a95ca9843bb3961c901e3c3a5760a8546f924984c5f419db",
+    "cpu/hl_graph.c": "8b44d1571a56d49e8aed77b9de5efc8e38cecc7cd524bc945ff04c586135813b",
+    "cpu/hl_graph.wasm": "45dae5eb6d4a75c0b651fef9a4caf21836e8c05ae7a356d53d294a8eaeea93f8",
+    "cpu/hl_hold.c": "ee51d303ca5c8e268c92db265cf2bebf7083db4f155687fb3e1c2be348180fa5",
+    "cpu/hl_hold.wasm": "86832aa9407d4791522307f08a45f7ac4087221f3e1e806177d4634eedbce7ae",
+    "cpu/hl_shield.c": "e5c3885f578845685efdcaf382b8e13bb3bc83c9154ebfecff840c39996d5d40",
+    "cpu/hl_shield.wasm": "a5101d120b9efbc1ae2564376f7b48017dc6c90f54bc3b061e6a9ac9a0a13812",
+    "cpu/hl_tiny.c": "e39cb06f07b830b873dd262b926f8c459bab3d462f65d410e73ec802fe794eef",
+    "cpu/hl_tiny.wasm": "96b24bd3af52457c0fbe1fc2553523b1a1c84be32960f373d45acba994e377db",
+    "exploration.bin": "4425eac49c566cc8e670ce407b9b85ba9ddefcce91d79b2bbef248ec0ca12e5c",
+    "gpu-program.bin": "f563d34cd48ff4c3d47a154aa474dfdce4396ff415e797d4927fe8013ef56d86",
+    "gpu-results.json": "271a78d7a64abf66e67ddc4cf54c5e4b3de0f513b1e5b5f013f7a16e7d4e549a",
+    "graph2.bin": "a182d9623fc25fba39415655914667d062d8957f047be2c1d58aceda3b7d86f2",
+    "graph3.bin": "1e4de64db89208343f6d107089cbc34823c1d687f51effb1a6bc332ccb45c5b8",
+    "initial.bin": "5b995cd3049b62b090f86e2711b1682519ccf424bec17d843fd94e75d1eba521",
+    "myopic.bin": "94523bba7648ce68d3c3c7223fe701c02f3e45a7cdfeb20c98d87804f8ada924",
+    "plan.bin": "4b7f369c3c2557fda823fd1700ba8c12b1f1accba3652ed2f05a5b7e45db4593",
+    "random-bits.bin": "b6b902978f2108fb0dacba177d842ae654b0d3e05a1f6aa09cae28172a4faf16",
+    "random.bin": "fa33f95337356c02b4218857ae761b5ea10b574379dc1d24ce3ba73a5b48239c",
+    "sat31.bin": "ae241899c79a7a9794cf8b906192759cf3d3f470ed2806226e9ac611f6940b06",
+    "sets/pen-v0.pickle": "061dba4907a76b83139ae5a8d0809faa9774dd028d12ce869036b620bd728740",
+    "shield.bin": "d80e8dbc7d3730fcb9d1ee64ecb81db908893f397fea1c53b2adab8186c91f45",
+    "small.bin": "9bb7e923075197a7063468c0ba437040130ca970d4c3b3cbb96efdf024a5224c",
+    "stable.bin": "b75b8dddaae827276ffd226879a5342ff9717e4675f9b4e99baf1bd2502e427b",
+    "tiny.bin": "fa3299b7dfd6957781d66e5b9e093694766a3ec6f444002b17f6bd3a603cc759",
+    "trim.bin": "14c15cd133606a52ff66c71ee71ade72ba1147948ed50a1f1007c03376cd2218"
+  },
+  "settings": {
+    "matrix": {
+      "basis": [
+        "original",
+        "bias",
+        "switch",
+        "push"
+      ],
+      "bc": [
+        "original",
+        "bias",
+        "switch",
+        "push",
+        "offset",
+        "mass"
+      ],
+      "bits": [
+        "original",
+        "bias"
+      ],
+      "constant": [
+        "original"
+      ],
+      "dapg": [
+        "original",
+        "bias",
+        "switch",
+        "push",
+        "offset",
+        "mass"
+      ],
+      "exploration": [
+        "original",
+        "bias",
+        "switch",
+        "push"
+      ],
+      "feedback": [
+        "original",
+        "bias",
+        "switch",
+        "push",
+        "offset",
+        "mass"
+      ],
+      "graph": [
+        "switch",
+        "push"
+      ],
+      "graph2": [
+        "switch",
+        "push"
+      ],
+      "graph3": [
+        "switch",
+        "push"
+      ],
+      "hold": [
+        "original",
+        "bias",
+        "switch",
+        "push",
+        "offset",
+        "mass"
+      ],
+      "initial": [
+        "original"
+      ],
+      "myopic": [
+        "switch",
+        "push"
+      ],
+      "random": [
+        "original"
+      ],
+      "random-bits": [
+        "original"
+      ],
+      "saturated": [
+        "original",
+        "bias",
+        "switch",
+        "push"
+      ],
+      "shield": [
+        "original",
+        "bias",
+        "switch",
+        "push",
+        "offset",
+        "mass"
+      ],
+      "small": [
+        "switch",
+        "push"
+      ],
+      "tiny": [
+        "original",
+        "bias",
+        "switch",
+        "push",
+        "offset",
+        "mass"
+      ],
+      "trim": [
+        "switch",
+        "push"
+      ]
+    },
+    "parameters": "Compared in the same official CPU task, using released WASM modules directly.",
+    "primary_dynamic": "graph",
+    "schema": 1,
+    "scorer": "Gymnasium Robotics 1.4.3 / MuJoCo 4.2.0",
+    "suites": {
+      "bias": [
+        17120000,
+        256
+      ],
+      "mass": [
+        17140000,
+        256
+      ],
+      "offset": [
+        17140000,
+        256
+      ],
+      "original": [
+        17110000,
+        1024
+      ],
+      "push": [
+        17130000,
+        256
+      ],
+      "switch": [
+        17130000,
+        256
+      ]
+    }
+  },
+  "source": {
+    "PROTOCOL.md": "81f44c5386b76f6159801d62193e2cb846e6c4e496b32e91aea03147d1c9fffd",
+    "audit.py": "2d1144fbf25ebda21938e6679657fa5ae49fdf275bdefa7dc107c41486354ed0",
+    "hand/ablation.py": "f3bddd5d7762851701bcfdae4652ae94f9f5e83f13cfe2a148f296538c5c1e26",
+    "hand/arena.py": "94974f6cc3912248513601b308fe4b931569bc27753a7c35c5f932672b84caf9",
+    "hand/balance.py": "6d264dc29d525af8c11fdf3a87b1fec7b6f60340ddb96497298b124c1846bd80",
+    "hand/bench.py": "d966fcc5b3ef4dd8bfff39d25f4f3dd32479255808dc0f24b02fddb8634e6d87",
+    "hand/binary.py": "a7de20c82bfe6039a6afba6ef07b6b9a981e6be4ef2fd7cda50ca62fb410cb1a",
+    "hand/branch.py": "a4afba5f834a08e1f7be5ed7a969bbb98d2916002f8e29d1fe9e4ec130f953a1",
+    "hand/check_programs.py": "4c202a0e72c42f25b7d8c9812233e7e352e1340026e6365b3f8255d032e9db57",
+    "hand/contact.py": "2d810767106baef30b84a4f153a5d0e79fa995b61b859fcc5716b87e61757166",
+    "hand/coverage.py": "d158ace03c1b78571a63c6ef769b30dc48eb7521db844f30f43c5fe4b6738f7a",
+    "hand/cpu/bits.h": "2b64ff031d1c51e61bcc6955974714aba276a6d7bb18f35d62afefff7c6218dd",
+    "hand/cpu/entry.h": "913829249340c90c91cbb87cac9e7f96e695c4f3d75b710f5d6c1724472cd1a4",
+    "hand/cpu/feedback.h": "99f13bc34e16e6fe9138ac8a8ec582714b158deb4d4a81c2e7603cf4a7309441",
+    "hand/cpu/graph.h": "dbb76e4a11066719d103f523ac4ee24ddb441137ab3ae86dc5875d3bf174d732",
+    "hand/cpu/hold.h": "8d9c2bcacb840e64428c9c43365d0f89bcf798e3089489c67963ddc5a3338783",
+    "hand/cpu/main.h": "db44a1c5a9c9acb322c6e301d2b8dd81fd8241651a2cb6b5deda51ce747700c0",
+    "hand/cpu/tiny.h": "42b3e9b33c4d3dc741df737bcce092a81285d96ae299b381e55aceef94624d35",
+    "hand/cpu/tiny.wat": "c26853cafeca5991dad96de57b119a405758058ab3698b255c4c3422b539c634",
+    "hand/dapg.py": "d2df8dbd070746d3b237cd4bd6280a8ed4d70aca0e96b41fb9da8c40c1c8ef1e",
+    "hand/evaluate.py": "56584a93af7692462f3cd60f5ef58a5de42a0605b45b94e3db4dde1f3d1b7067",
+    "hand/export_c.py": "88220acc8131f1e61c8cdeb1c1f52780ef84cc7618a9b1ee3ef9e866955cbd8d",
+    "hand/gpu_servo.py": "b74fccdfe14ed738b15294b53c002f1fc3da8e753ffded126c5adca1ab7653f4",
+    "hand/gpu_world.py": "86fd8e8fca6cd25b5ea1e4163f9127aa42accc87703e6c5dec6e4df451fbdcc1",
+    "hand/graph.py": "522dfb089d37f2675f08b0a530c701d0ce3f6d695e5e5a1a444f7f71fa977735",
+    "hand/grasp.py": "ad23e2c16e4cab53045711b9dc4d2fba3d927a7458d3ae32a843517c7c66f245",
+    "hand/imitate.py": "ab64a50ac50c03d503dab84e321d724aa4b997103ef4f89ff7f6bd69b661d41c",
+    "hand/isolate.py": "273c014bb9364022223dddfd7e958181e93549e362539b0e18bdb9be05aa3512",
+    "hand/links.py": "bd1b02c1c78850f124501c5825c673c2a87e514e04b31c3adf26ac1ba3623a6b",
+    "hand/maps.py": "651ed79a576cef5e3a765a37bc2e2ad4c6f3b3dfd2dc54557ac79df4096d04d4",
+    "hand/notebook.py": "fc65e27e071c0fa82d175237236c721c16b2adc2deaa3bbeeedd425a017419bd",
+    "hand/physics.py": "ceba5ea5539261e0859e62804a9d5fe6b51728170c7ade12a375ca6b1522ef76",
+    "hand/planner.py": "6d406ceee34b016b96865cecb254ab135246ef53b8267e463109a6590e247be5",
+    "hand/pocket.py": "9fbd0f24b16259e46b35d47cf2685a84637caf97c3e3ce2840b230341401258c",
+    "hand/random_bits.py": "51e30f0fd7fdc617100364be395c2f8588d039a44abd9b0c31507c75e53bb7af",
+    "hand/reduce.py": "1c9683a05737c32da8b30fca5cb6ea7fae9c78e29f2de92b1088dc9d3f9472a0",
+    "hand/referee.py": "2d483834320741cd37fa99f45b94bd1f3002fc80f678c087792c57806b6d7e80",
+    "hand/repertoire.py": "ed2e5d23203316d133fe5f0c89aa23127a421837e628d0f769a193937ec1517f",
+    "hand/resilience.py": "26d5ed0a5f306dbef00a9938f225c0d032e00df4a684c93f85f263275d95a2a0",
+    "hand/search.py": "fb2185d4387d5e1a88778646efe83e7339aae52ad8b11baf87031627f4907592",
+    "hand/servo.py": "a69798ba1dc256928c62caa707a37d761b11276b6cf4a39789cc4660ff89a768",
+    "hand/shield.py": "4ff7763e877a236902d45ffda059ba53ee0522cd6cfa528f0719fd2ef24d8fa8",
+    "hand/shield_pack.py": "f6d2b0ef361b29c5fb387e0ae78cf24a0a3107c4d1940c31c68ca34841bbf8d5",
+    "hand/tiny.py": "0fa4abe04f96983cada84268871d7c9d5d33fb902762c95b16743d719f11bb82",
+    "hand/tournament.py": "e8ed60b1e16e42a8f473bd1981f95f62e7a3131c58238976a44afc7f4aca217b",
+    "hand/transfer.py": "188b05807ba8ea43a3a682962c454ae48aa4a40769236223273b3c70fbdf6321",
+    "hand/tree.py": "a94a0edb095d56604ff2d318d70b66d2f1171d5a5e69f79061a998e231fd48a9",
+    "hand/wasm.py": "2b3a66e3872e0015e8285001af79d1247152bc3bcc415c4005f5708554fd763b"
+  }
+}

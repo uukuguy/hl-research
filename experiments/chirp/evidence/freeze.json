@@ -1,0 +1,24 @@
+{
+  "episode": "CHIRP-01",
+  "utc": "2027-01-02T10:03:57.373844+00:00",
+  "stage": "pre-calibration, pre-O4a-scoring",
+  "sha256": {
+    "PROTOCOL.md": "1c52ed5eca175e95a3c0fcbeb207ae0111390e823d5dc91dca7775b97c98b44f",
+    "cpu/chirp.c": "ad686290f732943b07f02c3ae9b157290a849cc7fceacc9b9d77b658785309f7",
+    "cpu/chirp.wasm": "1856675dfa0f662bc7171ce51c2d80888e3a93c4e9523011c9fdd502d3e21353",
+    "cpu/physics.wasm": "b006f3ac0b0ad921697bc6b5cf02d436c34a506185b962f359fd872f2926a7ee",
+    "cpu/reverse.wasm": "015a29051c2812b79cbc672f85ad248825699c047e7edf0f17d087b6413e2ac7",
+    "distill.py": "68f783801c89b6c2451e190b47a807eb8ee00daff441d1ea807ee7b2d8662151",
+    "emit.py": "620e3181e40a77bd361eca3634fcda38a245dcbd3d8731edcfae92ff21acedcf",
+    "evaluate.py": "aee54f90818218480400a37947034b7a9b727da57458387f972d4a6ac3e5e938",
+    "evidence/cal-inventory.json": "13cff1e4ffe29b2e1651324edf5f7ad26ce2d5ec28330029deff50b3238fa387",
+    "evidence/learn-inventory.json": "b16b2a6c14666c432096e472b48e89eec80b980c29babd75763f0532bfc868ea",
+    "evidence/teacher.json": "ba7d7b407a3715d26407b3d708fd04d009767897029a58c24092ba9ff2069ee6",
+    "inputs.py": "7959e5ead776d388088d7d46bfeb3bf23e3934617a26608df4f3d757ad2f7a4e",
+    "native.py": "2dca9665d687556ca30aef17fe860a02b3ba65794837e5415de48cdaec7b89dd",
+    "program.c": "34cf32a7518ca4bfa720d9dc90cbc1939f64d3bf08fb86ac2c9add939485d54c",
+    "score.py": "aac73257b3b0d31976a6e7a9a759d30788065866a1865862b8f83db4d12fbe41",
+    "source.py": "cb71992f0747d26fc17d01f97405f38db67a9c69af7dbbe123058356f4b03af4",
+    "teacher.py": "d483742e5c6e28f5b746dc75a9da8559c4dc8b323f762c9a4b86c1e3eaa46218"
+  }
+}

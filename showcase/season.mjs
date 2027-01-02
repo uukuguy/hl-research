@@ -1,0 +1,222 @@
+import { drawChapter } from "./drawing.mjs";
+
+const episodes = [
+  [
+    "ACT 00　 /　 ADROIT",
+    ["指间定向", "Hold it steady"],
+    [
+      "把一支横放的笔立稳。如果起点移动两毫米，程序需要多知道什么？",
+      "What must a controller observe to stabilise a pen that starts two millimetres off centre?",
+    ],
+    [
+      "在同一批平移场景里，遮住偏移通过 339 局，恢复观测通过 371 局。",
+      "On the same set of shifted starts, 339 trials pass with the offset hidden and 371 with it visible.",
+    ],
+  ],
+  [
+    "ACT 01　 /　 CHIRP",
+    ["听见黑洞", "Hear a black hole"],
+    [
+      "从卷积网络的反应里提炼检测规则，它能在新的引力波观测中做对哪些题？",
+      "Which detections can a program retain after learning rules from a neural network?",
+    ],
+    [
+      "145 组观测，程序通过 118 组。独立的物理对照通过 126 组。",
+      "Of 145 real observations, our program passed 118 and a physics-only control passed 126.",
+    ],
+  ],
+  [
+    "ACT 01　 /　 STEREO",
+    ["两张照片，一把尺", "A ruler made of light"],
+    [
+      "100 米外的窗格，错一像素就可能被算成 200 米。两幅照片里，程序能把每个像素的远近量准吗？",
+      "Measure depth with a pair of photographs. On blank walls, reflections and repetitive windows, can a program tell when it has no answer?",
+    ],
+    [
+      "探测 RAFT-Stereo 的匹配判断，跨场景比较几何误差、遮挡处理和拒绝范围。",
+      "Probe RAFT-Stereo and test depth errors, occlusion handling and abstentions on unseen scenes.",
+    ],
+  ],
+  [
+    "ACT 01　 /　 AUDIO",
+    ["找回被淹没的一句话", "A voice under the noise"],
+    [
+      "把风声推高，再听同一句话。降噪程序会不会连细小的辅音一起擦掉？",
+      "Turn up the wind and listen again. Does a clean-sounding voice still contain every consonant?",
+    ],
+    [
+      "向 DeepFilterNet 询问分频带处理方式，在没听过的说话人和噪声上做等延迟对照。",
+      "Probe DeepFilterNet by frequency band, then compare at matched latency on new speakers and noises.",
+    ],
+  ],
+  [
+    "ACT 02　 /　 STARCRAFT II",
+    ["迷雾下的星际", "Under fog of war"],
+    [
+      "《星际争霸 II》开局相同，对手突然转型。战争迷雾下，什么信号能让程序改变计划？",
+      "In StarCraft II the opponent changes strategy. What observation makes the program switch plans under fog of war?",
+    ],
+    [
+      "在视野、延迟和操作频率受限的一对一比赛中，换地图和对手，以整局胜率检验策略变化。",
+      "Play full 1v1 games on held-out maps against unseen bots with matched vision, latency and action limits.",
+    ],
+  ],
+  [
+    "ACT 02　 /　 CYCLONES",
+    ["台风转弯前", "Before the storm turns"],
+    [
+      "把时间拨回台风转向前三天，藏起未来路径。你和程序各自押注，它会在哪里转弯？",
+      "Rewind to three days before a typhoon turns. Hide the future track. Where do you and the program expect it to turn?",
+    ],
+    [
+      "对照 WeatherNext Cyclones，在未见风季检验 24、72、120 小时的位置误差和漏报。",
+      "Compare with WeatherNext Cyclones on held-out seasons. Measure position error and misses at 24, 72 and 120 hours.",
+    ],
+  ],
+  [
+    "ACT 02　 /　 FLIGHT",
+    ["穿过最后一道门", "The final gate"],
+    [
+      "移动赛道门框，加入一阵侧风。一个从仿真飞行中学来的控制律还来得及修正吗？",
+      "Move a racing gate and add a crosswind. Can a controller adapt in time?",
+    ],
+    [
+      "仅在竞速仿真里比较不同赛道与风场，固定传感器、推力和控制延迟。",
+      "Compare simulation-only races with unseen tracks and winds, holding sensors, thrust and latency fixed.",
+    ],
+  ],
+  [
+    "ACT 03　 /　 SILICON",
+    ["一块芯片的版图", "Inside the floorplan"],
+    [
+      "锁住一个宏单元，观察连线怎样绕行。能从网络的放置顺序里学出有用的代价函数吗？",
+      "Lock one macro and watch wires reroute. Can the placement order of a neural policy reveal a useful cost function?",
+    ],
+    [
+      "换整张网表测试，对比退火搜索，分别记录线长、拥塞和实际布线能否完成。",
+      "Hold out entire netlists. Compare against annealing on wire length, congestion and final routability.",
+    ],
+  ],
+  [
+    "ACT 03　 /　 MINECRAFT",
+    ["陌生世界的钻石镐", "A pickaxe from scratch"],
+    [
+      "《我的世界》换掉种子，从空背包出发。研究时学会的技能，能否在陌生地形里重新组合？",
+      "Spawn in a new Minecraft world with empty pockets. Can the program combine skills learned elsewhere to craft a diamond pickaxe?",
+    ],
+    [
+      "同一观测条件下，从探索、采集到合成，按新世界完整通关率和耗时排名。另测失去关键工具后的恢复。",
+      "Measure end-to-end success and time in unseen worlds with matched observations. Then test recovery after a vital tool is lost.",
+    ],
+  ],
+  [
+    "ACT 03　 /　 GO",
+    ["弈至极限", "How high can code climb?"],
+    [
+      "在十九路棋盘上，拿走神经网络，程序的棋力能走多远？换你接手，在关键处走另一手。",
+      "How far can a Go engine climb on a full 19×19 board without a network at play time? Take over and try a different move.",
+    ],
+    [
+      "挑战高 Elo。与多档引擎交换黑白，另测同算力对局。保留整盘棋谱和每次改变棋力的代码。",
+      "Climb a calibrated ladder with colour-swapped matches. Separately compare at equal compute. Keep game records and code revisions.",
+    ],
+  ],
+  [
+    "ACT 04　 /　 MATHEMATICS",
+    ["代码进考场", "Code sits the exam"],
+    [
+      "同一份程序断开模型，120 分钟做完高考数学整卷，能拿多少分？再让它挑战一整套陌生奥赛几何题。",
+      "How much can one independent program score on a full two-hour Gaokao mathematics paper and a fresh set of Olympiad geometry problems?",
+    ],
+    [
+      "高考按 150 分制双人独立阅卷。第二场「天才的辅助线」逐题核验证明。两场分别计分。",
+      "Two graders score the Gaokao paper out of 150. The geometry round counts verified proofs separately.",
+    ],
+  ],
+  [
+    "ACT 04　 /　 ALPHAFOLD",
+    ["从序列到结构", "From sequence to structure"],
+    [
+      "只给一条未见过的氨基酸序列，程序能独立预测出怎样的三维结构？",
+      "Given only an unseen amino acid sequence, how accurately can an independent program predict the three-dimensional structure?",
+    ],
+    [
+      "先封存预测，再揭晓实验结构。对照单序列模型与完整 AlphaFold 2，分别核对整体形状、局部误差与失败。",
+      "Lock predictions before revealing experimental structures. Compare global and local errors against single-sequence models and the full AlphaFold 2 system.",
+    ],
+  ],
+  [
+    "ACT 04　 /　 LEARNING",
+    ["让程序接着学", "Pass on the learner"],
+    [
+      "让研发模型离开，把新领域交给程序。它能自己选试验、改策略、发现退步并撤销修改吗？",
+      "Remove the original research model. Can a program choose tests, revise a policy and roll back regressions in a new domain?",
+    ],
+    [
+      "比较冻结不动、等预算搜索、继承更新方法和重新接入模型，核算人还要介入多少。",
+      "Compare no updates, matched search, inherited learning and renewed model access. Count human interventions.",
+    ],
+  ],
+];
+
+export function initSeason(lang) {
+  const $ = (id) => document.getElementById(id),
+    l = lang === "en" ? 1 : 0;
+  const id = (i) => String(i).padStart(2, "0");
+  const buttons = episodes.map(([area, title], i) => {
+    const b = document.createElement("button");
+    b.setAttribute("aria-pressed", false);
+    const num = document.createElement("span"),
+      name = document.createElement("b"),
+      status = document.createElement("i");
+    num.textContent = id(i);
+    name.textContent = title[l];
+    status.textContent = i < 2 ? ["可体验", "Live"][l] : ["研究设计", "Proposed"][l];
+    if (i < 2) status.classList.add("done");
+    b.append(num, name, status);
+    b.addEventListener("click", () => change(i, true));
+    b.addEventListener("keydown", (e) => {
+      if (!["ArrowDown", "ArrowUp", "Home", "End"].includes(e.key)) return;
+      e.preventDefault();
+      const j =
+        e.key === "Home" ? 0 : e.key === "End" ? 12 : (i + (e.key === "ArrowUp" ? 12 : 1)) % 13;
+      buttons[j].focus();
+      change(j, false);
+    });
+    return b;
+  });
+  $("chapters").append(...buttons);
+  let active;
+  function change(i, user) {
+    const [area, title, question, plan] = episodes[i];
+    if (active !== i) {
+      active = i;
+      $("chArea").textContent = area;
+      $("chId").textContent = "S01  /  " + id(i);
+      $("chStatus").textContent = buttons[i].lastChild.textContent;
+      $("chTitle").textContent = title[l];
+      $("chQuestion").textContent = question[l];
+      $("chTest").textContent = plan[l];
+      $("chLink").href =
+        i === 0
+          ? "#adroit"
+          : i === 1
+            ? "#chirp"
+            : [4, 5, 8, 9, 10, 11].includes(i)
+              ? "https://github.com/uukuguy/hl-research/blob/main/docs/FLAGSHIPS.md#ep-" + id(i)
+              : "https://github.com/uukuguy/hl-research/blob/main/docs/NN-TO-CODE.md";
+      $("chLink").firstElementChild.textContent =
+        i < 2
+          ? ["回到交互实验", "Go to experiment"][l]
+          : ["查看实验设计", "Read the research plan"][l];
+      buttons.forEach((b, j) => b.setAttribute("aria-pressed", j === i));
+      drawChapter($("chapterCanvas"), i);
+    }
+    if (user) {
+      const box = document.querySelector(".chapter-art");
+      if (innerWidth <= 740 || box.getBoundingClientRect().bottom > innerHeight + 40)
+        box.scrollIntoView({ block: "start" });
+    }
+  }
+  change(2, false);
+}

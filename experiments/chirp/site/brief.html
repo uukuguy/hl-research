@@ -1,0 +1,173 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>听见黑洞　｜　Heuristic Learning 01</title>
+<style>
+@page{size:1220px 820px;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+:root{--ink:#102738;--muted:#4f6571;--deep:#07101b;--rust:#b1441c;--teal:#056063;--gold:#ffb670;--aqua:#8adddf}
+body{margin:0;color:var(--ink);font:20px/1.7 'Noto Sans CJK SC','PingFang SC',sans-serif;font-variant-numeric:tabular-nums}
+section{position:relative;width:1220px;height:820px;break-after:page;padding:40px 69px 64px;background:#f6f6f1}
+section:last-of-type{break-after:auto}
+.dark{color:#ecf4fb;background:var(--deep);--muted:#b3c6da;--rust:var(--gold);--teal:var(--aqua)}
+.meta,footer,.spread{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.meta,footer,.note,.over{font-size:15px;color:var(--muted)}
+.meta,footer{letter-spacing:1px;line-height:1.45}
+.meta{padding-bottom:15px;border-bottom:1px solid #687f8c55;margin-bottom:28px}
+.meta b,.over{font:600 17px 'Liberation Mono','Noto Sans CJK SC',monospace;color:var(--rust);letter-spacing:1.3px}
+footer{position:absolute;left:69px;right:69px;bottom:23px;border-top:1px solid #71879755;padding-top:12px}
+h1,h2,h3,p{margin:0}
+h1{font-size:89px;line-height:1.25;font-weight:730;letter-spacing:7px;margin:16px 0}
+h2{font-size:43px;line-height:1.32;font-weight:700;margin-bottom:12px;letter-spacing:.3px}
+h3{font-size:23px;margin:0 0 8px}
+.sub{font-size:21px;color:var(--muted);margin-bottom:22px}
+p{margin-bottom:12px}
+strong{color:var(--teal);font-weight:650}
+small{display:block;font-size:16px;color:var(--muted)}
+.half{display:grid;grid-template-columns:1fr 1fr;gap:37px;margin:24px 0}
+.col{width:47%}
+.splash{position:absolute;right:0;top:85px;width:884px;height:400px;background:url('data:image/webp;base64,__IMAGE__') 63% 50%/cover;mask-image:linear-gradient(90deg,transparent,#000 42%),linear-gradient(180deg,transparent,#000 19%,#000 75%,transparent);mask-composite:intersect}
+.coverTitle{position:relative;margin-top:65px;height:328px}
+.coverTitle p{font-size:24px;line-height:1.6;color:#dbe7f5}
+.stamp{position:absolute;right:8px;bottom:26px;font-size:14px;color:var(--muted)}
+.findings{display:grid;grid-template-columns:1fr 1fr 1fr;gap:38px;margin:28px 0 22px}
+.findings>div{border-top:2px solid #71879755;padding-top:14px}
+.num{font:600 56px/1.2 'Liberation Mono',monospace;color:var(--rust);margin:5px 0 6px}
+.findings b{font-size:19px;color:var(--muted);font-weight:500}
+.coverEnd{border-left:3px solid var(--gold);padding:0 16px;font-size:21px;max-width:1050px}
+.plot{background:#0b1927;color:#e7edf3;padding:26px 25px 18px;border-radius:8px}
+.plot .note{color:#9cbbca;margin-top:10px;font-size:15px}
+.dot{display:inline-block;width:9px;height:9px;background:var(--rust);vertical-align:middle;margin-right:13px}
+.idea{border-top:1px solid #667b8455;padding-top:17px;margin-top:21px}
+.code{background:#e6ece9;font:500 18px/1.6 'Liberation Mono',monospace;padding:11px 15px;border-radius:5px;color:#12494a;margin-top:15px;white-space:pre-line}
+.copy p{font-size:18px;line-height:1.65}
+.copy h3{margin-top:15px;font-size:21px}
+.copy h3:first-child{margin-top:0}
+table{border-collapse:collapse;width:100%;font-size:19px}
+td,th{border-bottom:1px solid #84959b66;padding:10px 13px;text-align:right;white-space:nowrap}
+th{font-size:16px;color:var(--muted);font-weight:500}
+td:first-child,th:first-child{text-align:left}
+tr.mark{background:#e0ede9;color:#074f54;font-weight:650}
+.dark tr.mark{background:#173340;color:var(--aqua)}
+.note{line-height:1.65}
+.callout{display:grid;grid-template-columns:62px 1fr;gap:15px;align-items:baseline;margin-bottom:15px}
+.callout b{font:600 29px 'Liberation Mono',monospace;color:var(--rust)}
+.callout h3{margin-bottom:2px}
+.callout p{font-size:17px;color:var(--muted);margin:0}
+.tiny{font-size:14.5px;color:var(--muted);line-height:1.6}
+a{color:var(--teal);text-decoration:underline}
+.revision{font:700 39px/1.3 'Liberation Mono','Noto Sans CJK SC',monospace;color:var(--rust);margin:6px 0 10px}
+.half p{font-size:18px}
+.plain{border-left:3px solid var(--rust);padding:0 16px;font-size:18px;line-height:1.7}
+.machine{background:#e6edec;padding:17px 22px;margin:18px 0;display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.machine p{font-size:16px;margin-bottom:4px}
+.machine b{color:var(--teal);font:600 27px/1.4 'Liberation Mono',monospace}
+
+.meta{margin-bottom:21px}
+section:nth-child(2) .half{margin:18px 0 14px}
+section:nth-child(2) .copy p{line-height:1.55}
+section:nth-child(2) .plot{padding:18px 24px 13px}
+section:nth-child(4) td,section:nth-child(4) th{padding:6px 13px}
+section:nth-child(4) .half{margin-bottom:10px}
+section:nth-child(4) .half p{margin-bottom:5px}
+section:last-of-type .callout{margin-bottom:10px}
+section:last-of-type .copy p{line-height:1.53}
+section:last-of-type .machine{margin:13px 0}
+</style></head>
+<body>
+<section class="dark">
+<div class="meta"><b>HL RESEARCH 　 / 　 NN → CODE</b><span>Heuristic Learning　 ·　 01　 /　 2027.01</span></div>
+<div class="splash"></div>
+<div class="coverTitle"><div class="over">CHIRP 　 / 　 01</div><h1>听见黑洞</h1><p>从两座台站的噪声里，<br>找出双黑洞合并的瞬间。</p><span class="stamp">双黑洞示意图</span></div>
+<div class="findings">
+<div><b>第四版程序　/　Wasm</b><div class="num">3,642 B</div><small>输入是两路已经白化的短时序</small></div>
+<div><b>三选一且定位　/　O4b + O4c</b><div class="num">118 / 145</div><small>同题卷积网络 110，无教师程序 126</small></div>
+<div><b>含预处理与三段推理　/　热运行</b><div class="num">15.7×</div><small>单 CPU 线程，482 ms 降到 31 ms</small></div>
+</div>
+<div class="coverEnd">程序在真实引力波数据上保留了定位能力。最强的对手是完全不问神经网络的物理程序。怎样判断哪些知识值得向网络学，成了下一步的研究问题。</div>
+<footer><span>独立启发式学习研究　 /　 公开数据复验</span><span>01　/　06</span></footer>
+</section>
+<section>
+<div class="meta"><b>01 　 / 　 LEARNING</b><span>神经网络怎样影响了源代码</span></div>
+<h2>先让网络听噪声，再问它喜欢哪种曲线。</h2>
+<p class="sub">教师是 MLGWSC-1 挑战赛 TPI FSU Jena 队的公开卷积网络，共 635,318 个参数。</p>
+<div class="half" style="grid-template-columns:1.12fr 1fr;gap:35px;align-items:start">
+<div>
+<div class="plot"><div style="font-size:18px;margin-bottom:10px">教师分数变化　 /　每列为一种时间尺度</div>__HEAT__
+<div class="note">颜色越亮，向同一背景加入该曲线后，教师分数的中位提升越大。白框标出平滑选择后的三段指数。图中仅展示主程序的 18 种候选。</div></div>
+</div>
+<div class="copy">
+<h3>01　找频段</h3><p>给网络 1,024 组双路白噪声，计算分数对输入的导数。提炼成 33 个幅度常量，不保存原卷积层。</p>
+<h3>02　改变相位，读取反馈</h3><p>24 个时间尺度 × 30 种带方向的曲线 × 24 组背景，合计 17,280 次干预。相邻尺度的选择跳变要付出代价。</p>
+<h3>03　把选择写成代码</h3><p>主程序选出的曲线全部升频。三段指数为 2.5、2.25、2。频谱由公式生成，再做双站匹配滤波。</p>
+<div class="code">int k = b &lt; 6 ? 10 : b &lt; 12 ? 9 : 8;
+double q = k * .25;</div>
+</div></div>
+<div class="plain"><b>知识来源</b>　探针选择曲线时没有输入真实事件。研究者看过旧数据，提供了候选公式、傅里叶变换和双站配对方法。后续修订还用到旧观测片段上的网络反馈。网络贡献了选择依据，不能将整个算法都算作它的发现。</div>
+<footer><span>生成规则可在 distill.py 和 emit.py 中复现　 /　 不需要把模型打包上线</span><span>02　/　06</span></footer>
+</section>
+<section>
+<div class="meta"><b>02 　 / 　 REVISION</b><span>一次失误，两个不同的学习目标</span></div>
+<h2>选对了片段，为什么一次都没有报警？</h2>
+<p class="sub">先隐藏目录时刻。每个事件提供三个互不重叠的 8 秒片段，含一个事件和两段邻近背景。</p>
+<div class="half" style="align-items:start">
+<div>
+<div class="callout"><b>01</b><div><h3>单站尖峰抬高了报警线</h3><p>GW191204 的一段背景得了 758 分，事件只有约 11 分。若用旧背景的第 95 百分位数定标，初版在 O3b 的正确报警为 0/29。</p></div></div>
+<div class="callout"><b>02</b><div><h3>学习网络在受扰后的判断</h3><p>给 138 个开发片段各加一次单站干扰，搜索 37 种处理规则。第二版选中超限点清零，正确报警恢复到 18/29。</p></div></div>
+<div class="callout"><b>03</b><div><h3>要求受扰后保留原判断</h3><p>只改变学习目标，网络的原始回答成为干扰后的目标。程序选择左右各屏蔽 31 毫秒，在 O3b 上达到 23/29。</p></div></div>
+</div>
+<div><h3>第一次独立检验　/　O4a</h3>
+<table><thead><tr><th>方法</th><th>选段且定位</th><th>正确报警</th></tr></thead>
+<tbody>__FIRST__</tbody></table>
+<p class="note" style="margin-top:13px">分母各 75 组，另有 150 个背景。表内四种方法在这些背景中都没有过线。O3b 已用于修改方法和校准，不能当作独立结果。</p>
+</div>
+</div>
+<div class="plain"><b>04　把绝对分数改成相对分数。</b>　第三版背景峰值中位数从 O3b 的 5.10 降至 O4a 的 4.25。研究者据此把单段最高响应除以同段平均响应。时间位置不变，分数尺度更稳定。改过程序，就需要换一批数据测试。</div>
+<footer><span>选段且定位要求得分严格胜过两段背景，且时间误差不超过 200 毫秒</span><span>03　/　06</span></footer>
+</section>
+<section>
+<div class="meta"><b>03 　 / 　 HOLDOUT</b><span>第二次独立检验　 /　 O4b 与 O4c</span></div>
+<h2>程序能找到事件，物理方法依旧很强。</h2>
+<p class="sub">两个新观测期分别纳入 86、59 组。每种方法用自己的 O3b 背景分布确定报警线，阈值保持不变。</p>
+<table><thead><tr><th>每次只给一个双路片段</th><th>选段且定位 / 145</th><th>正确报警 / 145</th><th>背景误报 / 290</th><th>错时报警 / 145</th></tr></thead>
+<tbody>__LATER__</tbody></table>
+<div class="half" style="margin-top:21px">
+<div><h3>如何读 118 对 110</h3><p>两者都通过 102 组。仅代码通过 16 组，仅网络通过 8 组。双侧精确符号检验 p = 0.152，不能确认代码的总体优势。若不考核时间，网络选对 128 组，第四版选对 126 组。</p></div>
+<div><h3>多报 31 个真事件，也多报 8 段背景</h3><p>把误报都调到 5 段，再回看正确报警数，网络 75、第四版 95、无教师程序 107。这是事后按留出分数重选阈值，不能当成预先固定的成绩。</p></div>
+</div>
+<div class="plain">把教师的升频、降频答复互换，选段且定位从 118 降至 58。方向确实有用。直接使用物理定律的对照达到 126，说明这项知识也可从已有科学方法获得。</div>
+<footer><span>短片背景不能支持年误警率、在线观测灵敏度或新天文发现的推断</span><span>04　/　06</span></footer>
+</section>
+<section class="dark">
+<div class="meta"><b>04 　 / 　 COUNTEREXAMPLE</b><span>在看过失败之后　 /　 仅作复盘</span></div>
+<h2>真信号太强，代码把它当成了干扰。</h2>
+<p class="sub">GW250114_082203　·　目录时刻在片段第 4.580 秒。两座探测站都越过了单站尖峰门槛。</p>
+__WAVE__
+<div class="half" style="margin-top:17px;margin-bottom:11px">
+<div><h3>第四版　 /　 前后各屏蔽 31 ms</h3><div class="revision">7.409 s　·　偏差 2.83 s</div><p>两站同时到达的真实信号被一起删除。程序在后面选中了一处背景起伏。</p></div>
+<div><h3>复盘版　 /　 保护两站同时增强</h3><div class="revision" style="color:var(--aqua)">4.597 s　·　偏差 17 ms</div><p>若另一站在约 10 ms 内也越线，保留该样本。单站尖峰仍然沿用原来的屏蔽规则。</p></div>
+</div>
+<div class="plain">全部 295 组重新回放，只有 2 组发生变化。修复由看过的失败触发，尚未获得独立验证。打开离线实验，点击“复现一次误判”，可以逐步重算这个过程。</div>
+<footer><span>GWOSC　 /　 实测 H1、L1 白化信号　·　仅示意事件附近的局部时窗</span><span>05　/　06</span></footer>
+</section>
+<section>
+<div class="meta"><b>05 　 / 　 FIELD NOTES</b><span>复验与后续选题　 /　 HL 独立研究</span></div>
+<h2>下一集，给程序两张照片和一把尺。</h2>
+<p class="sub">双目视觉能把推断变成可检验的距离。尤其值得看的是，当栏杆遮挡背景时，程序知不知道自己看不见。</p>
+<div class="half" style="margin-top:20px;margin-bottom:12px">
+<div>
+<div class="callout"><b>02</b><div><h3>双目测距</h3><p>用 RAFT-Stereo 的响应提炼匹配与拒绝规则，在未见场景按像素真值核对。让观众直接读距离和误差。</p></div></div>
+<div class="callout"><b>03</b><div><h3>在背景噪声里听清一句话</h3><p>比较神经降噪、代码与经典滤波。保留说话人和场地留出，检查音节损失及端到端延迟。</p></div></div>
+<div class="callout"><b>04</b><div><h3>千车让路</h3><p>从训练好的多智能体策略提炼局部让行。改变仓库瓶颈，记录碰撞、死锁和最后一台车的到达时刻。</p></div></div>
+<div class="callout"><b>05</b><div><h3>涡旋的下一帧</h3><p>从神经算子提炼流体更新方程，考验跨分辨率、长程误差与守恒。以上四集均为研究计划。</p></div></div>
+</div>
+<div class="copy">
+<h3>本集的执行成本</h3>
+<p>同一 AMD EPYC 逻辑核心，46 组开发数据，共 138 段。热运行中位数。原生 C 与 PyTorch 采用同一预处理。未计下载、解码和冷启动。</p>
+<div class="machine"><div><p>单段推理</p><b>152 → 4.44</b><p>毫秒</p></div><div><p>白化加三段推理</p><b>482 → 31</b><p>毫秒</p></div></div>
+<p>第四版源码 5,061 字节，Wasm 3,642 字节，线性内存约 1.94 MiB。文件内不含神经层。原始数据解码、白化和网页显示另计。</p>
+<p>离线复验包附 885 段输入。在 cpu 目录执行 <b>node run.mjs</b>，可用 CPU 重新计算，无需模型、GPU、密钥或网络。</p>
+</div></div>
+<div class="tiny">数据与出处　<a href="https://gwosc.org/acknowledgement/">GWOSC · LIGO / Virgo / KAGRA</a>，按 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 使用并处理。采用 GWTC-1、2.1、3、4.0、5.0、6.0 目录。<br>
+模型与方法　<a href="https://arxiv.org/abs/2209.11146">Schäfer 等，MLGWSC-1</a>　·　<a href="https://github.com/gwastro/ml-mock-data-challenge-1/tree/6d5e62fdf866126cde53c10e198d8897731fb841/submissions/TPI_FSU_Jena">TPI FSU Jena 实现与权重</a>。前端和计分为本研究改写，完整致谢与逐事件结果见复验包。</div>
+<footer><span>下一步检验可以跨任务复用的学习方法</span><span>06　/　06</span></footer>
+</section>
+</body></html>

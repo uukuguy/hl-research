@@ -1,0 +1,42 @@
+{
+  "artifact": {
+    "cpu/hl_robust.c": "5b6f7778250bfda827fbc2abcf8efa786f2b36cce07e4467fcc47de16eedcfb9",
+    "cpu/hl_robust.wasm": "cb9aabe05009244765b9f217609222f721eb0022d829c947f1fd9c241865d2aa",
+    "profile-index.npy": "996d5c9ca39e1e4e5e55c072b784c127502835524f31f488fe720ecb85a87cac",
+    "responses.npz": "17ed99330dc93a41d30b251549782a73d9e2450a84f87e664317a13e2119ef65",
+    "robust.bin": "5aad040991e22d85a9778c99b2a32327956e620fc8fd4b8a513f3d055dd3179d"
+  },
+  "settings": {
+    "base": 18100000,
+    "methods": [
+      "robust",
+      "blind",
+      "hold",
+      "bc",
+      "shield",
+      "dapg"
+    ],
+    "modes": [
+      "original",
+      "bias",
+      "offset",
+      "mass",
+      "together",
+      "wide"
+    ],
+    "n": 384,
+    "wide": 18200000
+  },
+  "source": {
+    "audit.py": "2d1144fbf25ebda21938e6679657fa5ae49fdf275bdefa7dc107c41486354ed0",
+    "freeze/adroit-v1.json": "e101951ef38839d99da301c00ba1b28d54821f1cdaf98feba91bb6293badc9fd",
+    "generalize/PROTOCOL.md": "0052789294c6b49c3124e7fb6addd05b611826d331ce610a64ff7dbb15afbacb",
+    "generalize/compact.py": "c1fe26247d3ee496038a22b823f29951aeb1c89a20d7bdff04fd8b36c969fbf4",
+    "generalize/judge.py": "9a08c7242f13890e9bc2c74f768ccc9fb4789e1b296ea0f8baf4efeb89c9554f",
+    "generalize/make.py": "df595ffcdd3d9092a02f757e904f2d354158b1880a75fde490b027d9c71867e4",
+    "generalize/probe.py": "a33dfc3085bf97fa619ce32628130c1840cfb1bd4f7f13a51f3d96e66f7568f2",
+    "generalize/repair.py": "b173453922ccc1dd74005fc55bc98b99b58033ecfb14ac012d2412eced96d369",
+    "generalize/response.py": "d58a3843e9b1542373797072193eba4cbcaf8408a6fc0ece9054f507fe0f6786",
+    "generalize/robust.h": "ffc4a16aae28fc1dd090f03629e6e6f550e8e8c6d05efbefa3f4d37b28777125"
+  }
+}

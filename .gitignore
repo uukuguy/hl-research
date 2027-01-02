@@ -10,10 +10,15 @@ wheels/
 .venv
 .worktrees/
 /data/
+/experiments/atlas/hand/data/
 tmp/
 .cloud/
 .codex/
 .env
+.env~
+.env.*
+!.env.example
+..env.swp
 .DS_Store
 
 # Local persistent gateway cache
@@ -38,3 +43,7 @@ output/playwright/
 /findings.md
 /progress.md
 /task_plan.md
+
+# Local hosting project links and code quality caches
+.vercel/
+.ruff_cache/

@@ -1,0 +1,132 @@
+{
+  "chirp": {
+    "bytes": 3285,
+    "memory": 2031616,
+    "learn": {
+      "n": 46,
+      "localized": 45,
+      "wins": 45,
+      "timed_trigger": 0,
+      "false": 0
+    },
+    "cal": {
+      "n": 29,
+      "localized": 26,
+      "wins": 23,
+      "timed_trigger": 0,
+      "false": 2
+    },
+    "test": {
+      "n": 75,
+      "localized": 66,
+      "wins": 66,
+      "timed_trigger": 0,
+      "false": 0
+    },
+    "maxDelta": 0
+  },
+  "guard": {
+    "bytes": 3447,
+    "memory": 2031616,
+    "learn": {
+      "n": 46,
+      "localized": 45,
+      "wins": 45,
+      "timed_trigger": 41,
+      "false": 1
+    },
+    "cal": {
+      "n": 29,
+      "localized": 26,
+      "wins": 26,
+      "timed_trigger": 18,
+      "false": 2
+    },
+    "test": {
+      "n": 75,
+      "localized": 66,
+      "wins": 66,
+      "timed_trigger": 14,
+      "false": 0
+    },
+    "maxDelta": 0
+  },
+  "stable": {
+    "bytes": 3441,
+    "memory": 2031616,
+    "learn": {
+      "n": 46,
+      "localized": 45,
+      "wins": 45,
+      "timed_trigger": 44,
+      "false": 9
+    },
+    "cal": {
+      "n": 29,
+      "localized": 27,
+      "wins": 27,
+      "timed_trigger": 23,
+      "false": 2
+    },
+    "test": {
+      "n": 75,
+      "localized": 66,
+      "wins": 66,
+      "timed_trigger": 16,
+      "false": 0
+    },
+    "maxDelta": 0
+  },
+  "pure": {
+    "bytes": 3563,
+    "memory": 2031616,
+    "learn": {
+      "n": 46,
+      "localized": 45,
+      "wins": 45,
+      "timed_trigger": 44,
+      "false": 9
+    },
+    "cal": {
+      "n": 29,
+      "localized": 28,
+      "wins": 28,
+      "timed_trigger": 24,
+      "false": 2
+    },
+    "test": {
+      "n": 75,
+      "localized": 68,
+      "wins": 64,
+      "timed_trigger": 26,
+      "false": 0
+    },
+    "maxDelta": 0
+  },
+  "stable_reverse": {
+    "bytes": 3451,
+    "memory": 2031616,
+    "learn": {
+      "n": 46,
+      "localized": 31,
+      "wins": 28,
+      "timed_trigger": 26,
+      "false": 17
+    },
+    "cal": {
+      "n": 29,
+      "localized": 13,
+      "wins": 9,
+      "timed_trigger": 7,
+      "false": 2
+    },
+    "test": {
+      "n": 75,
+      "localized": 43,
+      "wins": 30,
+      "timed_trigger": 3,
+      "false": 0
+    },
+    "maxDelta": 0
+  }
+}

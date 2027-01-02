@@ -1,0 +1,67 @@
+{
+  "tiny": {
+    "rows": 20,
+    "bytes": 240,
+    "grid": 301,
+    "grid_max": 0.30771539240449863,
+    "angular_net_bound": 0.31242943761240893,
+    "threshold": 0.31622776601683794,
+    "radius_excess": -8.714375348938853e-05,
+    "max_gap": 0.07361679019631254,
+    "sphere_clearance": 0.004363545321652312,
+    "target_clearance": 0.005931657180021449,
+    "conditional": true
+  },
+  "shield": {
+    "rows": 26,
+    "bytes": 312,
+    "grid": 301,
+    "grid_max": 0.3090878939958184,
+    "angular_net_bound": 0.3138019392037287,
+    "threshold": 0.31622776601683794,
+    "radius_excess": -0.0005245170560845844,
+    "max_gap": 0.06882507988515517,
+    "sphere_clearance": -0.0031806398719818885,
+    "target_clearance": 0.014437192680558472,
+    "conditional": true
+  },
+  "bits": {
+    "rows": 26,
+    "bytes": 338,
+    "grid": 301,
+    "grid_max": 0.30831442257012887,
+    "angular_net_bound": 0.31302846777803917,
+    "threshold": 0.31622776601683794,
+    "radius_excess": -8.775110272220537e-05,
+    "max_gap": 0.0737650388091678,
+    "sphere_clearance": 0.004393196242190284,
+    "target_clearance": 0.004393196242190284,
+    "conditional": true
+  },
+  "stable": {
+    "rows": 42,
+    "bytes": 3234,
+    "grid": 151,
+    "grid_max": 0.2984175391382067,
+    "angular_net_bound": 0.30784562955402733,
+    "threshold": 0.31622776601683794,
+    "radius_excess": -0.00012324142840559145,
+    "max_gap": 0.07478930686145317,
+    "sphere_clearance": 0.011021729670473088,
+    "target_clearance": 0.011021729670473088,
+    "conditional": true
+  },
+  "exploration": {
+    "rows": 32,
+    "bytes": 2432,
+    "grid": 151,
+    "grid_max": 0.3045932207076996,
+    "angular_net_bound": 0.3140213111235203,
+    "threshold": 0.31622776601683794,
+    "radius_excess": -1.1746721574644198e-05,
+    "max_gap": 0.07312795182060697,
+    "sphere_clearance": 0.009364690032556341,
+    "target_clearance": 0.009364690032556341,
+    "conditional": true
+  }
+}

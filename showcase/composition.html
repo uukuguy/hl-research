@@ -1,0 +1,55 @@
+<div class="rig overlap" id="rig">
+  <div class="dust" aria-hidden="true"></div>
+  <img class="ghost horizontal" src="assets/adroit/p0.webp" width="1920" height="1440" alt="">
+  <img class="ghost rising" src="assets/adroit/p30.webp" width="1920" height="1440" alt="">
+  <img class="grasp" src="assets/adroit/200.webp" width="1920" height="1440" alt="Adroit 仿真手稳住一支接近竖直的橙色笔，两道淡影与金色笔端轨迹来自同一次仿真。" data-en-alt="The simulated Adroit hand steadies an upright orange pen. Earlier poses are superimposed with the measured path of the pen cap.">
+  <svg class="cap-track" viewBox="0 0 800 600" fill="none" aria-hidden="true">
+    <defs>
+      <polyline id="cap-path" points="__CAP_TRACK__" pathLength="100" stroke-linecap="round" stroke-linejoin="round"/>
+      <linearGradient id="cap-ink" gradientUnits="userSpaceOnUse" x1="247" y1="120" x2="664" y2="120">
+        <stop offset="0" stop-color="#ff7a27" stop-opacity=".56"/>
+        <stop offset=".26" stop-color="#fff4d6"/>
+        <stop offset=".45" stop-color="#ffcf77"/>
+        <stop offset=".8" stop-color="#ff9b47"/>
+        <stop offset="1" stop-color="#ff722c" stop-opacity=".74"/>
+      </linearGradient>
+      <radialGradient id="cap-spark">
+        <stop offset="0" stop-color="#fff9de"/>
+        <stop offset=".13" stop-color="#ffe9ac" stop-opacity=".97"/>
+        <stop offset=".38" stop-color="#ff8a32" stop-opacity=".50"/>
+        <stop offset="1" stop-color="#ff621c" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="cap-blur" x="-20%" y="-100%" width="140%" height="300%"><feGaussianBlur stdDeviation="3"/></filter>
+      <filter id="cap-halo" x="-20%" y="-100%" width="140%" height="300%"><feGaussianBlur stdDeviation="8"/></filter>
+    </defs>
+    <g class="ink">
+      <use href="#cap-path" stroke="#ff7626" opacity=".24" stroke-width="10" filter="url(#cap-halo)"/>
+      <use href="#cap-path" stroke="#ff8823" opacity=".45" stroke-width="3.3" filter="url(#cap-blur)"/>
+      <use href="#cap-path" stroke="#ff8c40" opacity=".55" stroke-width="1.05"/>
+      <use href="#cap-path" stroke="url(#cap-ink)" stroke-width="1.7" stroke-dasharray="0 32 68 0"/>
+    </g>
+    <g id="cap-pointer" transform="translate(363.685 117.534)">
+      <circle r="16" fill="url(#cap-spark)"/>
+      <circle r="2.5" fill="#fff7e5"/>
+    </g>
+  </svg>
+  <svg class="sight" viewBox="0 0 800 600" fill="none" aria-hidden="true">
+    <g stroke="currentColor" stroke-width="1" opacity=".85">
+      <path stroke-dasharray="3 5" d="M363.7 110V43"/>
+      <path d="M357 51H370M363.7 45V57"/>
+      <path opacity=".7" d="M360 51H266L226 91H181"/>
+      <path opacity=".6" d="M377 412H265L224 371H192"/>
+      <path class="previous" d="M508 173V125M508 100V81L533 56H584M625 139H679L711 107H774"/>
+    </g>
+    <g fill="currentColor">
+      <circle cx="363.7" cy="51" r="2"/><circle cx="377" cy="412" r="2"/>
+      <circle class="previous" cx="508" cy="173" r="2"/><circle class="previous" cx="625" cy="139" r="2"/>
+    </g>
+    <g class="aim-labels" font-family="Plex,monospace" font-size="13" fill="currentColor">
+      <text x="182" y="81">+Z</text>
+      <text class="previous" x="535" y="47">0.00 s</text>
+      <text class="previous" x="717" y="97">0.30 s</text>
+      <text x="192" y="361">2.00 s</text>
+    </g>
+  </svg>
+</div>

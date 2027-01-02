@@ -1,0 +1,280 @@
+{
+  "relative": {
+    "bytes": 3642,
+    "memory": 2031616,
+    "learn": {
+      "n": 46,
+      "localized": 45,
+      "wins": 45,
+      "timed_trigger": 42,
+      "false": 4
+    },
+    "cal": {
+      "n": 29,
+      "localized": 27,
+      "wins": 27,
+      "timed_trigger": 25,
+      "false": 2
+    },
+    "test": {
+      "n": 75,
+      "localized": 66,
+      "wins": 64,
+      "timed_trigger": 57,
+      "false": 7
+    },
+    "o4b": {
+      "n": 86,
+      "localized": 76,
+      "wins": 69,
+      "timed_trigger": 62,
+      "false": 9
+    },
+    "o4c": {
+      "n": 59,
+      "localized": 54,
+      "wins": 49,
+      "timed_trigger": 44,
+      "false": 4
+    },
+    "maxDelta": 0
+  },
+  "stable": {
+    "bytes": 3441,
+    "memory": 2031616,
+    "learn": {
+      "n": 46,
+      "localized": 45,
+      "wins": 45,
+      "timed_trigger": 44,
+      "false": 9
+    },
+    "cal": {
+      "n": 29,
+      "localized": 27,
+      "wins": 27,
+      "timed_trigger": 23,
+      "false": 2
+    },
+    "test": {
+      "n": 75,
+      "localized": 66,
+      "wins": 66,
+      "timed_trigger": 16,
+      "false": 0
+    },
+    "o4b": {
+      "n": 86,
+      "localized": 76,
+      "wins": 68,
+      "timed_trigger": 38,
+      "false": 7
+    },
+    "o4c": {
+      "n": 59,
+      "localized": 54,
+      "wins": 48,
+      "timed_trigger": 23,
+      "false": 1
+    },
+    "maxDelta": 0
+  },
+  "pure": {
+    "bytes": 3563,
+    "memory": 2031616,
+    "learn": {
+      "n": 46,
+      "localized": 45,
+      "wins": 45,
+      "timed_trigger": 44,
+      "false": 9
+    },
+    "cal": {
+      "n": 29,
+      "localized": 28,
+      "wins": 28,
+      "timed_trigger": 24,
+      "false": 2
+    },
+    "test": {
+      "n": 75,
+      "localized": 68,
+      "wins": 64,
+      "timed_trigger": 26,
+      "false": 0
+    },
+    "o4b": {
+      "n": 86,
+      "localized": 80,
+      "wins": 73,
+      "timed_trigger": 42,
+      "false": 7
+    },
+    "o4c": {
+      "n": 59,
+      "localized": 55,
+      "wins": 53,
+      "timed_trigger": 27,
+      "false": 0
+    },
+    "maxDelta": 0
+  },
+  "relative_physics": {
+    "bytes": 3764,
+    "memory": 2031616,
+    "learn": {
+      "n": 46,
+      "localized": 45,
+      "wins": 45,
+      "timed_trigger": 42,
+      "false": 2
+    },
+    "cal": {
+      "n": 29,
+      "localized": 28,
+      "wins": 28,
+      "timed_trigger": 25,
+      "false": 2
+    },
+    "test": {
+      "n": 75,
+      "localized": 68,
+      "wins": 61,
+      "timed_trigger": 59,
+      "false": 1
+    },
+    "o4b": {
+      "n": 86,
+      "localized": 80,
+      "wins": 73,
+      "timed_trigger": 65,
+      "false": 8
+    },
+    "o4c": {
+      "n": 59,
+      "localized": 55,
+      "wins": 53,
+      "timed_trigger": 47,
+      "false": 0
+    },
+    "maxDelta": 0
+  },
+  "relative_reverse": {
+    "bytes": 3652,
+    "memory": 2031616,
+    "learn": {
+      "n": 46,
+      "localized": 31,
+      "wins": 29,
+      "timed_trigger": 19,
+      "false": 2
+    },
+    "cal": {
+      "n": 29,
+      "localized": 13,
+      "wins": 9,
+      "timed_trigger": 6,
+      "false": 2
+    },
+    "test": {
+      "n": 75,
+      "localized": 43,
+      "wins": 29,
+      "timed_trigger": 10,
+      "false": 4
+    },
+    "o4b": {
+      "n": 86,
+      "localized": 46,
+      "wins": 34,
+      "timed_trigger": 23,
+      "false": 5
+    },
+    "o4c": {
+      "n": 59,
+      "localized": 31,
+      "wins": 24,
+      "timed_trigger": 11,
+      "false": 1
+    },
+    "maxDelta": 0
+  },
+  "chirp": {
+    "bytes": 3285,
+    "memory": 2031616,
+    "learn": {
+      "n": 46,
+      "localized": 45,
+      "wins": 45,
+      "timed_trigger": 0,
+      "false": 0
+    },
+    "cal": {
+      "n": 29,
+      "localized": 26,
+      "wins": 23,
+      "timed_trigger": 0,
+      "false": 2
+    },
+    "test": {
+      "n": 75,
+      "localized": 66,
+      "wins": 66,
+      "timed_trigger": 0,
+      "false": 0
+    },
+    "maxDelta": 0
+  },
+  "guard": {
+    "bytes": 3447,
+    "memory": 2031616,
+    "learn": {
+      "n": 46,
+      "localized": 45,
+      "wins": 45,
+      "timed_trigger": 41,
+      "false": 1
+    },
+    "cal": {
+      "n": 29,
+      "localized": 26,
+      "wins": 26,
+      "timed_trigger": 18,
+      "false": 2
+    },
+    "test": {
+      "n": 75,
+      "localized": 66,
+      "wins": 66,
+      "timed_trigger": 14,
+      "false": 0
+    },
+    "maxDelta": 0
+  },
+  "stable_reverse": {
+    "bytes": 3451,
+    "memory": 2031616,
+    "learn": {
+      "n": 46,
+      "localized": 31,
+      "wins": 28,
+      "timed_trigger": 26,
+      "false": 17
+    },
+    "cal": {
+      "n": 29,
+      "localized": 13,
+      "wins": 9,
+      "timed_trigger": 7,
+      "false": 2
+    },
+    "test": {
+      "n": 75,
+      "localized": 43,
+      "wins": 30,
+      "timed_trigger": 3,
+      "false": 0
+    },
+    "maxDelta": 0
+  }
+}
