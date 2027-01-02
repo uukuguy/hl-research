@@ -1,0 +1,87 @@
+"""Interaction tests for self-contained labs, both live and offline."""
+
+from playwright.sync_api import expect
+
+
+def narrow(page):
+    for width in (360, 390, 790, 1440):
+        page.set_viewport_size({"width": width, "height": 820})
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"), (
+            width
+        )
+    expect(page.locator("#notice")).to_be_hidden()
+
+
+def dispatch(page, selector, value):
+    page.locator(selector).evaluate(
+        "(e,x)=>{e.value=x??e.max;e.dispatchEvent(new Event('input',{bubbles:true}))}",
+        value,
+    )
+
+
+def flight(page):
+    loc = page.locator
+    expect(loc("#go")).to_be_enabled()
+    narrow(page)
+    keys = set()
+
+    def draw():
+        key = loc("#key").text_content()
+        gates, wind = key.split("-")
+        assert len(gates) == len(wind) == 8 and int(gates, 16) and int(wind, 16)
+        assert gates not in keys and wind not in keys
+        keys.update([gates, wind])
+        return key
+
+    draw()
+    for _ in range(8):
+        loc("#shuffle").click()
+        draw()
+    loc("#seed summary").click()
+    loc("#entry").fill("00000000-aaaaaaaa")
+    loc("#restore").click()
+    expect(loc("#invalid")).not_to_be_empty()
+    key = "46A1D523-DB4E2795"
+    loc("#entry").fill(key)
+    loc("#restore").click()
+    expect(loc("#key")).to_have_text(key)
+    expect(loc("#should")).to_contain_text("5.0")
+    loc("#go").click()
+    expect(loc("#go")).to_have_text("暂停")
+    loc("#go").click()
+    expect(loc("#go")).to_have_text("继续")
+    dispatch(page, "#scrub", None)
+    expect(loc("#elapsed")).to_have_text("16.29")
+    expect(loc("#gates")).to_have_text("09")
+    loc("#gatelist button").nth(3).click()
+    expect(loc("#gates")).to_have_text("04")
+    expect(loc("#section")).to_be_visible()
+    loc("#section").click()
+    loc("#pace").select_option("6")
+    dispatch(page, "#scrub", None)
+    expect(loc("#elapsed")).to_have_text("4.68")
+    expect(loc("#finish")).to_contain_text("03")
+    expect(loc("#gates")).to_have_text("02")
+    assert float(loc("#space").text_content()) < 0
+    for name in ("wide", "fpv", "chase"):
+        cam = loc(f'[data-view="{name}"]')
+        cam.click()
+        expect(cam).to_have_attribute("aria-pressed", "true")
+    loc("#replay").click()
+    expect(loc("#key")).to_have_text(key)
+    dispatch(page, "#scrub", None)
+    loc("#go").click()
+    assert draw() != key
+    expect(loc("#go")).to_have_text("暂停")
+    loc("#go").click()
+    loc("#language").click()
+    expect(loc("#shuffle")).to_contain_text("New course")
+    narrow(page)
+    assert "undefined" not in loc("#choices").text_content()
+    print(
+        "Flight: new draws, replay, gate clearance, policy, pace and cameras passed",
+        flush=True,
+    )
+
+
+STUDIES = {"flight": flight}

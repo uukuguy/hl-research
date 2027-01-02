@@ -1,0 +1,110 @@
+"""A strict list of offline studies. No remote assets, fetches or extra runtimes."""
+
+import base64
+import gzip
+import json
+import re
+from hashlib import sha256
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+FONTS = ROOT / "showcase/assets/fonts"
+LABS = ("flight",)
+PINS = {
+    "flight/race.wasm": "97347d0e5a8bf019f54a81c35f32ec71b1b723eb5c9057f28e19c28a4b10830d",
+    "flight/three.js.gz": "4f918e7b73c7806d4c52d83af461b85e602c5ee46ff7604ed568e77bc8b56561",
+}
+
+
+def data(content):
+    return base64.b64encode(content).decode("ascii")
+
+
+def compact(obj):
+    return json.dumps(
+        obj, ensure_ascii=False, separators=(",", ":"), allow_nan=False
+    ).replace("<", r"\u003c")
+
+
+def render(name, *, movie=False):
+    if name not in LABS:
+        raise ValueError(name)
+    path = ROOT / "experiments" / name
+
+    def plain(src):
+        f = path / src
+        if f.is_symlink() or f.resolve().parent != path:
+            raise ValueError(src)
+        return f.read_text()
+
+    def binary(src):
+        f = path / src
+        digest = PINS[name + "/" + src]
+        raw = f.read_bytes()
+        if sha256(raw).hexdigest() != digest:
+            raise ValueError(f"Review the build of {name}/{src}")
+        return raw
+
+    fonts = []
+    notices = []
+    for key, family, weight in (
+        ("Manrope", "manrope", "400 800"),
+        ("Space", "space-grotesk", "400 700"),
+        ("Plex", "plex", "400"),
+    ):
+        bits = data((FONTS / (family + ".woff2")).read_bytes())
+        fonts.append(
+            "@font-face{font-family:"
+            + key
+            + ";font-weight:"
+            + weight
+            + ";font-display:swap;src:url(data:font/woff2;base64,"
+            + bits
+            + ") format('woff2')}"
+        )
+        notices.append((FONTS / (family + "-LICENSE.txt")).read_text())
+    script = [(HERE / "labs.mjs").read_text()]
+    if name == "flight":
+        notices += [
+            plain(k + "-LICENSE.txt") for k in ("THREE", "FLIGHTMARE", "RUNTIME")
+        ]
+        script += [
+            gzip.decompress(binary("three.js.gz")).decode(),
+            "const raceBytes = unpack('" + data(binary("race.wasm")) + "');",
+            "const speedRule = "
+            + compact(json.loads(plain("policies.json"))["policies"]["teacher"])
+            + ";",
+            plain("race.mjs"),
+            plain("draw.mjs"),
+            plain("scene.mjs"),
+            plain("projection.mjs"),
+        ]
+    script.append(plain("movie.mjs" if movie else "lab.mjs"))
+    body = plain("lab.html")
+    intro = (HERE / "labs.css").read_text()
+    content = "\n".join(script)
+    if re.search(r"</script\b", content, re.IGNORECASE):
+        raise ValueError("Inline code must not close its script element")
+    for slot, value in (
+        ("CSS", "\n".join(fonts + [intro, plain("lab.css")])),
+        ("SCRIPT", content),
+        ("LICENSE", "<!--\n" + "\n".join(notices).replace("-->", "-- >") + "\n-->"),
+    ):
+        marker = "@@" + slot + "@@"
+        if body.count(marker) != 1:
+            raise ValueError(marker)
+        body = body.replace(marker, value)
+    return body
+
+
+def publish(labs):
+    labs.mkdir(exist_ok=True, parents=True)
+    for name in LABS:
+        (labs / (name + ".html")).write_text(render(name))
+
+
+if __name__ == "__main__":
+    import sys
+
+    publish(Path(sys.argv[1]))

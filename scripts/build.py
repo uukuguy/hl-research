@@ -10,6 +10,11 @@ import re
 import shutil
 from pathlib import Path
 
+if __package__:
+    from . import labpack
+else:
+    import labpack
+
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / "showcase"
 EXPERIMENTS = ROOT / "experiments"
@@ -124,9 +129,9 @@ def include(html, slot, src):
 
 
 def headers(out):
-    """Scope MuJoCo's Embind runtime to its one hash-checked, self-contained script."""
+    """Only each reviewed inline script is allowed in its respective lab."""
     config = read(WEB / "vercel.json")
-    for lab in ("hand", "chirp", "exam"):
+    for lab in ("hand", "chirp", "exam", *labpack.LABS):
         path = f"lab/{lab}.html"
         contents = (out / path).read_text()
         scripts = re.findall(
@@ -143,10 +148,11 @@ def headers(out):
             "hand": " 'unsafe-eval'",
             "chirp": " 'wasm-unsafe-eval'",
             "exam": "",
+            "flight": " 'wasm-unsafe-eval'",
         }[lab]
         resources = (
             "font-src data:; "
-            if lab == "exam"
+            if lab in ("exam", "flight")
             else "worker-src blob:; media-src blob:; "
         )
         csp = (
@@ -218,6 +224,7 @@ def assemble(destination, origin, draft=False):
         lab = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(lab)
         lab.write(out / f"lab/{name}.html")
+    labpack.publish(out / "lab")
     headers(out)
     print("Output", out, "files", sum(1 for f in out.rglob("*") if f.is_file()))
 

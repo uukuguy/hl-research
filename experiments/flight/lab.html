@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark"><title>HL 06 · 穿过最后一道门 · Through the last gate</title>
+<link rel="icon" href="data:,"><style>@@CSS@@</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+ <span class="brand"><i></i>Heuristic Learning</span>
+ <span class="mono">SEASON 01 &nbsp;/&nbsp; LAB 06</span>
+ <span class="push"></span><a id="home" href="/#season" data-en="Season one" hidden>第一季</a>
+ <button id="language" aria-label="Language">EN</button>
+</nav>
+<p id="notice" role="alert" hidden></p>
+<main>
+<header>
+ <div><div class="eyebrow">06 / QUADROTOR &nbsp; / &nbsp; FLIGHTMARE</div>
+ <h1 data-en="Through the last gate">穿过最后一道门</h1></div>
+ <div class="startTools">
+ <label for="pace" class="subtle" data-en="Target pace">参考速度</label><select id="pace"><option value="hl">HL</option></select>
+ <button id="shuffle" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h3c5 0 6 10 11 10h4m-3.5-3.5L21 17l-3.5 3.5M3 17h3q2 0 4-3m4-4q1-3 4-3h3l-3.5-3.5M21 7l-3.5 3.5"/></svg><span data-en="New course">换一组门</span></button>
+ </div>
+</header>
+<div class="cockpit" id="theater">
+ <section class="screen" aria-label="3D">
+  <canvas id="view" aria-label="Flightmare simulation"></canvas>
+  <div class="hud">
+    <div class="ticker"><i></i><span id="state">INIT</span></div>
+    <div class="segment" id="cameras">
+      <button data-view="chase" aria-pressed="true" data-en="Chase">跟飞</button>
+      <button data-view="fpv" aria-pressed="false" data-en="FPV">机载</button>
+      <button data-view="wide" aria-pressed="false" data-en="Course">全程</button>
+    </div>
+  </div>
+  <div class="readings">
+   <div><span class="caption" data-en="GATES">通过门数</span><strong id="gates">00</strong><span> / 09</span></div>
+   <div><span class="caption" data-en="TIME">飞行计时</span><strong id="elapsed">0.00</strong><span> s</span></div>
+   <div><span class="caption" data-en="SPEED">实时速度</span><strong id="speed">0.0</strong><span> m/s</span></div>
+   <div><span class="caption" data-en="TIGHTEST MARGIN">最小余量</span><strong id="space">—</strong><span> cm</span></div>
+  </div>
+  <div class="cross" hidden></div>
+  <canvas id="profile" aria-label="Gate positions seen from above"></canvas>
+  <button id="section" hidden><canvas width="350" height="404" id="crossing" aria-label="Gate clearance"></canvas></button>
+  <div id="finish" role="status" hidden></div>
+ </section>
+ <div class="desk">
+   <div id="gatelist"></div>
+   <div class="transport">
+    <button class="primary" id="go" disabled data-en="Fly">起飞</button>
+    <button id="replay" disabled data-en="Replay">复飞本局</button>
+    <input id="scrub" aria-label="飞行进度 / Elapsed time" type="range" min="0" max="1" value="0" step="any" disabled>
+    <label class="mono"><select id="rate" aria-label="回放速度 / Playback rate"><option value="0.25">¼×</option><option value="0.5">½×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label>
+    <button id="full" aria-label="Full screen" title="全屏 / Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></svg></button>
+   </div>
+ </div>
+</div>
+<div class="context">
+ <div><strong data-en="A fresh draw on every new run">每一局都重新抽签</strong><p data-en="All nine gates and the wind change. Switch pace to race the same draw. Pick a gate to inspect its crossing.">九道门的位置、大小和风场每局重抽。切换速度可同场比较，点门号查看通过瞬间。</p></div>
+ <details id="seed">
+  <summary><span data-en="Course & wind">赛道与风</span> <span id="key" class="mono"></span></summary>
+  <div class="keyRow"><input id="entry" type="text" spellcheck="false" maxlength="17" aria-label="Race ID" autocomplete="off"><button id="restore" data-en="Load">复现</button></div>
+  <div id="invalid" role="status"></div>
+ </details>
+</div>
+<section id="duel">
+ <div class="duelIntro"><div class="eyebrow">SAME COURSE / 01–09</div><h2 data-en="Race the same wind">同一阵风，换个速度</h2><p id="compareText"></p></div>
+ <div id="ledger"></div>
+</section>
+<details class="branches">
+ <summary><span data-en="Why this pace?">程序为什么选这一档？</span> <span id="should"></span></summary>
+ <div id="choices"></div>
+ <p class="subtle" data-en="Every row is a comparison in the generated program. It uses the course geometry alone. The pace stays fixed until the run ends. Numbers shown are rounded.">每行是生成程序中实际执行的一次判断。只读赛道几何数据，速度档在起飞前就已确定。显示数值经舍入。</p>
+</details>
+<section class="study">
+ <article><div class="eyebrow">01 / Policy</div><h2 data-en="One decision before takeoff">起飞前只决定一件事</h2><p data-en="A neural network learned failure risks in 9,216 simulated flights. We queried it on 2,048 further courses to write a small decision tree. The tree sees the gates and picks a pace. It cannot see the wind.">网络从 9,216 次模拟飞行中学习失败风险。再拿 2,048 条新赛道问它，生成一棵决策树。起飞前，树看九道门选一档速度，看不见风。</p></article>
+ <article><div class="eyebrow">02 / Holdout</div><h2 data-en="867 finishes in 1,024 draws">1,024 局，程序飞完 867 局</h2><p data-en="A failure costs 36 s. The code averaged 22.21 s versus 22.37 s for the network and 22.94 s at 4.1 m/s. The gap to the network is inconclusive. The slowest pace finished 971 times but averaged 24.59 s.">失败记 36 秒。程序场均 22.21 秒，网络 22.37 秒，固定 4.1 米/秒为 22.94 秒。与网络的差距还不足以下定论。最慢档飞完 971 局，场均 24.59 秒。</p></article>
+ <article><div class="eyebrow">03 / Physics</div><h2 data-en="What counts as a miss?">怎样算没过门？</h2><p data-en="At the gate plane the center must clear the rim by more than 17 cm. Flightmare runs locally at 50 Hz with state feedback and a 40 ms lag. The 3D model is illustrative. No vision, moving gates or real flight.">穿越门平面时，机体中心距内缘必须大于 17 厘米。浏览器本地运行 Flightmare，50 Hz 状态反馈，延迟 40 毫秒。机身外形仅作示意，未测试视觉、移动门或真实飞行。</p></article>
+</section>
+</main>
+<footer><span><span data-en="Offline simulation · Flightmare / WebAssembly · No neural inference">离线物理仿真 · Flightmare / WebAssembly · 运行时无神经推理</span></span><a href="https://github.com/uukuguy/hl-research/tree/main/experiments/flight" rel="noopener" target="_blank" data-en="Code, data & protocol ↗">代码、数据与评测协议 ↗</a></footer>
+</div>
+@@LICENSE@@
+<script type="module">@@SCRIPT@@</script>
+</body>
+</html>

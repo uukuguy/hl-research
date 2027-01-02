@@ -1,0 +1,9 @@
+{
+  "races": 1024,
+  "different_terminal_event": 0,
+  "different_gate_count": 0,
+  "max_time_delta_s": 7.62939453125e-06,
+  "max_clearance_delta_m": 2.1696090698242188e-05,
+  "max_peak_speed_delta": 3.1948089599609375e-05,
+  "mean_time_delta_s": 6.165355443954468e-07
+}

@@ -10,6 +10,11 @@ from urllib.request import urlopen
 
 from playwright.sync_api import expect, sync_playwright
 
+if __package__:
+    from .lab_checks import STUDIES
+else:
+    from lab_checks import STUDIES
+
 ROOT = Path(__file__).resolve().parents[1]
 TRIAL = json.loads((ROOT / "experiments/adroit_study/trace.json").read_bytes())
 TRACE = TRIAL["frames"]
@@ -380,7 +385,12 @@ def check(args):
                 page = new_page()
                 landing(page, root, args.draft)
                 page.context.close()
-            for name, fn in [("hand", hand), ("chirp", chirp), ("exam", exam)]:
+            for name, fn in [
+                ("hand", hand),
+                ("chirp", chirp),
+                ("exam", exam),
+                *STUDIES.items(),
+            ]:
                 if args.only not in ("all", name):
                     continue
                 for offline in [False, True] if args.offline_dir else [False]:
@@ -409,7 +419,9 @@ if __name__ == "__main__":
     )
     parser.add_argument("--chromium", default=shutil.which("chromium"))
     parser.add_argument(
-        "--only", choices=["all", "landing", "hand", "chirp", "exam"], default="all"
+        "--only",
+        choices=["all", "landing", "hand", "chirp", "exam", *STUDIES],
+        default="all",
     )
     parser.add_argument(
         "--draft",
