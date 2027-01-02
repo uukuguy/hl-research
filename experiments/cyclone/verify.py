@@ -54,7 +54,7 @@ def per_storm(ids, errors):
     return sid, np.bincount(ix, weights=errors[valid]) / np.bincount(ix)
 
 
-def actual_program(history, when):
+def actual_program(history, when, revision=False):
     day = (
         when.astype("datetime64[D]")
         - when.astype("datetime64[Y]").astype("datetime64[D]")
@@ -67,6 +67,8 @@ def actual_program(history, when):
     const forecasts=rows.map((row,i)=>pathOf(row,days[i]));
     console.log(JSON.stringify([performance.now()-start,forecasts]));
     """
+    if revision:
+        script = script.replace("./path.mjs", "./second.mjs")
     ms, paths = json.loads(
         subprocess.check_output(
             ["node", "--input-type=module", "-e", script],
@@ -78,20 +80,30 @@ def actual_program(history, when):
     return np.array(paths)
 
 
-def test(folder, part):
+def test(folder, part, revision=False):
     with np.load(folder / (part + ".npz")) as a:
         sid, history, when, x, v, future = (
             a[s] for s in ("sid", "history", "when", "x", "v", "future")
         )
     assert not set(sid) & set(np.load(folder / "train.npz")["sid"])
-    deploy = actual_program(history, when)
+    deploy = actual_program(history, when, revision)
     u = v[:, 0]
     start = history[:, -1:]
     rules = json.loads((folder / "rules.json").read_text())
     for name, rule in json.loads((ROOT / "trace.json").read_text())["study"].items():
         if rules[name] != rule:
             raise ValueError("frozen equation changed")
-    main = world(start, forward(rules["teacher"], x, u))
+    estimate = forward
+    linear = rules["all_linear"]
+    if revision:
+        from revise import project
+
+        rules = json.loads((folder / "revision.json").read_text())
+        for name, rule in json.loads((ROOT / "second.json").read_text()).items():
+            if rules[name] != rule:
+                raise ValueError("revision mismatch")
+        estimate = project
+    main = world(start, estimate(rules["teacher"], x, u))
     diff = np.linalg.norm(local(deploy, main), axis=-1).max()
     if diff >= 1.0e-6:
         raise ValueError("runtime disagreement")
@@ -101,8 +113,9 @@ def test(folder, part):
         "network": model,
         "program": deploy,
     }
-    for k in ("all_linear", "all_sparse", "direct", "shuffled"):
-        predictions[k] = world(start, forward(rules[k], x, u))
+    predictions["all_linear"] = world(start, forward(linear, x, u))
+    for k in ("all_sparse", "direct", "shuffled"):
+        predictions[k] = world(start, estimate(rules[k], x, u))
     result = {
         "storms": len(set(sid)),
         "windows": len(sid),
@@ -138,7 +151,7 @@ def test(folder, part):
             measures["turn"],
         )
     for seed in SEEDS:
-        pred = world(start, forward(rules["random" + str(seed)], x, u))
+        pred = world(start, estimate(rules["random" + str(seed)], x, u))
         _, e = per_storm(sid, score(pred, future)[:, 11])
         result["random72"].append(round(float(e.mean()), 3))
     # Descriptive paired interval, clustered by storm. Does not adjust for
@@ -160,6 +173,8 @@ def test(folder, part):
         }
     result["program_minus_baseline_72"] = diffs
     print(result["horizons"], float(np.mean(result["random72"])), diffs["all_sparse"])
+    if revision:
+        part += "-second"
     (folder / ("results-" + part + ".json")).write_text(
         json.dumps(result, indent=2) + "\n"
     )
@@ -170,4 +185,5 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("folder", type=Path)
     p.add_argument("--part", choices=("dev", "test"), default="dev")
+    p.add_argument("--revision", action="store_true")
     test(**vars(p.parse_args()))
