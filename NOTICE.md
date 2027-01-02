@@ -18,6 +18,10 @@ The [reproduction guide](experiments/atlas/REPRODUCE.md) lists the DAPG, Minari,
 
 See [GWOSC attribution, transforms and acknowledgements](experiments/chirp/NOTICE.md) and the [Apache 2.0 license](experiments/chirp/LICENSE-MLGWSC.txt) for the MLGWSC-1 reference work. The neural weights are fetched separately by the optional research pipeline. Our offline lab includes eight sets of processed H1/L1 samples from the [Gravitational Wave Open Science Center](https://gwosc.org/acknowledgement/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). These were resampled, whitened and cropped. The synthetic signal and optional disturbance in the orbit sandbox are generated separately at runtime. The audio uses instrument data and synthesized signals.
 
+## Gaokao mathematics pilot
+
+See the [public dataset audit and attribution](experiments/exam/COVERAGE.md) and [source revisions](experiments/exam/sources.json). The construction pilot uses the mathematical conditions of the 2024 New Curriculum Paper I, mathematics question 19. The diagrams, parameterized data, programs and exposition were prepared for this study. The repository does not distribute the question banks or exam scans.
+
 ## Typography
 
 [Space Grotesk](showcase/assets/fonts/space-grotesk-LICENSE.txt), [Manrope](showcase/assets/fonts/manrope-LICENSE.txt) and [IBM Plex Mono](showcase/assets/fonts/plex-LICENSE.txt) are included with their SIL Open Font License 1.1 notices. Chinese text uses local system fonts.

@@ -1,0 +1,75 @@
+{
+  "files": {
+    "2010-2022_Math_II_MCQs.json": 218,
+    "2010-2022_Math_I_MCQs.json": 214,
+    "2010-2022_Math_II_Fill-in-the-Blank.json": 86,
+    "2010-2022_Math_II_Open-ended_Questions.json": 122,
+    "2010-2022_Math_I_Fill-in-the-Blank.json": 81,
+    "2010-2022_Math_I_Open-ended_Questions.json": 123,
+    "GAOKAO-Bench-Updates-2023_Math_MCQs.json": 49,
+    "GAOKAO-Bench-Updates-2024_Math_MCQs.json": 43,
+    "GAOKAO-MM-2010-2023_Math_MCQs.json": 80
+  },
+  "records": 1016,
+  "legacy": {
+    "mc": 432,
+    "blank": 167,
+    "written": 245
+  },
+  "image_references": 142,
+  "2023_suspect_category_indices": [
+    7,
+    16,
+    41
+  ],
+  "overlap_2024": {
+    "I-2024": {
+      "items": 10,
+      "reference_items": 19,
+      "dataset_points": 50,
+      "covered_reference_points": 52,
+      "reference_points": 150,
+      "absent": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "absent_long_response_points": 77,
+      "weight_conflicts": [
+        9,
+        10
+      ],
+      "key_conflicts": []
+    },
+    "II-2024": {
+      "items": 11,
+      "reference_items": 19,
+      "dataset_points": 55,
+      "covered_reference_points": 58,
+      "reference_points": 150,
+      "absent": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "absent_long_response_points": 77,
+      "weight_conflicts": [
+        9,
+        10,
+        11
+      ],
+      "key_conflicts": []
+    }
+  }
+}

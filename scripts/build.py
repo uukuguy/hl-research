@@ -126,7 +126,7 @@ def include(html, slot, src):
 def headers(out):
     """Scope MuJoCo's Embind runtime to its one hash-checked, self-contained script."""
     config = read(WEB / "vercel.json")
-    for lab in ("hand", "chirp"):
+    for lab in ("hand", "chirp", "exam"):
         path = f"lab/{lab}.html"
         contents = (out / path).read_text()
         scripts = re.findall(
@@ -139,11 +139,20 @@ def headers(out):
         )
         # The official MuJoCo JS binding constructs invokers dynamically.
         # The detector needs WebAssembly compilation only.
-        capability = "'unsafe-eval'" if lab == "hand" else "'wasm-unsafe-eval'"
+        capability = {
+            "hand": " 'unsafe-eval'",
+            "chirp": " 'wasm-unsafe-eval'",
+            "exam": "",
+        }[lab]
+        resources = (
+            "font-src data:; "
+            if lab == "exam"
+            else "worker-src blob:; media-src blob:; "
+        )
         csp = (
-            f"default-src 'none'; script-src 'sha256-{digest}' {capability}; "
-            "worker-src blob:; style-src 'unsafe-inline'; img-src data:; "
-            "media-src blob:; connect-src 'none'; base-uri 'none'; "
+            f"default-src 'none'; script-src 'sha256-{digest}'{capability}; "
+            f"{resources}style-src 'unsafe-inline'; img-src data:; "
+            "connect-src 'none'; base-uri 'none'; "
             "frame-ancestors 'none'; form-action 'none'"
         )
         config["headers"].append(
@@ -202,12 +211,13 @@ def assemble(destination, origin, draft=False):
         "94844f2bc0a945df48e5b78fc3b8a5400d794a517df5aa6418b5cfc6d6a515a3",
     )
     (out / "lab/hand.html").write_bytes(adroit)
-    spec = importlib.util.spec_from_file_location(
-        "orbit", EXPERIMENTS / "chirp_orbit/build.py"
-    )
-    orbit = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(orbit)
-    orbit.write(out / "lab/chirp.html")
+    for name, directory in (("chirp", "chirp_orbit"), ("exam", "exam")):
+        spec = importlib.util.spec_from_file_location(
+            name, EXPERIMENTS / directory / "build.py"
+        )
+        lab = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(lab)
+        lab.write(out / f"lab/{name}.html")
     headers(out)
     print("Output", out, "files", sum(1 for f in out.rglob("*") if f.is_file()))
 

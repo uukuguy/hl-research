@@ -202,13 +202,17 @@ export function initSeason(lang) {
           ? "#adroit"
           : i === 1
             ? "#chirp"
-            : [4, 5, 8, 9, 10, 11].includes(i)
-              ? "https://github.com/uukuguy/hl-research/blob/main/docs/FLAGSHIPS.md#ep-" + id(i)
-              : "https://github.com/uukuguy/hl-research/blob/main/docs/NN-TO-CODE.md";
+            : i === 10
+              ? "lab/exam.html"
+              : [4, 5, 8, 9, 11].includes(i)
+                ? "https://github.com/uukuguy/hl-research/blob/main/docs/FLAGSHIPS.md#ep-" + id(i)
+                : "https://github.com/uukuguy/hl-research/blob/main/docs/NN-TO-CODE.md";
       $("chLink").firstElementChild.textContent =
         i < 2
           ? ["回到交互实验", "Go to experiment"][l]
-          : ["查看实验设计", "Read the research plan"][l];
+          : i === 10
+            ? ["试做第 19 题 · 分组预实验", "Try question 19 · pilot in Chinese"][l]
+            : ["查看实验设计", "Read the research plan"][l];
       buttons.forEach((b, j) => b.setAttribute("aria-pressed", j === i));
       drawChapter($("chapterCanvas"), i);
     }

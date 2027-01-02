@@ -1,0 +1,62 @@
+{
+  "2010-2022_Math_II_MCQs.json": {
+    "repo": "OpenLMLab/GAOKAO-Bench",
+    "revision": "6dbb24f8d8439041e5431c4c184a582182a6ce9c",
+    "path": "Data/Objective_Questions/2010-2022_Math_II_MCQs.json",
+    "sha256": "5f977c8aefbd54d7de6f630cb7cb4a85ac5391fd96753fb6689aa052819e1df7"
+  },
+  "2010-2022_Math_I_MCQs.json": {
+    "repo": "OpenLMLab/GAOKAO-Bench",
+    "revision": "6dbb24f8d8439041e5431c4c184a582182a6ce9c",
+    "path": "Data/Objective_Questions/2010-2022_Math_I_MCQs.json",
+    "sha256": "e1d80fb7e6f1b614edeadf6c9007c3ea0e47540b9c6b41ac68bb414ea39fed4c"
+  },
+  "2010-2022_Math_II_Fill-in-the-Blank.json": {
+    "repo": "OpenLMLab/GAOKAO-Bench",
+    "revision": "6dbb24f8d8439041e5431c4c184a582182a6ce9c",
+    "path": "Data/Subjective_Questions/2010-2022_Math_II_Fill-in-the-Blank.json",
+    "sha256": "797ccc7635a6c1fb7c3ecdb7497a9cd525affd5d2f449a20c2c921b105e20d3a"
+  },
+  "2010-2022_Math_II_Open-ended_Questions.json": {
+    "repo": "OpenLMLab/GAOKAO-Bench",
+    "revision": "6dbb24f8d8439041e5431c4c184a582182a6ce9c",
+    "path": "Data/Subjective_Questions/2010-2022_Math_II_Open-ended_Questions.json",
+    "sha256": "d0dadc40e289ee989194c2ab474e2d30537eb54a6f36d457d75fd04e9618152d"
+  },
+  "2010-2022_Math_I_Fill-in-the-Blank.json": {
+    "repo": "OpenLMLab/GAOKAO-Bench",
+    "revision": "6dbb24f8d8439041e5431c4c184a582182a6ce9c",
+    "path": "Data/Subjective_Questions/2010-2022_Math_I_Fill-in-the-Blank.json",
+    "sha256": "f7ab2860a0dcf877bc6572f51c800cd51dc5d1b3e7829ede6be68b43e885a0e9"
+  },
+  "2010-2022_Math_I_Open-ended_Questions.json": {
+    "repo": "OpenLMLab/GAOKAO-Bench",
+    "revision": "6dbb24f8d8439041e5431c4c184a582182a6ce9c",
+    "path": "Data/Subjective_Questions/2010-2022_Math_I_Open-ended_Questions.json",
+    "sha256": "7a093e56bc3bebdb24e774a250d109be6b1ef62540105c73bbfcc6d8e23306bc"
+  },
+  "GAOKAO-Bench-Updates-2023_Math_MCQs.json": {
+    "repo": "OpenLMLab/GAOKAO-Bench-Updates",
+    "revision": "a606c88ab6039f9282d5135c767e13bc0ec99079",
+    "path": "Data/GAOKAO-Bench-2023/2023_Math_MCQs.json",
+    "sha256": "77cf1b75e88d16537091e68cdb56e88eb4534dc72c45f01b7a314ca24bd674bf"
+  },
+  "GAOKAO-Bench-Updates-2024_Math_MCQs.json": {
+    "repo": "OpenLMLab/GAOKAO-Bench-Updates",
+    "revision": "a606c88ab6039f9282d5135c767e13bc0ec99079",
+    "path": "Data/GAOKAO-Bench-2024/2024_Math_MCQs.json",
+    "sha256": "13a241030c4a6d54f9ad5aab9f6fd863767c1e8c74a6387049fb91bdaf01bef3"
+  },
+  "GAOKAO-MM-2010-2023_Math_MCQs.json": {
+    "repo": "OpenMOSS/GAOKAO-MM",
+    "revision": "76d5193c89655192d053dcf86ead743e0423ec95",
+    "path": "Data/2010-2023_Math_MCQs.json",
+    "sha256": "85f007fed1d1e1868c78ff0931c5a4f71845955a6f42653edf7b20b2a943e838"
+  },
+  "insight.jsonl": {
+    "repo": "maxingan2412/MathInsight",
+    "revision": "c434a49a72f36e32d9aa3d7c578782bca090d06f",
+    "path": "bank/questions.jsonl",
+    "sha256": "5aa0cc4476e7313ec275f874646dec7e048c6840dc72cb264ba85cbbde32e487"
+  }
+}

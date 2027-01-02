@@ -3,6 +3,7 @@
 import argparse
 import json
 import shutil
+from itertools import pairwise
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
 from urllib.request import urlopen
@@ -86,6 +87,8 @@ def landing(page, origin, draft):
         button.click()
         assert readout(page, "chId").endswith(f"{i:02d}")
         assert readout(page, "chTitle") == button.locator("b").inner_text()
+        if i == 10:
+            expect(loc("#chLink")).to_have_attribute("href", "lab/exam.html")
     page.keyboard.press("ArrowDown")
     assert readout(page, "chId").endswith("00")
     assert loc("#chLink").get_attribute("href") == "#adroit"
@@ -255,6 +258,78 @@ def chirp(page):
     )
 
 
+def exam(page):
+    loc = page.locator
+    expect(loc("#status")).to_have_text("成功分成 3 组")
+    for size in SIZES:
+        width(page, size)
+        assert loc(".rail").evaluate("x => x.scrollWidth<=x.clientWidth+1")
+    expect(loc("#numbers button")).to_have_count(14)
+    for stage in (0, 1):
+        loc(f'#modes [data-stage="{stage}"]').click()
+        expect(loc("#status")).to_have_text("有解，当前程序没找到")
+        loc("#judge").click()
+        expect(loc("#legend button")).to_have_count(3)
+    loc('#bars [data-stage="2"]').click()
+    expect(loc("#status")).to_have_text("成功分成 3 组")
+    loc("#numbers button").nth(0).click()
+    loc("#numbers button").nth(2).click()
+    expect(loc("#status")).to_have_text("穷举确认无解")
+    expect(loc("#judge")).not_to_be_visible()
+    loc("#another").click()
+    expect(loc("#status")).to_have_text("成功分成 3 组")
+    loc("#original").click()
+    loc("#miss").click()
+    expect(loc("#displayName")).to_contain_text("26 项中抽走 10 和 13")
+    expect(loc("#counterexamples button")).to_have_count(7)
+    for b in loc("#counterexamples button").all():
+        b.click()
+        m, i, j = map(int, b.get_attribute("data-case").split("-"))
+        expect(loc("#status")).to_have_text("有解，当前程序没找到")
+        expect(loc("#judge")).to_contain_text("穷举")
+        loc("#judge").click()
+        expect(loc("#status")).to_have_text("另一份可行构造")
+        expect(loc("#legend button")).to_have_count(m)
+        expect(loc("#paths path")).to_have_count(9 * m)
+        rows = loc("#legend button").evaluate_all(
+            "bs=>bs.map(b=>b.firstChild.textContent)"
+        )
+        seen = set()
+        for row in rows:
+            xs = list(map(int, row.split()))
+            assert len(xs) == 4 and len({q - p for p, q in pairwise(xs)}) == 1
+            seen.update(xs)
+        assert seen == set(range(1, 4 * m + 3)) - {i, j}
+    loc("#original").click()
+    download(page, "#download", "experiments/exam/policy.mjs")
+    expect(loc("#omission option")).to_have_count(224)
+    expect(loc(".candidate-bars i")).to_have_count(24)
+    expect(loc("#testHits")).to_have_text("175 / 182")
+    loc("#without").click()
+    expect(loc("#answer")).to_have_text("没找到")
+    expect(loc("#testHits")).to_have_text("153 / 182")
+    expect(loc("#lines")).to_contain_text("attempt(2)")
+    for a, b, hits, ties in ((2, 11, 140, 2), (7, 16, 140, 2), (1, 2, 175, 1)):
+        loc("#omission").select_option(label=f"17 项 · 删 {a} 和 {b}")
+        expect(loc("#testHits")).to_have_text(f"{hits} / 182")
+        expect(loc("#ties")).to_have_text(str(ties))
+        expect(loc("#seen")).to_have_text("222")
+        expect(loc("#answer")).to_have_text("成功分成 3 组")
+    loc("#restore").click()
+    expect(loc("#seen")).to_have_text("223")
+    expect(loc("#testHits")).to_have_text("175 / 182")
+    download(page, "#downloadChoice", "experiments/exam/policy.mjs")
+    width(page, SIZES[1])
+    loc("#without").click()
+    expect(loc("#testHits")).to_have_text("153 / 182")
+    loc("#restore").click()
+    expect(loc("#testHits")).to_have_text("175 / 182")
+    print(
+        "Gaokao pilot, 7 verified misses, feedback replay and exports passed",
+        flush=True,
+    )
+
+
 def check(args):
     root = args.url.rstrip("/") + "/"
     errors = []
@@ -305,7 +380,7 @@ def check(args):
                 page = new_page()
                 landing(page, root, args.draft)
                 page.context.close()
-            for name, fn in [("hand", hand), ("chirp", chirp)]:
+            for name, fn in [("hand", hand), ("chirp", chirp), ("exam", exam)]:
                 if args.only not in ("all", name):
                     continue
                 for offline in [False, True] if args.offline_dir else [False]:
@@ -334,7 +409,7 @@ if __name__ == "__main__":
     )
     parser.add_argument("--chromium", default=shutil.which("chromium"))
     parser.add_argument(
-        "--only", choices=["all", "landing", "hand", "chirp"], default="all"
+        "--only", choices=["all", "landing", "hand", "chirp", "exam"], default="all"
     )
     parser.add_argument(
         "--draft",

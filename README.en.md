@@ -44,6 +44,14 @@ The first task asks for the correct clip out of three and a time within 200 ms. 
 
 The [binary lab](experiments/chirp_orbit/) adds synthetic signals to real backgrounds. Those demonstrations are separate from the recorded observations in the table.
 
+## 10　Code sits the exam · Pilot
+
+**Can one example change the program?** We formalized a construction problem from question 19 of China’s 2024 Gaokao mathematics paper I. Feedback on examples with five terms per group selected a program. On the original four-term task, it found valid partitions for 175 of 182 feasible deletion pairs. With one key example removed, the same tie-breaking rule chose a program that found 153.
+
+[Remove the example · 中文](https://heuristic-learning.vercel.app/lab/exam.html#ablation) · [Code, proof and seven misses](experiments/exam/) · [Plan for a complete paper](docs/FLAGSHIPS.md#ep-10)
+
+Researchers supplied the formalization and proof. These are parameter variations of one question. Evaluation on a complete unseen paper is still pending.
+
 ## Reproduce locally
 
 From the repository root, run either program with Node.js 18+ and no packages, online model or GPU.

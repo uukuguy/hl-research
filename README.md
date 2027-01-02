@@ -44,6 +44,14 @@
 
 [双星实验](experiments/chirp_orbit/)把模拟信号注入真实背景，给出一个能反复触发的漏报。切到“实测档案”可查看未注入的观测。两种输入分别展示，模拟注入不计入上表。
 
+## 10　代码进考场 · 预实验
+
+**少看一个例子，代码还能解出原题吗？** 从 2024 年新课标Ⅰ卷数学第 19 题抽出一项构造任务。程序先在每组五项的例子里选规则，再换成原题的每组四项。在穷举确认有解的 182 种删法中，它找到了 175 种。撤掉一个关键样例，按原顺序选出的程序只找到 153 种。
+
+[亲手拿掉这条反馈](https://heuristic-learning.vercel.app/lab/exam.html#ablation)　·　[试做第 19 题](https://heuristic-learning.vercel.app/lab/exam.html)　·　[代码、证明和 7 个漏解](experiments/exam/)　·　[整卷计划](docs/FLAGSHIPS.md#ep-10)
+
+题意和一般证明由研究者给出。这里检验同一道题的不同参数，尚未进行高考整卷评测。
+
 ## 在本机验证
 
 从仓库根目录运行。以下两条命令只用 Node.js 18+ 内置功能，分别输出 24 路电机指令和 GW150914 三段实测信号的检测结果。模型、GPU 和联网服务都可以退出。
@@ -53,7 +61,7 @@ node experiments/atlas/hand/cpu/run.mjs experiments/atlas/artifacts/cpu/hl_tiny.
 node experiments/chirp/cpu/run.mjs
 ~~~
 
-用 Python 3.12 标准库构建展厅。构建目录须为空，两份实验页也可单独保存后离线打开。
+用 Python 3.12 标准库构建展厅。构建目录须为空，三份实验页也可单独保存后离线打开。
 
 ~~~sh
 python3 -B scripts/build.py

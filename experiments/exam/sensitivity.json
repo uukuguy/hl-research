@@ -1,0 +1,66 @@
+{
+  "post_hoc": true,
+  "inputs_omitted_one_at_a_time": 223,
+  "unchanged": 220,
+  "possible": 182,
+  "baseline_hits": 175,
+  "changes": [
+    {
+      "input": [
+        5,
+        3,
+        2,
+        11
+      ],
+      "top": 22,
+      "ties": 2,
+      "rule": {
+        "left": true,
+        "right": false,
+        "stride": "(end - start - 1) / k"
+      },
+      "hits": 140,
+      "gained": 0,
+      "lost": 35,
+      "question_m3": true
+    },
+    {
+      "input": [
+        5,
+        3,
+        2,
+        16
+      ],
+      "top": 22,
+      "ties": 2,
+      "rule": {
+        "left": true,
+        "right": true,
+        "stride": "2"
+      },
+      "hits": 153,
+      "gained": 0,
+      "lost": 22,
+      "question_m3": false
+    },
+    {
+      "input": [
+        5,
+        3,
+        7,
+        16
+      ],
+      "top": 22,
+      "ties": 2,
+      "rule": {
+        "left": false,
+        "right": true,
+        "stride": "(end - start - 1) / k"
+      },
+      "hits": 140,
+      "gained": 0,
+      "lost": 35,
+      "question_m3": true
+    }
+  ]
+}
