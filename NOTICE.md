@@ -25,3 +25,7 @@ See the [public dataset audit and attribution](experiments/exam/COVERAGE.md) and
 ## Typography
 
 [Space Grotesk](showcase/assets/fonts/space-grotesk-LICENSE.txt), [Manrope](showcase/assets/fonts/manrope-LICENSE.txt) and [IBM Plex Mono](showcase/assets/fonts/plex-LICENSE.txt) are included with their SIL Open Font License 1.1 notices. Chinese text uses local system fonts.
+
+## S01 06 · Flightmare
+
+The [offline flight lab](experiments/flight/) uses [Flightmare](experiments/flight/FLIGHTMARE-LICENSE.txt) and [Three.js](experiments/flight/THREE-LICENSE.txt) under MIT, plus unmodified Eigen headers and the Zig/WASI runtime. [Sources, changes and build instructions](experiments/flight/README.md) and [third-party notices](experiments/flight/RUNTIME-LICENSE.txt) accompany the distribution. The emitted lab embeds the notices. The landscape and craft are procedural. The silent short and still show a selected run computed from the disclosed seeds.

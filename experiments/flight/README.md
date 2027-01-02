@@ -50,14 +50,14 @@ work=$(mktemp -d)
 rev=d4218aedac18cbe9364a0a0df10ab992c4b65e4f
 curl -fL "https://codeload.github.com/uzh-rpg/flightmare/zip/$rev" -o "$work/src.zip"
 unzip -q "$work/src.zip" -d "$work"
-src="$work/flightmare-$rev/flightlib"
+flib="$work/flightmare-$rev/flightlib"
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2
-python build.py "$src" "$work"
-python trial.py "$src" "$work" train
+python build.py "$flib" "$work"
+python trial.py "$flib" "$work" train
 python pace.py "$work"  # 比对封存程序，默认不覆写
-python trial.py "$src" "$work" test
+python trial.py "$flib" "$work" test
 python score.py "$work"
-python fresh.py --seeds seeds.json --source "$src" --work "$work"
+python fresh.py --seeds seeds.json --source "$flib" --work "$work"
 python validate.py "$work"
 # 想要另一批新门时，先另存种子，再运行。别用新批覆盖前一批结果。
 python fresh.py --draw "$work/new.json"
@@ -69,7 +69,7 @@ python fresh.py --draw "$work/new.json"
 
 ```sh
 # 在上面的同一环境中另装 ziglang==0.14.1
-python browser_engine.py "$src" /usr/include/eigen3 "$work/wasm"
+python browser_engine.py "$flib" /usr/include/eigen3 "$work/wasm"
 npm install --prefix "$work/graphics" --ignore-scripts three@0.180.0 esbuild@0.25.10
 NODE_PATH="$work/graphics/node_modules" "$work/graphics/node_modules/.bin/esbuild" third-party.mjs --bundle --platform=browser --minify --format=iife --global-name=THREE --legal-comments=none --outfile="$work/three.iife"
 gzip -n -9 -c "$work/three.iife" > "$work/three.js.gz"

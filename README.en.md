@@ -14,6 +14,14 @@ We study how feedback changes a policy expressed as a program. A model can sugge
 
 [Illustrated guide · 中文](https://heuristic-learning.vercel.app/assets/films/HL-Season-01.pdf) · [Six proposed challenges · 中文](docs/FLAGSHIPS.md)
 
+## 06　Through the last gate
+
+<a href="https://heuristic-learning.vercel.app/lab/flight.html?lang=en"><img src="showcase/assets/flight.webp" width="100%" alt="Flightmare simulation, approaching gate 02 at a reference pace of 5 m/s."></a>
+
+[Fly a random course](https://heuristic-learning.vercel.app/lab/flight.html?lang=en) · [29-second comparison](https://heuristic-learning.vercel.app/assets/films/HL-Flight.mp4) · [Code and results](experiments/flight/)
+
+Each race draws nine gates and a new wind. A small program sees the gates, chooses one pace and leaves tracking to a shared controller. It finished **867** of 1,024 courses, versus **860** for the network and **781** at a fixed 4.1 m/s. The time difference from the network is inconclusive. Replay a draw and inspect the clearance at each gate.
+
 ## 00　Hold it steady
 
 <a href="https://heuristic-learning.vercel.app/?lang=en#adroit"><img src="showcase/assets/adroit/alignment.png" width="100%" alt="Stand a horizontal pen upright and hold it steady. Concept artwork above. Steps 0, 30 and 200 of one simulation below. The angle from vertical falls from 89.95° to 49.41° to 2.84°."></a>
@@ -70,4 +78,4 @@ python3 -m http.server 4174 --bind 127.0.0.1 --directory dist
 
 [Local site](http://127.0.0.1:4174/?lang=en) · [Adroit reproduction](experiments/atlas/REPRODUCE.md) · [CHIRP reproduction](experiments/chirp/REPRODUCE.md) · [Data and software notices](NOTICE.md)
 
-Season one runs from 00 through 12. Two episodes are playable. The remaining eleven are proposed experiments, starting with stereo depth under occlusion and ending with the question of who learns task 101.
+Research notes include [replay visibility](experiments/replays/), [168 macro placements](experiments/chip/), [a GUI shortcut in crafting prediction](experiments/inventory/) and [active math probes across six exam papers](experiments/exam_active/).

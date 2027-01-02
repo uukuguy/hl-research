@@ -24,6 +24,8 @@ ASSETS = [
     "assets/hl.svg",
     "assets/pen.webp",
     "assets/sky.webp",
+    "assets/flight.webp",
+    "assets/films/HL-Flight.mp4",
     "assets/adroit/0.webp",
     "assets/adroit/30.webp",
     "assets/adroit/200.webp",

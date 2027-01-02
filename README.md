@@ -14,6 +14,14 @@
 
 [13 集图解](https://heuristic-learning.vercel.app/assets/films/HL-Season-01.pdf) · [六项重点挑战](docs/FLAGSHIPS.md) · [从一支笔说起](docs/THESIS.md) · [Jiayi Weng 的两篇文章](docs/TASK.md) · [每集的对照与失败条件](docs/NN-TO-CODE.md)
 
+## 06　穿过最后一道门
+
+<a href="https://heuristic-learning.vercel.app/lab/flight.html"><img src="showcase/assets/flight.webp" width="100%" alt="Flightmare 模拟飞行实录。程序选定 5 米/秒，正在通过第二道门。"></a>
+
+[随机赛道起飞](https://heuristic-learning.vercel.app/lab/flight.html)　·　[看 29 秒同场对照](https://heuristic-learning.vercel.app/assets/films/HL-Flight.mp4)　·　[代码与全部成绩](experiments/flight/)
+
+九道门每局重抽。起飞前程序看得见全部门，看不见风。程序只决定速度，共用的物理控制器负责飞行。1,024 条新赛道，程序完赛 **867** 局，教师网络 **860** 局，固定 4.1 米/秒 **781** 局。按失败记 36 秒计算，程序和网络的差距还不足以下定论。点「复飞本局」可以在相同门和风下换速度，点门号查看过门余量。
+
 ## 00　指间定向
 
 <a href="https://heuristic-learning.vercel.app/#adroit"><img src="showcase/assets/adroit/alignment.png" width="100%" alt="把横放的笔立起来，稳住。上方为概念图，下方为 Adroit 同一局物理仿真的第 0、30、200 步。笔轴与竖直方向夹角从 89.95° 变成 49.41°，最后为 2.84°。"></a>
@@ -70,6 +78,13 @@ python3 -m http.server 4174 --bind 127.0.0.1 --directory dist
 
 [本机展厅](http://127.0.0.1:4174/)　·　[网页构建与浏览器测试](showcase/)　·　[复算灵巧手](experiments/atlas/REPRODUCE.md)　·　[复算引力波](experiments/chirp/REPRODUCE.md)　·　[数据、软件与许可](NOTICE.md)
 
-## 接下来
+## 研究记录
 
-第一季 13 集，00 和 01 已可动手验证。**02《两张照片，一把尺》** 从双目照片测距入手。遇到白墙、反光和重复窗格，程序何时应该承认它无法判断？后续十一集均为[研究设计](docs/NN-TO-CODE.md)，包括《星际争霸 II》迷雾决策、《我的世界》长程规划、台风路径预测、十九路围棋、高考数学与奥赛几何、蛋白质三维结构预测。最后一集回到最初的问题。把研究者移走之后，留下来的程序还能学吗？
+第一季从 00 到 12。实验阶段和最终挑战分别列出，详见[全季研究设计](docs/NN-TO-CODE.md)。
+
+| 集 | 已经能复查什么 |
+|---|---|
+| [04 迷雾下的星际](experiments/replays/) | 六份官方回放中的 4,786 条指令及可见性边界 |
+| [07 一块芯片的版图](experiments/chip/) | 三张网表，168 个最终布局的线长复算与合法性检查 |
+| [08 陌生世界的钻石镐](experiments/inventory/) | 合成预判输给简单界面信号的反例 |
+| [10 主动学习](experiments/exam_active/) | 六份试卷共 88 道客观题。自动程序答对 9 道，跳过 79 道 |

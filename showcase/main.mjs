@@ -3,17 +3,23 @@ import { penTrajectory } from "./tracer.mjs";
 import { initSeason } from "./season.mjs";
 const $ = (id) => document.getElementById(id),
   all = (sel) => Array.from(document.querySelectorAll(sel));
-const lang = new URL(location.href).searchParams.get("lang") === "en" ? "en" : "zh";
+const lang =
+  new URL(location.href).searchParams.get("lang") === "en" ? "en" : "zh";
 const say = (cn, en) => (lang === "en" ? en : cn);
 
 if (lang === "en") {
   document.documentElement.lang = "en";
   document.title = "Heuristic Learning · Independent research";
+  document
+    .querySelectorAll('a[href="lab/flight.html"]')
+    .forEach((a) => (a.href += "?lang=en"));
   $("language").textContent = "中文";
   $("language").lang = "zh-CN";
   $("language").ariaLabel = "切换为中文";
   all("[data-en]").forEach((el) => (el.textContent = el.dataset.en));
-  all("[data-en-label]").forEach((el) => el.setAttribute("aria-label", el.dataset.enLabel));
+  all("[data-en-label]").forEach((el) =>
+    el.setAttribute("aria-label", el.dataset.enLabel),
+  );
   all("[data-en-alt]").forEach((el) => (el.alt = el.dataset.enAlt));
 }
 $("language").onclick = () => {
@@ -29,7 +35,11 @@ function nav() {
   pending = null;
   mast.classList.toggle("compact", scrollY > 40);
   const current = links
-    .filter((a) => document.querySelector(a.hash).getBoundingClientRect().top < innerHeight * 0.34)
+    .filter(
+      (a) =>
+        document.querySelector(a.hash).getBoundingClientRect().top <
+        innerHeight * 0.34,
+    )
     .at(-1);
   for (const a of links) {
     if (a === current) a.setAttribute("aria-current", "location");
@@ -97,6 +107,16 @@ for (const b of all("[data-film]")) {
           "含处理过的观测信号和模拟声音",
           "Processed detector audio and sonification · Chinese captions",
         );
+    if (name === "Flight") {
+      $("movieName").textContent = say(
+        "06　/　穿过最后一道门",
+        "06　/　Through the last gate",
+      );
+      $("filmNote").textContent = say(
+        "同场复飞　·　选取的示例　·　无声",
+        "Same draw · Selected example · Silent",
+      );
+    }
     $("getFilm").href = film.src = "assets/films/HL-" + name + ".mp4";
     $("theater").showModal();
     film.play().catch(() => {});
@@ -122,13 +142,24 @@ function matrix(button) {
   const children = [];
   for (const [i, x] of active.entries()) {
     const box = document.createElement("i");
-    box.className = x === ref[i] || name === "hold" ? (x ? "kept" : "failed") : x ? "saved" : "lost";
+    box.className =
+      x === ref[i] || name === "hold"
+        ? x
+          ? "kept"
+          : "failed"
+        : x
+          ? "saved"
+          : "lost";
     children.push(box);
   }
   $("matrix").replaceChildren(...children);
-  $("matrix").setAttribute("aria-label", button.textContent + " " + count + "/384");
+  $("matrix").setAttribute(
+    "aria-label",
+    button.textContent + " " + count + "/384",
+  );
   const names = all(".matrix-key span");
-  names[0].textContent = name === "robust" ? say("仍成功", "Kept") : say("通过", "Passed");
+  names[0].textContent =
+    name === "robust" ? say("仍成功", "Kept") : say("通过", "Passed");
   names[1].hidden = names[2].hidden = name !== "robust";
   $("chartLegend").textContent = {
     hold: say(
@@ -206,11 +237,16 @@ function poses() {
   const icon = play.innerHTML,
     jumps = all("#adroit [data-step]");
   const mark = (i) =>
-    jumps.forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.step === i)));
+    jumps.forEach((b) =>
+      b.setAttribute("aria-pressed", String(+b.dataset.step === i)),
+    );
   mark(-1);
   const toStep = (t) => Math.max(0, Math.min(200, Math.floor(t * 25 + 0.001)));
   function face(active) {
-    play.setAttribute("aria-label", active ? say("暂停", "Pause") : say("慢放", "Slow replay"));
+    play.setAttribute(
+      "aria-label",
+      active ? say("暂停", "Pause") : say("慢放", "Slow replay"),
+    );
     if (active) play.textContent = "Ⅱ";
     else play.innerHTML = icon;
   }
@@ -239,9 +275,18 @@ function poses() {
       "Step " + i + " · " + desc + " · Centre error " + mm.toFixed(2) + " mm",
     );
     const state = {
-      0: say("目标竖直，起始夹角接近 90°。", "The vertical target starts nearly 90° away."),
-      30: say("笔抬起了，离竖直还差 49.41°。", "The pen is rising. Still 49.41° from vertical."),
-      41: say("首次达标，只维持了 3 步。", "First pass. It lasts just three steps."),
+      0: say(
+        "目标竖直，起始夹角接近 90°。",
+        "The vertical target starts nearly 90° away.",
+      ),
+      30: say(
+        "笔抬起了，离竖直还差 49.41°。",
+        "The pen is rising. Still 49.41° from vertical.",
+      ),
+      41: say(
+        "首次达标，只维持了 3 步。",
+        "First pass. It lasts just three steps.",
+      ),
       60: say(
         "方向已达标，笔心误差还超出 0.35 mm。",
         "Angle passes. Centre error is still 0.35 mm over.",
@@ -335,7 +380,10 @@ function poses() {
     input.value = i;
     if (video.readyState < 1) {
       rig.setAttribute("aria-busy", "true");
-      $("poseHint").textContent = say("正在加载 201 帧慢放…", "Loading 201 recorded poses…");
+      $("poseHint").textContent = say(
+        "正在加载 201 帧慢放…",
+        "Loading 201 recorded poses…",
+      );
       try {
         loaded ??= loadMovie();
         await loaded;
@@ -378,7 +426,8 @@ function poses() {
     pause();
     show(200);
   };
-  stack.onclick = () => (rig.classList.contains("overlap") ? select(200) : useStack(true));
+  stack.onclick = () =>
+    rig.classList.contains("overlap") ? select(200) : useStack(true);
   play.onclick = () => {
     if (playing || starting) pause();
     else select(index === 200 ? 0 : index, true);
@@ -424,12 +473,21 @@ function inspect(bytes) {
         (document.querySelector('output[for="' + f.id + '"]').textContent =
           f.id === "step" ? t : (+f.value).toFixed(2) + " rad"),
     );
-    const packed = fn(Math.sin(b), -Math.sin(a) * Math.cos(b), Math.cos(a) * Math.cos(b), t) >>> 0;
+    const packed =
+      fn(
+        Math.sin(b),
+        -Math.sin(a) * Math.cos(b),
+        Math.cos(a) * Math.cos(b),
+        t,
+      ) >>> 0;
     const row = packed >>> 24,
       phase = t < 9 ? 0 : t < 25 ? 1 : 2;
     const r = 192 + 12 * row,
       c = r + 3 + 3 * phase;
-    if (((bytes[c + 2] << 16) | (bytes[c + 1] << 8) | bytes[c]) !== (packed & 0xffffff))
+    if (
+      ((bytes[c + 2] << 16) | (bytes[c + 1] << 8) | bytes[c]) !==
+      (packed & 0xffffff)
+    )
       throw Error("Packed command mismatch");
     cells.forEach((el, j) => {
       el.classList.toggle("current", j >= r && j < r + 12);

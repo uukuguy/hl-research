@@ -57,7 +57,7 @@ const episodes = [
       "In StarCraft II the opponent changes strategy. What observation makes the program switch plans under fog of war?",
     ],
     [
-      "在视野、延迟和操作频率受限的一对一比赛中，换地图和对手，以整局胜率检验策略变化。",
+      "六份官方测试回放含 4,786 条指令。全局追踪记录混有双方位置，先核对信息边界，尚无实战成绩。",
       "Play full 1v1 games on held-out maps against unseen bots with matched vision, latency and action limits.",
     ],
   ],
@@ -77,12 +77,12 @@ const episodes = [
     "ACT 02　 /　 FLIGHT",
     ["穿过最后一道门", "The final gate"],
     [
-      "移动赛道门框，加入一阵侧风。一个从仿真飞行中学来的控制律还来得及修正吗？",
-      "Move a racing gate and add a crosswind. Can a controller adapt in time?",
+      "起飞前，看得见九道门，看不见风。你会选多快？",
+      "You see all nine gates but cannot see the wind. How fast would you fly?",
     ],
     [
-      "仅在竞速仿真里比较不同赛道与风场，固定传感器、推力和控制延迟。",
-      "Compare simulation-only races with unseen tracks and winds, holding sensors, thrust and latency fixed.",
+      "1,024 条随机赛道，程序完赛 867 局，网络 860 局。打开实验，每局重新生成所有门和风。",
+      "The program finished 867 of 1,024 races, the network 860. Each new run draws fresh gates and wind.",
     ],
   ],
   [
@@ -93,7 +93,7 @@ const episodes = [
       "Lock one macro and watch wires reroute. Can the placement order of a neural policy reveal a useful cost function?",
     ],
     [
-      "换整张网表测试，对比退火搜索，分别记录线长、拥塞和实际布线能否完成。",
+      "两张新网表上，程序相对随机退火将线长估计降低 0.31% 和 3.01%。手写几何排序相近。尚未布线。",
       "Hold out entire netlists. Compare against annealing on wire length, congestion and final routability.",
     ],
   ],
@@ -105,7 +105,7 @@ const episodes = [
       "Spawn in a new Minecraft world with empty pockets. Can the program combine skills learned elsewhere to craft a diamond pickaxe?",
     ],
     [
-      "同一观测条件下，从探索、采集到合成，按新世界完整通关率和耗时排名。另测失去关键工具后的恢复。",
+      "先做合成预判。五组陌生记录中，程序 F1 为 0.562，只看界面开关就有 0.585。尚未测试通关。",
       "Measure end-to-end success and time in unseen worlds with matched observations. Then test recovery after a vital tool is lost.",
     ],
   ],
@@ -129,8 +129,8 @@ const episodes = [
       "How much can one independent program score on a full two-hour Gaokao mathematics paper and a fresh set of Olympiad geometry problems?",
     ],
     [
-      "高考按 150 分制双人独立阅卷。第二场「天才的辅助线」逐题核验证明。两场分别计分。",
-      "Two graders score the Gaokao paper out of 150. The geometry round counts verified proofs separately.",
+      "六份试卷的 88 道客观题里，自动程序答对 9 道，跳过 79 道。另有一道构造题可交互复查。",
+      "Across 88 objective questions from six papers the automatic program answered nine correctly and skipped 79. Explore a separate construction pilot.",
     ],
   ],
   [
@@ -163,6 +163,8 @@ export function initSeason(lang) {
   const $ = (id) => document.getElementById(id),
     l = lang === "en" ? 1 : 0;
   const id = (i) => String(i).padStart(2, "0");
+  const labs = { 6: "flight" };
+  const archive = { 4: "replays", 7: "chip", 8: "inventory" };
   const buttons = episodes.map(([area, title], i) => {
     const b = document.createElement("button");
     b.setAttribute("aria-pressed", false);
@@ -171,15 +173,26 @@ export function initSeason(lang) {
       status = document.createElement("i");
     num.textContent = id(i);
     name.textContent = title[l];
-    status.textContent = i < 2 ? ["可体验", "Live"][l] : ["研究设计", "Proposed"][l];
-    if (i < 2) status.classList.add("done");
+    const live = i < 2 || i in labs;
+    status.textContent = live
+      ? ["可体验", "Live"][l]
+      : i === 10
+        ? ["预实验", "Pilot"][l]
+        : i in archive
+          ? ["已测量", "Measured"][l]
+          : ["研究设计", "Proposed"][l];
+    if (live || i === 10 || i in archive) status.classList.add("done");
     b.append(num, name, status);
     b.addEventListener("click", () => change(i, true));
     b.addEventListener("keydown", (e) => {
       if (!["ArrowDown", "ArrowUp", "Home", "End"].includes(e.key)) return;
       e.preventDefault();
       const j =
-        e.key === "Home" ? 0 : e.key === "End" ? 12 : (i + (e.key === "ArrowUp" ? 12 : 1)) % 13;
+        e.key === "Home"
+          ? 0
+          : e.key === "End"
+            ? 12
+            : (i + (e.key === "ArrowUp" ? 12 : 1)) % 13;
       buttons[j].focus();
       change(j, false);
     });
@@ -205,22 +218,44 @@ export function initSeason(lang) {
             : i === 10
               ? "lab/exam.html"
               : [4, 5, 8, 9, 11].includes(i)
-                ? "https://github.com/uukuguy/hl-research/blob/main/docs/FLAGSHIPS.md#ep-" + id(i)
+                ? "https://github.com/uukuguy/hl-research/blob/main/docs/FLAGSHIPS.md#ep-" +
+                  id(i)
                 : "https://github.com/uukuguy/hl-research/blob/main/docs/NN-TO-CODE.md";
       $("chLink").firstElementChild.textContent =
         i < 2
           ? ["回到交互实验", "Go to experiment"][l]
           : i === 10
-            ? ["试做第 19 题 · 分组预实验", "Try question 19 · pilot in Chinese"][l]
+            ? [
+                "试做第 19 题 · 分组预实验",
+                "Try question 19 · pilot in Chinese",
+              ][l]
             : ["查看实验设计", "Read the research plan"][l];
+      if (i in labs) {
+        $("chLink").href = "lab/" + labs[i] + ".html" + (l ? "?lang=en" : "");
+        $("chLink").firstElementChild.textContent = [
+          "进入交互实验",
+          "Open lab",
+        ][l];
+      } else if (i in archive) {
+        $("chLink").href =
+          "https://github.com/uukuguy/hl-research/tree/main/experiments/" +
+          archive[i];
+        $("chLink").firstElementChild.textContent = [
+          "查看阶段结果",
+          "Read early results",
+        ][l];
+      }
       buttons.forEach((b, j) => b.setAttribute("aria-pressed", j === i));
       drawChapter($("chapterCanvas"), i);
     }
     if (user) {
       const box = document.querySelector(".chapter-art");
-      if (innerWidth <= 740 || box.getBoundingClientRect().bottom > innerHeight + 40)
+      if (
+        innerWidth <= 740 ||
+        box.getBoundingClientRect().bottom > innerHeight + 40
+      )
         box.scrollIntoView({ block: "start" });
     }
   }
-  change(2, false);
+  change(6, false);
 }

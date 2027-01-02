@@ -92,6 +92,8 @@ def landing(page, origin, draft):
         button.click()
         assert readout(page, "chId").endswith(f"{i:02d}")
         assert readout(page, "chTitle") == button.locator("b").inner_text()
+        if i == 6:
+            expect(loc("#chLink")).to_have_attribute("href", "lab/flight.html")
         if i == 10:
             expect(loc("#chLink")).to_have_attribute("href", "lab/exam.html")
     page.keyboard.press("ArrowDown")
@@ -135,7 +137,7 @@ def landing(page, origin, draft):
         loc("#poseInput").fill("30")
         expect(loc("#angleReading")).to_have_text("49.41°")
         loc("#superpose").click()
-    for key, seconds in (("Alignment", 16), ("Adroit", 58), ("Chirp", 64)):
+    for key, seconds in (("Alignment", 16), ("Adroit", 58), ("Chirp", 64), ("Flight", 29.28)):
         loc(f'[data-film="{key}"]').click()
         expect(loc("#movie")).not_to_have_js_property("currentTime", 0, timeout=30000)
         assert abs(loc("#movie").evaluate("v=>v.duration") - seconds) < 1
