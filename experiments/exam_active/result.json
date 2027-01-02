@@ -1,0 +1,403 @@
+{
+  "automatic": {
+    "responses_sha256": "774aaf93dec471c0d91dd8e8920957a8dc8de1ecf18c92fd0c738c972b3f6065",
+    "overlap": [],
+    "controls": {
+      "active": {
+        "correct": 9,
+        "wrong": 0,
+        "skip": 79
+      },
+      "expert": {
+        "correct": 9,
+        "wrong": 0,
+        "skip": 79
+      },
+      "initial": {
+        "correct": 0,
+        "wrong": 2,
+        "skip": 86
+      }
+    },
+    "identical_source": 61,
+    "random": [
+      {
+        "correct": 7,
+        "wrong": 0,
+        "skip": 81,
+        "seeds": 1
+      },
+      {
+        "correct": 7,
+        "wrong": 1,
+        "skip": 80,
+        "seeds": 2
+      },
+      {
+        "correct": 9,
+        "wrong": 0,
+        "skip": 79,
+        "seeds": 61
+      }
+    ],
+    "papers": {
+      "I-2025": {
+        "correct": 2,
+        "wrong": 0,
+        "skip": 12
+      },
+      "I-2026": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 14
+      },
+      "II-2025": {
+        "correct": 4,
+        "wrong": 0,
+        "skip": 10
+      },
+      "II-2026": {
+        "correct": 3,
+        "wrong": 0,
+        "skip": 11
+      },
+      "SH-2025": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 16
+      },
+      "SH-2026": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 16
+      }
+    },
+    "uses": {
+      "I-2025-01": [
+        "pair"
+      ],
+      "I-2025-02": [
+        "join"
+      ],
+      "II-2025-02": [
+        "pair"
+      ],
+      "II-2025-03": [
+        "join"
+      ],
+      "II-2025-07": [
+        "step"
+      ],
+      "II-2025-12": [
+        "pair"
+      ],
+      "II-2026-01": [
+        "pair"
+      ],
+      "II-2026-02": [
+        "join"
+      ],
+      "II-2026-12": [
+        "step"
+      ]
+    },
+    "by_id": {
+      "I-2025-01": "correct",
+      "I-2025-02": "correct",
+      "I-2025-03": "skip",
+      "I-2025-04": "skip",
+      "I-2025-05": "skip",
+      "I-2025-06": "skip",
+      "I-2025-07": "skip",
+      "I-2025-08": "skip",
+      "I-2025-09": "skip",
+      "I-2025-10": "skip",
+      "I-2025-11": "skip",
+      "I-2025-12": "skip",
+      "I-2025-13": "skip",
+      "I-2025-14": "skip",
+      "I-2026-01": "skip",
+      "I-2026-02": "skip",
+      "I-2026-03": "skip",
+      "I-2026-04": "skip",
+      "I-2026-05": "skip",
+      "I-2026-06": "skip",
+      "I-2026-07": "skip",
+      "I-2026-08": "skip",
+      "I-2026-09": "skip",
+      "I-2026-10": "skip",
+      "I-2026-11": "skip",
+      "I-2026-12": "skip",
+      "I-2026-13": "skip",
+      "I-2026-14": "skip",
+      "II-2025-01": "skip",
+      "II-2025-02": "correct",
+      "II-2025-03": "correct",
+      "II-2025-04": "skip",
+      "II-2025-05": "skip",
+      "II-2025-06": "skip",
+      "II-2025-07": "correct",
+      "II-2025-08": "skip",
+      "II-2025-09": "skip",
+      "II-2025-10": "skip",
+      "II-2025-11": "skip",
+      "II-2025-12": "correct",
+      "II-2025-13": "skip",
+      "II-2025-14": "skip",
+      "II-2026-01": "correct",
+      "II-2026-02": "correct",
+      "II-2026-03": "skip",
+      "II-2026-04": "skip",
+      "II-2026-05": "skip",
+      "II-2026-06": "skip",
+      "II-2026-07": "skip",
+      "II-2026-08": "skip",
+      "II-2026-09": "skip",
+      "II-2026-10": "skip",
+      "II-2026-11": "skip",
+      "II-2026-12": "correct",
+      "II-2026-13": "skip",
+      "II-2026-14": "skip",
+      "SH-2025-01": "skip",
+      "SH-2025-02": "skip",
+      "SH-2025-03": "skip",
+      "SH-2025-04": "skip",
+      "SH-2025-05": "skip",
+      "SH-2025-06": "skip",
+      "SH-2025-07": "skip",
+      "SH-2025-08": "skip",
+      "SH-2025-09": "skip",
+      "SH-2025-10": "skip",
+      "SH-2025-11": "skip",
+      "SH-2025-12": "skip",
+      "SH-2025-13": "skip",
+      "SH-2025-14": "skip",
+      "SH-2025-15": "skip",
+      "SH-2025-16": "skip",
+      "SH-2026-01": "skip",
+      "SH-2026-02": "skip",
+      "SH-2026-03": "skip",
+      "SH-2026-04": "skip",
+      "SH-2026-05": "skip",
+      "SH-2026-06": "skip",
+      "SH-2026-07": "skip",
+      "SH-2026-08": "skip",
+      "SH-2026-09": "skip",
+      "SH-2026-10": "skip",
+      "SH-2026-11": "skip",
+      "SH-2026-12": "skip",
+      "SH-2026-13": "skip",
+      "SH-2026-14": "skip",
+      "SH-2026-15": "skip",
+      "SH-2026-16": "skip"
+    }
+  },
+  "assisted": {
+    "responses_sha256": "39066d36fedf05f55c4bf43ed092d9ea24651f0d85cb4ad6e324c39cb54496d5",
+    "overlap": [],
+    "controls": {
+      "active": {
+        "correct": 12,
+        "wrong": 0,
+        "skip": 76
+      },
+      "expert": {
+        "correct": 12,
+        "wrong": 0,
+        "skip": 76
+      },
+      "initial": {
+        "correct": 0,
+        "wrong": 3,
+        "skip": 85
+      }
+    },
+    "identical_source": 61,
+    "random": [
+      {
+        "correct": 9,
+        "wrong": 1,
+        "skip": 78,
+        "seeds": 1
+      },
+      {
+        "correct": 9,
+        "wrong": 2,
+        "skip": 77,
+        "seeds": 1
+      },
+      {
+        "correct": 10,
+        "wrong": 0,
+        "skip": 78,
+        "seeds": 1
+      },
+      {
+        "correct": 12,
+        "wrong": 0,
+        "skip": 76,
+        "seeds": 61
+      }
+    ],
+    "papers": {
+      "I-2025": {
+        "correct": 2,
+        "wrong": 0,
+        "skip": 12
+      },
+      "I-2026": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 14
+      },
+      "II-2025": {
+        "correct": 4,
+        "wrong": 0,
+        "skip": 10
+      },
+      "II-2026": {
+        "correct": 4,
+        "wrong": 0,
+        "skip": 10
+      },
+      "SH-2025": {
+        "correct": 2,
+        "wrong": 0,
+        "skip": 14
+      },
+      "SH-2026": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 16
+      }
+    },
+    "uses": {
+      "I-2025-01": [
+        "pair"
+      ],
+      "I-2025-02": [
+        "join"
+      ],
+      "II-2025-02": [
+        "pair"
+      ],
+      "II-2025-03": [
+        "join"
+      ],
+      "II-2025-07": [
+        "step"
+      ],
+      "II-2025-12": [
+        "pair"
+      ],
+      "II-2026-01": [
+        "pair"
+      ],
+      "II-2026-02": [
+        "join"
+      ],
+      "II-2026-03": [
+        "pair"
+      ],
+      "II-2026-12": [
+        "step"
+      ],
+      "SH-2025-01": [
+        "join"
+      ],
+      "SH-2025-03": [
+        "step"
+      ]
+    },
+    "by_id": {
+      "I-2025-01": "correct",
+      "I-2025-02": "correct",
+      "I-2025-03": "skip",
+      "I-2025-04": "skip",
+      "I-2025-05": "skip",
+      "I-2025-06": "skip",
+      "I-2025-07": "skip",
+      "I-2025-08": "skip",
+      "I-2025-09": "skip",
+      "I-2025-10": "skip",
+      "I-2025-11": "skip",
+      "I-2025-12": "skip",
+      "I-2025-13": "skip",
+      "I-2025-14": "skip",
+      "I-2026-01": "skip",
+      "I-2026-02": "skip",
+      "I-2026-03": "skip",
+      "I-2026-04": "skip",
+      "I-2026-05": "skip",
+      "I-2026-06": "skip",
+      "I-2026-07": "skip",
+      "I-2026-08": "skip",
+      "I-2026-09": "skip",
+      "I-2026-10": "skip",
+      "I-2026-11": "skip",
+      "I-2026-12": "skip",
+      "I-2026-13": "skip",
+      "I-2026-14": "skip",
+      "II-2025-01": "skip",
+      "II-2025-02": "correct",
+      "II-2025-03": "correct",
+      "II-2025-04": "skip",
+      "II-2025-05": "skip",
+      "II-2025-06": "skip",
+      "II-2025-07": "correct",
+      "II-2025-08": "skip",
+      "II-2025-09": "skip",
+      "II-2025-10": "skip",
+      "II-2025-11": "skip",
+      "II-2025-12": "correct",
+      "II-2025-13": "skip",
+      "II-2025-14": "skip",
+      "II-2026-01": "correct",
+      "II-2026-02": "correct",
+      "II-2026-03": "correct",
+      "II-2026-04": "skip",
+      "II-2026-05": "skip",
+      "II-2026-06": "skip",
+      "II-2026-07": "skip",
+      "II-2026-08": "skip",
+      "II-2026-09": "skip",
+      "II-2026-10": "skip",
+      "II-2026-11": "skip",
+      "II-2026-12": "correct",
+      "II-2026-13": "skip",
+      "II-2026-14": "skip",
+      "SH-2025-01": "correct",
+      "SH-2025-02": "skip",
+      "SH-2025-03": "correct",
+      "SH-2025-04": "skip",
+      "SH-2025-05": "skip",
+      "SH-2025-06": "skip",
+      "SH-2025-07": "skip",
+      "SH-2025-08": "skip",
+      "SH-2025-09": "skip",
+      "SH-2025-10": "skip",
+      "SH-2025-11": "skip",
+      "SH-2025-12": "skip",
+      "SH-2025-13": "skip",
+      "SH-2025-14": "skip",
+      "SH-2025-15": "skip",
+      "SH-2025-16": "skip",
+      "SH-2026-01": "skip",
+      "SH-2026-02": "skip",
+      "SH-2026-03": "skip",
+      "SH-2026-04": "skip",
+      "SH-2026-05": "skip",
+      "SH-2026-06": "skip",
+      "SH-2026-07": "skip",
+      "SH-2026-08": "skip",
+      "SH-2026-09": "skip",
+      "SH-2026-10": "skip",
+      "SH-2026-11": "skip",
+      "SH-2026-12": "skip",
+      "SH-2026-13": "skip",
+      "SH-2026-14": "skip",
+      "SH-2026-15": "skip",
+      "SH-2026-16": "skip"
+    }
+  }
+}
