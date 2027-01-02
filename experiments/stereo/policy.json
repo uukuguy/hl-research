@@ -1,0 +1,833 @@
+{
+  "teacher": {
+    "count": 7680,
+    "action": 11,
+    "risk": 0.51289,
+    "feature": 26,
+    "cut": 18,
+    "left": {
+      "count": 2695,
+      "action": 3,
+      "risk": 0.12987,
+      "feature": 15,
+      "cut": 14,
+      "left": {
+        "count": 2498,
+        "action": 3,
+        "risk": 0.09408,
+        "feature": 4,
+        "cut": 1,
+        "left": {
+          "count": 2400,
+          "action": 3,
+          "risk": 0.07667,
+          "feature": 7,
+          "cut": 0,
+          "left": {
+            "count": 2119,
+            "action": 3,
+            "risk": 0.06324
+          },
+          "right": {
+            "count": 281,
+            "action": 4,
+            "risk": 0.16726,
+            "feature": 17,
+            "cut": 11,
+            "left": {
+              "count": 204,
+              "action": 2,
+              "risk": 0.16667
+            },
+            "right": {
+              "count": 77,
+              "action": 4,
+              "risk": 0.09091
+            }
+          }
+        },
+        "right": {
+          "count": 98,
+          "action": 12,
+          "risk": 0.4898
+        }
+      },
+      "right": {
+        "count": 197,
+        "action": 10,
+        "risk": 0.56345
+      }
+    },
+    "right": {
+      "count": 4985,
+      "action": 11,
+      "risk": 0.71996,
+      "feature": 15,
+      "cut": 52,
+      "left": {
+        "count": 3667,
+        "action": 11,
+        "risk": 0.6493,
+        "feature": 26,
+        "cut": 45,
+        "left": {
+          "count": 860,
+          "action": 12,
+          "risk": 0.45465,
+          "feature": 15,
+          "cut": 9,
+          "left": {
+            "count": 346,
+            "action": 3,
+            "risk": 0.29769,
+            "feature": 3,
+            "cut": 48,
+            "left": {
+              "count": 124,
+              "action": 12,
+              "risk": 0.46774
+            },
+            "right": {
+              "count": 222,
+              "action": 3,
+              "risk": 0.18919
+            }
+          },
+          "right": {
+            "count": 514,
+            "action": 12,
+            "risk": 0.5428,
+            "feature": 5,
+            "cut": 1,
+            "left": {
+              "count": 369,
+              "action": 12,
+              "risk": 0.43089,
+              "feature": 13,
+              "cut": 11,
+              "left": {
+                "count": 112,
+                "action": 1,
+                "risk": 0.32143
+              },
+              "right": {
+                "count": 257,
+                "action": 12,
+                "risk": 0.45525
+              }
+            },
+            "right": {
+              "count": 145,
+              "action": 11,
+              "risk": 0.77241
+            }
+          }
+        },
+        "right": {
+          "count": 2807,
+          "action": 11,
+          "risk": 0.7068,
+          "feature": 24,
+          "cut": 3,
+          "left": {
+            "count": 435,
+            "action": 9,
+            "risk": 0.5931
+          },
+          "right": {
+            "count": 2372,
+            "action": 11,
+            "risk": 0.72513,
+            "feature": 0,
+            "cut": 72,
+            "left": {
+              "count": 2245,
+              "action": 11,
+              "risk": 0.7216
+            },
+            "right": {
+              "count": 127,
+              "action": 8,
+              "risk": 0.76378
+            }
+          }
+        }
+      },
+      "right": {
+        "count": 1318,
+        "action": 9,
+        "risk": 0.89302,
+        "feature": 5,
+        "cut": 4,
+        "left": {
+          "count": 619,
+          "action": 9,
+          "risk": 0.81099,
+          "feature": 16,
+          "cut": 2,
+          "left": {
+            "count": 179,
+            "action": 12,
+            "risk": 0.78771,
+            "feature": 25,
+            "cut": 83,
+            "left": {
+              "count": 101,
+              "action": 12,
+              "risk": 0.71287
+            },
+            "right": {
+              "count": 78,
+              "action": 9,
+              "risk": 0.84615
+            }
+          },
+          "right": {
+            "count": 440,
+            "action": 9,
+            "risk": 0.80455,
+            "feature": 14,
+            "cut": 11,
+            "left": {
+              "count": 74,
+              "action": 12,
+              "risk": 0.68919
+            },
+            "right": {
+              "count": 366,
+              "action": 9,
+              "risk": 0.81694,
+              "feature": 24,
+              "cut": 44,
+              "left": {
+                "count": 144,
+                "action": 11,
+                "risk": 0.81944
+              },
+              "right": {
+                "count": 222,
+                "action": 9,
+                "risk": 0.7973
+              }
+            }
+          }
+        },
+        "right": {
+          "count": 699,
+          "action": 11,
+          "risk": 0.94421,
+          "feature": 28,
+          "cut": 4,
+          "left": {
+            "count": 336,
+            "action": 11,
+            "risk": 0.91964,
+            "feature": 2,
+            "cut": 24,
+            "left": {
+              "count": 233,
+              "action": 11,
+              "risk": 0.88841
+            },
+            "right": {
+              "count": 103,
+              "action": 10,
+              "risk": 0.92233
+            }
+          },
+          "right": {
+            "count": 363,
+            "action": 8,
+            "risk": 0.92837,
+            "feature": 12,
+            "cut": 246,
+            "left": {
+              "count": 233,
+              "action": 8,
+              "risk": 0.91416,
+              "feature": 6,
+              "cut": 31,
+              "left": {
+                "count": 160,
+                "action": 8,
+                "risk": 0.8875
+              },
+              "right": {
+                "count": 73,
+                "action": 11,
+                "risk": 0.94521
+              }
+            },
+            "right": {
+              "count": 130,
+              "action": 10,
+              "risk": 0.93077
+            }
+          }
+        }
+      }
+    }
+  },
+  "gt": {
+    "count": 7378,
+    "action": 11,
+    "risk": 0.49404,
+    "feature": 26,
+    "cut": 28,
+    "left": {
+      "count": 3026,
+      "action": 4,
+      "risk": 0.13681,
+      "feature": 5,
+      "cut": 1,
+      "left": {
+        "count": 2852,
+        "action": 4,
+        "risk": 0.09818,
+        "feature": 15,
+        "cut": 22,
+        "left": {
+          "count": 2749,
+          "action": 4,
+          "risk": 0.08367,
+          "feature": 27,
+          "cut": 46,
+          "left": {
+            "count": 2293,
+            "action": 4,
+            "risk": 0.07632,
+            "feature": 30,
+            "cut": 3,
+            "left": {
+              "count": 1328,
+              "action": 4,
+              "risk": 0.0753,
+              "feature": 12,
+              "cut": 5,
+              "left": {
+                "count": 298,
+                "action": 0,
+                "risk": 0.02013
+              },
+              "right": {
+                "count": 1030,
+                "action": 4,
+                "risk": 0.08835
+              }
+            },
+            "right": {
+              "count": 965,
+              "action": 1,
+              "risk": 0.07254
+            }
+          },
+          "right": {
+            "count": 456,
+            "action": 3,
+            "risk": 0.10746
+          }
+        },
+        "right": {
+          "count": 103,
+          "action": 10,
+          "risk": 0.4466
+        }
+      },
+      "right": {
+        "count": 174,
+        "action": 11,
+        "risk": 0.75862,
+        "feature": 9,
+        "cut": 1,
+        "left": {
+          "count": 77,
+          "action": 8,
+          "risk": 0.76623
+        },
+        "right": {
+          "count": 97,
+          "action": 11,
+          "risk": 0.70103
+        }
+      }
+    },
+    "right": {
+      "count": 4352,
+      "action": 11,
+      "risk": 0.73782,
+      "feature": 15,
+      "cut": 55,
+      "left": {
+        "count": 3159,
+        "action": 11,
+        "risk": 0.66983,
+        "feature": 12,
+        "cut": 7,
+        "left": {
+          "count": 161,
+          "action": 8,
+          "risk": 0.49068,
+          "feature": 23,
+          "cut": 34,
+          "left": {
+            "count": 81,
+            "action": 0,
+            "risk": 0.2716
+          },
+          "right": {
+            "count": 80,
+            "action": 10,
+            "risk": 0.7
+          }
+        },
+        "right": {
+          "count": 2998,
+          "action": 11,
+          "risk": 0.67245,
+          "feature": 26,
+          "cut": 47,
+          "left": {
+            "count": 424,
+            "action": 12,
+            "risk": 0.5,
+            "feature": 15,
+            "cut": 11,
+            "left": {
+              "count": 184,
+              "action": 3,
+              "risk": 0.30435,
+              "feature": 3,
+              "cut": 49,
+              "left": {
+                "count": 75,
+                "action": 11,
+                "risk": 0.49333
+              },
+              "right": {
+                "count": 109,
+                "action": 3,
+                "risk": 0.17431
+              }
+            },
+            "right": {
+              "count": 240,
+              "action": 12,
+              "risk": 0.6,
+              "feature": 27,
+              "cut": 8,
+              "left": {
+                "count": 164,
+                "action": 12,
+                "risk": 0.5
+              },
+              "right": {
+                "count": 76,
+                "action": 8,
+                "risk": 0.76316
+              }
+            }
+          },
+          "right": {
+            "count": 2574,
+            "action": 11,
+            "risk": 0.69814,
+            "feature": 15,
+            "cut": 44,
+            "left": {
+              "count": 2375,
+              "action": 11,
+              "risk": 0.68632,
+              "feature": 25,
+              "cut": 8,
+              "left": {
+                "count": 328,
+                "action": 10,
+                "risk": 0.53354
+              },
+              "right": {
+                "count": 2047,
+                "action": 11,
+                "risk": 0.70982
+              }
+            },
+            "right": {
+              "count": 199,
+              "action": 9,
+              "risk": 0.78894,
+              "feature": 20,
+              "cut": 77,
+              "left": {
+                "count": 84,
+                "action": 9,
+                "risk": 0.71429
+              },
+              "right": {
+                "count": 115,
+                "action": 11,
+                "risk": 0.81739
+              }
+            }
+          }
+        }
+      },
+      "right": {
+        "count": 1193,
+        "action": 10,
+        "risk": 0.86505,
+        "feature": 10,
+        "cut": 85,
+        "left": {
+          "count": 716,
+          "action": 10,
+          "risk": 0.80587,
+          "feature": 2,
+          "cut": 6,
+          "left": {
+            "count": 174,
+            "action": 12,
+            "risk": 0.83908,
+            "feature": 30,
+            "cut": 1,
+            "left": {
+              "count": 88,
+              "action": 12,
+              "risk": 0.75
+            },
+            "right": {
+              "count": 86,
+              "action": 8,
+              "risk": 0.82558
+            }
+          },
+          "right": {
+            "count": 542,
+            "action": 10,
+            "risk": 0.78044,
+            "feature": 27,
+            "cut": 22,
+            "left": {
+              "count": 402,
+              "action": 10,
+              "risk": 0.74627,
+              "feature": 9,
+              "cut": 4,
+              "left": {
+                "count": 72,
+                "action": 12,
+                "risk": 0.73611
+              },
+              "right": {
+                "count": 330,
+                "action": 10,
+                "risk": 0.73939
+              }
+            },
+            "right": {
+              "count": 140,
+              "action": 8,
+              "risk": 0.85714
+            }
+          }
+        },
+        "right": {
+          "count": 477,
+          "action": 9,
+          "risk": 0.88679,
+          "feature": 5,
+          "cut": 21,
+          "left": {
+            "count": 326,
+            "action": 9,
+            "risk": 0.84049,
+            "feature": 19,
+            "cut": 2,
+            "left": {
+              "count": 107,
+              "action": 12,
+              "risk": 0.86916
+            },
+            "right": {
+              "count": 219,
+              "action": 9,
+              "risk": 0.80822
+            }
+          },
+          "right": {
+            "count": 151,
+            "action": 8,
+            "risk": 0.90066,
+            "feature": 30,
+            "cut": 2,
+            "left": {
+              "count": 74,
+              "action": 11,
+              "risk": 0.91892
+            },
+            "right": {
+              "count": 77,
+              "action": 8,
+              "risk": 0.84416
+            }
+          }
+        }
+      }
+    }
+  },
+  "shuffle": {
+    "count": 7680,
+    "action": 11,
+    "risk": 0.94857,
+    "feature": 22,
+    "cut": 91,
+    "left": {
+      "count": 6098,
+      "action": 11,
+      "risk": 0.94572,
+      "feature": 15,
+      "cut": 7,
+      "left": {
+        "count": 2573,
+        "action": 10,
+        "risk": 0.93665,
+        "feature": 10,
+        "cut": 2,
+        "left": {
+          "count": 1444,
+          "action": 8,
+          "risk": 0.9349,
+          "feature": 27,
+          "cut": 16,
+          "left": {
+            "count": 769,
+            "action": 8,
+            "risk": 0.92848
+          },
+          "right": {
+            "count": 675,
+            "action": 9,
+            "risk": 0.93778
+          }
+        },
+        "right": {
+          "count": 1129,
+          "action": 10,
+          "risk": 0.9318,
+          "feature": 1,
+          "cut": 11,
+          "left": {
+            "count": 92,
+            "action": 11,
+            "risk": 0.95652
+          },
+          "right": {
+            "count": 1037,
+            "action": 10,
+            "risk": 0.92671,
+            "feature": 10,
+            "cut": 6,
+            "left": {
+              "count": 613,
+              "action": 11,
+              "risk": 0.92496,
+              "feature": 13,
+              "cut": 8,
+              "left": {
+                "count": 459,
+                "action": 11,
+                "risk": 0.91503
+              },
+              "right": {
+                "count": 154,
+                "action": 9,
+                "risk": 0.92857
+              }
+            },
+            "right": {
+              "count": 424,
+              "action": 10,
+              "risk": 0.91745
+            }
+          }
+        }
+      },
+      "right": {
+        "count": 3525,
+        "action": 11,
+        "risk": 0.94865,
+        "feature": 11,
+        "cut": 254,
+        "left": {
+          "count": 3367,
+          "action": 11,
+          "risk": 0.94684,
+          "feature": 24,
+          "cut": 6,
+          "left": {
+            "count": 1186,
+            "action": 9,
+            "risk": 0.94604,
+            "feature": 27,
+            "cut": 39,
+            "left": {
+              "count": 987,
+              "action": 9,
+              "risk": 0.94225,
+              "feature": 4,
+              "cut": 25,
+              "left": {
+                "count": 886,
+                "action": 9,
+                "risk": 0.93792
+              },
+              "right": {
+                "count": 101,
+                "action": 10,
+                "risk": 0.9505
+              }
+            },
+            "right": {
+              "count": 199,
+              "action": 8,
+              "risk": 0.92965
+            }
+          },
+          "right": {
+            "count": 2181,
+            "action": 11,
+            "risk": 0.9436,
+            "feature": 20,
+            "cut": 3,
+            "left": {
+              "count": 256,
+              "action": 12,
+              "risk": 0.94141
+            },
+            "right": {
+              "count": 1925,
+              "action": 11,
+              "risk": 0.9413,
+              "feature": 15,
+              "cut": 15,
+              "left": {
+                "count": 440,
+                "action": 9,
+                "risk": 0.93182
+              },
+              "right": {
+                "count": 1485,
+                "action": 11,
+                "risk": 0.94074
+              }
+            }
+          }
+        },
+        "right": {
+          "count": 158,
+          "action": 12,
+          "risk": 0.94304,
+          "feature": 27,
+          "cut": 14,
+          "left": {
+            "count": 75,
+            "action": 8,
+            "risk": 0.94667
+          },
+          "right": {
+            "count": 83,
+            "action": 9,
+            "risk": 0.89157
+          }
+        }
+      }
+    },
+    "right": {
+      "count": 1582,
+      "action": 12,
+      "risk": 0.95259,
+      "feature": 14,
+      "cut": 11,
+      "left": {
+        "count": 202,
+        "action": 11,
+        "risk": 0.93564,
+        "feature": 5,
+        "cut": 1,
+        "left": {
+          "count": 75,
+          "action": 10,
+          "risk": 0.94667
+        },
+        "right": {
+          "count": 127,
+          "action": 11,
+          "risk": 0.90551
+        }
+      },
+      "right": {
+        "count": 1380,
+        "action": 12,
+        "risk": 0.95,
+        "feature": 29,
+        "cut": 51,
+        "left": {
+          "count": 1155,
+          "action": 12,
+          "risk": 0.94372,
+          "feature": 10,
+          "cut": 34,
+          "left": {
+            "count": 117,
+            "action": 8,
+            "risk": 0.93162
+          },
+          "right": {
+            "count": 1038,
+            "action": 12,
+            "risk": 0.93834,
+            "feature": 23,
+            "cut": 12,
+            "left": {
+              "count": 118,
+              "action": 10,
+              "risk": 0.9322
+            },
+            "right": {
+              "count": 920,
+              "action": 12,
+              "risk": 0.93261,
+              "feature": 9,
+              "cut": 41,
+              "left": {
+                "count": 323,
+                "action": 9,
+                "risk": 0.9195
+              },
+              "right": {
+                "count": 597,
+                "action": 12,
+                "risk": 0.92965
+              }
+            }
+          }
+        },
+        "right": {
+          "count": 225,
+          "action": 8,
+          "risk": 0.95556,
+          "feature": 29,
+          "cut": 81,
+          "left": {
+            "count": 103,
+            "action": 8,
+            "risk": 0.94175
+          },
+          "right": {
+            "count": 122,
+            "action": 9,
+            "risk": 0.93443
+          }
+        }
+      }
+    }
+  }
+}
