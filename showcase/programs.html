@@ -1,0 +1,39 @@
+<section id="code" aria-labelledby="coreTitle">
+  <div class="inner">
+    <div class="section-no"><i></i> NN　→　CODE　/　<span data-en="DECISION SOURCE">核心源码</span></div>
+    <h2 id="coreTitle" data-en="Which lines take over?">哪段代码接替了神经网络<span>？</span></h2>
+    <p class="core-lead" data-en="During research we can train a network, probe it and change the program. At run time, the program below makes the decision. Its branches and constants can be learned.">研究时可以训练网络、向它提问、借助反馈改写程序。运行时，下面这段代码直接做决定。分支和常数里仍然保留着学到的经验。</p>
+    <div class="core-nav" id="coreTabs" aria-label="选择程序" data-en-label="Select a program"></div>
+    <div class="core-grid">
+      <div class="core-story">
+        <div id="coreKind"></div>
+        <h3 id="coreName"></h3>
+        <dl>
+         <div><dt id="coreOld"></dt><dd id="oldRole"></dd></div>
+         <div><dt id="coreNew"></dt><dd id="newRole"></dd></div>
+        </dl>
+        <div id="miniRace">
+          <div class="course-strip">
+            <canvas id="gateStrip" width="900" height="176" aria-label="九道门俯视图" data-en-label="Nine gates, above"></canvas>
+            <div class="course-speed" id="decision" aria-live="polite"></div>
+          </div>
+          <div class="mini-tools">
+            <button id="drawGates" data-en="Draw new gates">重抽九道门</button>
+            <a id="flyDraw" href="lab/flight.html"><span data-en="Fly this course">飞这组门</span><svg><use href="#ar"/></svg></a>
+          </div>
+          <div id="traceGloss"></div>
+        </div>
+        <p id="coreLimit"></p>
+        <div class="core-links">
+          <a class="textlink" id="tryCore"></a>
+          <a class="textlink" id="howCore" target="_blank" rel="noopener" data-en="How it was built ↗">生成过程 ↗</a>
+        </div>
+      </div>
+      <div class="core-right">
+        <div id="codeView"></div>
+        <p id="codeGuide"></p>
+      </div>
+    </div>
+    <noscript><a href="https://github.com/uukuguy/hl-research/blob/main/experiments/flight/choose.py">查看原始选速代码 ↗</a></noscript>
+  </div>
+</section>

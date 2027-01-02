@@ -409,3 +409,25 @@ figcaption {
     grid-template-columns: 125px auto 60px;
   }
 }
+#pixelDecision {
+  color: #ff955f;
+  font: 500 14px/1.8 var(--mono);
+  margin: 15px 0;
+}
+#pixelTools {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+#pixelTools button {
+  font-size: 12px;
+}
+#left {
+  scroll-margin-top: 42px;
+}
+@media (max-width: 610px) {
+  nav > .mono {
+    display: none;
+  }
+}

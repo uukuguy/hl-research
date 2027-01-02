@@ -11,6 +11,7 @@
  <span class="brand"><i></i>Heuristic Learning</span>
  <span class="mono">SEASON 01 &nbsp;/&nbsp; LAB 02</span>
  <span class="push"></span><a id="home" href="/#season" data-en="Season one" hidden>第一季</a>
+ <a class="core-link" href="#source" data-en="Code ↓">核心源码 ↓</a>
  <button id="language" aria-label="Language">EN</button>
 </nav>
 <p id="notice" role="alert" hidden></p>
@@ -70,6 +71,21 @@
  <div class="process"><button class="primary" id="run" disabled data-en="Recompute locally">本地重新计算</button><span id="progress" role="status"></span></div>
  <p id="workload"></p>
 </div>
+<section class="source-layout" id="source">
+ <div>
+  <div class="eyebrow">02　/　NN → CODE</div>
+  <h2 data-en="One pixel, one decision">哪个分支决定这个点报不报数？</h2>
+  <p data-en="The network provided disparities during research. At run time, C calculates candidates from the two photos. The generated route function selects a candidate and decides whether to report it.">研究时用网络提供视差反馈。运行时，C 程序从两张照片计算候选，生成的 route 函数选出一个，决定是否报数。</p>
+  <p data-en="The first comparison checks how far the four candidates disagree. The low three bits of the return value select the estimate. Bit 8 withholds it. Switch to match.c to see both operations.">第一个判断看四个候选之间的分歧。返回值的低三位选择估计方法，数值为 8 的位负责拒报。切换到 match.c 看结果如何被使用。</p>
+  <div id="pixelDecision" class="mono"></div>
+  <div id="pixelTools" hidden>
+    <button id="prevPixel" data-en="← One pixel">← 左移一个像素</button>
+    <button id="nextPixel" data-en="One pixel →">右移一个像素 →</button>
+    <a href="#left" class="core-link" data-en="Pick a point ↑">回图选点 ↑</a>
+  </div>
+ </div>
+ <div id="stereoSource"></div>
+</section>
 <section id="score">
  <div>
   <div class="eyebrow">ETH3D / <span id="caseName"></span></div>

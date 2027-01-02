@@ -14,6 +14,24 @@
 
 [13 集图解](https://heuristic-learning.vercel.app/assets/films/HL-Season-01.pdf) · [六项重点挑战](docs/FLAGSHIPS.md) · [从一支笔说起](docs/THESIS.md) · [Jiayi Weng 的两篇文章](docs/TASK.md) · [每集的对照与失败条件](docs/NN-TO-CODE.md)
 
+## 哪段源码接替了神经网络？
+
+看一次[现场选速](https://heuristic-learning.vercel.app/#code)。九道门给定后，神经网络原本要为九档速度估算失败风险，再结合飞行时间选一档。研究时，我们拿 2,048 条新赛道去问它，把反馈写成 13 个条件。这里是生成的 [`choose.py`](experiments/flight/choose.py#L5-L11) 中通向 5 米/秒的一条路径。
+
+```python
+def choose(gates):
+    x = features(gates)
+    if x[9] <= 0.04677071422338486:
+        if x[6] <= 0.040250932797789574:
+            if x[9] <= 0.034534500911831856:
+                if x[9] <= 0.028958584181964397:
+                    return 5.0
+```
+
+`x[9]` 是向上折转峰值，`x[6]` 是平均转折强度。换一组门，程序可能走到另一条分支。整个选速函数和[几何计算](experiments/flight/geometry.py)只用 Python 标准库。网页调用[同一棵树的 JavaScript 版本](experiments/flight/pace-core.mjs)，可以逐行追踪、核对原文，再飞同一组门。
+
+[各集核心源码、学习方法和能力边界](docs/POLICIES.md)　·　[双目选值与拒报](experiments/stereo/route.h)　·　[引力波探测](experiments/chirp/cpu/relative.c)　·　[版图排序](experiments/chip/rank.py)　·　[合成预判](experiments/inventory/program.py)
+
 ## 06　穿过最后一道门
 
 <a href="https://heuristic-learning.vercel.app/lab/flight.html"><img src="showcase/assets/flight.webp" width="100%" alt="Flightmare 模拟飞行实录。程序选定 5 米/秒，正在通过第二道门。"></a>

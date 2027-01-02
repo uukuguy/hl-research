@@ -7,6 +7,11 @@ import re
 from hashlib import sha256
 from pathlib import Path
 
+if __package__:
+    from . import programs
+else:
+    import programs
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 FONTS = ROOT / "showcase/assets/fonts"
@@ -74,9 +79,7 @@ def render(name, *, movie=False):
         script += [
             gzip.decompress(binary("three.js.gz")).decode(),
             "const raceBytes = unpack('" + data(binary("race.wasm")) + "');",
-            "const speedRule = "
-            + compact(json.loads(plain("policies.json"))["policies"]["teacher"])
-            + ";",
+            programs.flight(),
             plain("race.mjs"),
             plain("draw.mjs"),
             plain("scene.mjs"),
@@ -90,6 +93,18 @@ def render(name, *, movie=False):
             "const stereoBytes=unpack('" + data(binary("match.wasm")) + "');",
             plain("recompute.mjs"),
         ]
+    extra_css = ""
+    if not movie and name in ("flight", "stereo"):
+        case = {"flight": "06", "stereo": "02"}[name]
+        script.extend(
+            [
+                (programs.WEB / "source-view.mjs").read_text(),
+                "const labSources=" + compact(programs.files(case)) + ";",
+            ]
+        )
+        extra_css = (programs.WEB / "source.css").read_text()
+        if name == "stereo":
+            script.append("const lineTree=" + compact(programs.stereo_map()) + ";")
     script.append(plain("movie.mjs" if movie else "lab.mjs"))
     body = plain("lab.html")
     intro = (HERE / "labs.css").read_text()
@@ -97,7 +112,7 @@ def render(name, *, movie=False):
     if re.search(r"</script\b", content, re.IGNORECASE):
         raise ValueError("Inline code must not close its script element")
     for slot, value in (
-        ("CSS", "\n".join(fonts + [intro, plain("lab.css")])),
+        ("CSS", "\n".join(fonts + [intro, extra_css, plain("lab.css")])),
         ("SCRIPT", content),
         ("LICENSE", "<!--\n" + "\n".join(notices).replace("-->", "-- >") + "\n-->"),
     ):

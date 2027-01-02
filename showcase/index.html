@@ -22,6 +22,8 @@
     <link rel="preload" href="assets/pen.webp" as="image" fetchpriority="high">
     <link rel="stylesheet" href="composition.css">
     <link rel="stylesheet" href="landing.css">
+    <link rel="stylesheet" href="source.css">
+    <link rel="stylesheet" href="programs.css">
     <script src="main.mjs" type="module"></script>
   </head>
   <body>
@@ -39,6 +41,7 @@
         <a href="#start" class="brand"><svg><use href="#mark"/></svg>HL Research</a>
         <nav id="links" aria-label="站内导航" data-en-label="Navigation">
           <a href="#origin" data-en="Origins">缘起</a>
+          <a href="#code" data-en="Code">核心源码</a>
           <a href="#works" data-en="Experiments">交互实验</a>
           <a href="#season" data-en="Season 01">第一季</a>
           <a href="#method" data-en="Research">研究主张</a>
@@ -57,10 +60,10 @@
           <div class="lead-text">
            <div class="eyeline"><span class="sig"></span><span data-en="Independent research">启发式学习研究</span></div>
            <h1 id="title">Heuristic<br>Learning<span>.</span></h1>
-           <p class="lead-question" data-en="What can intelligence leave behind for the next problem it faces?">智能解决过一个问题之后，<br>能给下一次留下什么？</p>
+           <p class="lead-question" data-en="Can a neural network pass a skill to code that runs on its own?">让神经网络教会程序一项本领。<br>拿走网络，代码能独立做到吗？</p>
            <div class="hero-actions">
              <a class="hot" href="#works"><span data-en="Run the experiments">进入交互实验</span><svg><use href="#ar"/></svg></a>
-             <a class="textlink" href="#origin"><span data-en="How it began">从缘起读起</span><svg class="tilt"><use href="#ar"/></svg></a>
+             <a class="textlink" href="#code"><span data-en="See the code">看替代网络的源码</span><svg class="tilt"><use href="#ar"/></svg></a>
            </div>
           </div>
           <div class="lead-foot">
@@ -87,6 +90,7 @@
           </div>
         </div>
       </section>
+      <!-- PROGRAMS -->
       <section id="works" aria-labelledby="works-head">
         <div class="inner section-no" id="works-head"><i></i> 02　/　<span data-en="INTERACTIVE EXPERIMENTS">交互实验</span></div>
         <div class="inner lab-index">
@@ -106,6 +110,7 @@
               <button class="play" data-film="Flight"><svg><use href="#play"/></svg><span data-en="Watch">看对照</span><small>00:29</small></button>
             </div>
             <a class="textlink" href="https://github.com/uukuguy/hl-research/tree/main/experiments/flight"><span data-en="867 finishes in 1,024 races · Results">1,024 局，程序完赛 867 局 · 查阅结果</span><svg><use href="#ext"/></svg></a>
+            <a class="textlink rule-back" href="#code" data-rule="06"><span data-en="See the pace selector">查看选速核心源码</span><svg><use href="#ar"/></svg></a>
           </div>
           <a class="flight-image" href="lab/flight.html"><img src="assets/flight.webp" alt="同一局物理仿真实录，四旋翼正飞向第二道门" data-en-alt="A live Flightmare simulation approaching the second gate" width="1600" height="900" loading="lazy"></a>
         </article>
@@ -172,6 +177,7 @@
           </div>
           <div class="inner downloads">
            <a href="https://github.com/uukuguy/hl-research/tree/main/experiments/atlas"><svg><use href="#git"/></svg><span data-en="Study &amp; code">研究与源码</span></a>
+           <a href="#code" data-rule="00" data-en="Controller source ↗">控制程序源码 ↗</a>
            <button class="play" data-film="Adroit"><svg><use href="#play"/></svg><span data-en="Study film">实验实录</span><small>00:58</small></button>
            <a href="assets/films/HL-Atlas.pdf" target="_blank" rel="noopener"><span data-en="Research brief">研究简报</span> <small>PDF</small><svg><use href="#ext"/></svg></a>
            <a href="lab/hand.html" download="HL-Adroit.html"><span data-en="Offline lab">离线实验</span> <small>HTML</small><svg><use href="#down"/></svg></a>

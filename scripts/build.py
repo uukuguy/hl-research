@@ -11,9 +11,10 @@ import shutil
 from pathlib import Path
 
 if __package__:
-    from . import labpack
+    from . import labpack, programs
 else:
     import labpack
+    import programs
 
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / "showcase"
@@ -43,6 +44,10 @@ ASSETS = [
     "composition.css",
     "landing.css",
     "main.mjs",
+    "source.css",
+    "source-view.mjs",
+    "programs.css",
+    "programs.mjs",
     "tracer.mjs",
     "season.mjs",
     "drawing.mjs",
@@ -194,7 +199,8 @@ def assemble(destination, origin, draft=False):
             raise ValueError("No linked assets")
         shutil.copyfile(path, target)
     html = (WEB / "index.html").read_text()
-    for slot in ["composition", "chirp", "catalog", "more"]:
+    programs.export(out)
+    for slot in ["composition", "chirp", "catalog", "more", "programs"]:
         html = include(html, slot.upper(), slot + ".html")
     (out / "index.html").write_text(html.replace("__BASE__", origin))
     poster = (WEB / "poster.html").read_text()

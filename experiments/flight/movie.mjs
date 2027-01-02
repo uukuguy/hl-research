@@ -2,7 +2,7 @@
 // The same offline components compute the two runs using a disclosed sample.
 const sample = parseDraw("46A1D523-DB4E2795");
 const gates = course(sample[0]),
-  auto = choose(gates, speedRule);
+  auto = choosePace(features(gates));
 const engine = await raceEngine(raceBytes);
 const flights = [6, auto].map((p) => engine(gates, p, sample[1]));
 const canvas = byId("movie"),

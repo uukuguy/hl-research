@@ -3,7 +3,15 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import { webcrypto, createHash } from "node:crypto";
 import { parseDraw, raceKey, sampler } from "./draw.mjs";
-import { course, choose, breeze, raceEngine, paces } from "./race.mjs";
+import { choosePace } from "./pace-core.mjs";
+import {
+  course,
+  features,
+  choose,
+  breeze,
+  raceEngine,
+  paces,
+} from "./race.mjs";
 
 const read = (name) => fs.readFileSync(new URL(name, import.meta.url));
 const derive = (v) => createHash("sha256").update(v).digest("hex");
@@ -44,6 +52,7 @@ for (let i = 0; i < 2048; i++) {
     seen.add(key);
     prior = x;
   }
+  assert.equal(choosePace(features(g)), choose(g, plan));
   if (i < 16) {
     const speed = choose(g, plan);
     assert.ok(paces.includes(speed));

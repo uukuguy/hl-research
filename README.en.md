@@ -14,6 +14,24 @@ We study how feedback changes a policy expressed as a program. A model can sugge
 
 [Illustrated guide · 中文](https://heuristic-learning.vercel.app/assets/films/HL-Season-01.pdf) · [Six proposed challenges · 中文](docs/FLAGSHIPS.md)
 
+## Which lines take over?
+
+[Follow a decision on a fresh course](https://heuristic-learning.vercel.app/?lang=en#code). A network estimated failure risk at nine speeds, then a scoring rule selected a pace. Probing the network on 2,048 new courses gave us 13 conditions. This is one path to 5 m/s in the generated [`choose.py`](experiments/flight/choose.py#L5-L11).
+
+```python
+def choose(gates):
+    x = features(gates)
+    if x[9] <= 0.04677071422338486:
+        if x[6] <= 0.040250932797789574:
+            if x[9] <= 0.034534500911831856:
+                if x[9] <= 0.028958584181964397:
+                    return 5.0
+```
+
+`x[9]` is peak upward bend and `x[6]` is mean bend. Other courses can activate other branches. The [geometric inputs](experiments/flight/geometry.py) and the full Python policy need only the standard library. The browser runs [the same comparisons in JavaScript](experiments/flight/pace-core.mjs). Inspect the executed lines, open the full file and fly the same course.
+
+[Policy guide · 中文](docs/POLICIES.md) · [Stereo routing](experiments/stereo/route.h) · [Gravitational waves](experiments/chirp/cpu/relative.c) · [Chip placement](experiments/chip/rank.py) · [Craft prediction](experiments/inventory/program.py)
+
 ## 06　Through the last gate
 
 <a href="https://heuristic-learning.vercel.app/lab/flight.html?lang=en"><img src="showcase/assets/flight.webp" width="100%" alt="Flightmare simulation, approaching gate 02 at a reference pace of 5 m/s."></a>

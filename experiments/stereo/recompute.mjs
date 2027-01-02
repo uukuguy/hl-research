@@ -17,6 +17,7 @@ export async function measure(wasm, photos, w, h) {
   if (m.match(heap, w, h, 96, -1) !== 1) throw Error("Matching failed");
   return {
     data: a.slice(2 * count, 5 * count),
+    features: a.slice(5 * count, 37 * count),
     seconds: (performance.now() - start) / 1000,
     used,
   };
@@ -25,7 +26,7 @@ async function messageWorker(event) {
   try {
     const { wasm, photos, w, h } = event.data;
     const result = await measure(wasm, photos, w, h);
-    self.postMessage(result, [result.data.buffer]);
+    self.postMessage(result, [result.data.buffer, result.features.buffer]);
   } catch (e) {
     self.postMessage({ error: String(e.message) });
   }

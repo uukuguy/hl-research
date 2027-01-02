@@ -18,7 +18,7 @@
 <header>
  <div><div class="eyebrow">06 / QUADROTOR &nbsp; / &nbsp; FLIGHTMARE</div>
  <h1 data-en="Through the last gate">穿过最后一道门</h1></div>
- <div class="startTools">
+ <div class="startTools"><a class="core-link" href="#source" data-en="Code ↓">核心源码 ↓</a>
  <label for="pace" class="subtle" data-en="Target pace">参考速度</label><select id="pace"><option value="hl">HL</option></select>
  <button id="shuffle" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h3c5 0 6 10 11 10h4m-3.5-3.5L21 17l-3.5 3.5M3 17h3q2 0 4-3m4-4q1-3 4-3h3l-3.5-3.5M21 7l-3.5 3.5"/></svg><span data-en="New course">换一组门</span></button>
  </div>
@@ -68,11 +68,17 @@
  <div class="duelIntro"><div class="eyebrow">SAME COURSE / 01–09</div><h2 data-en="Race the same wind">同一阵风，换个速度</h2><p id="compareText"></p></div>
  <div id="ledger"></div>
 </section>
-<details class="branches">
- <summary><span data-en="Why this pace?">程序为什么选这一档？</span> <span id="should"></span></summary>
- <div id="choices"></div>
- <p class="subtle" data-en="Every row is a comparison in the generated program. It uses the course geometry alone. The pace stays fixed until the run ends. Numbers shown are rounded.">每行是生成程序中实际执行的一次判断。只读赛道几何数据，速度档在起飞前就已确定。显示数值经舍入。</p>
-</details>
+<section class="source-layout" id="source">
+ <div>
+  <div class="eyebrow">06　/　NN → CODE</div>
+  <h2 data-en="The code choosing this pace">接手神经网络的选速代码</h2>
+  <p data-en="The network estimated failure risk at nine paces. We queried it on 2,048 further courses and turned the answers into 13 comparisons. The displayed function makes the preflight decision here.">原网络逐档估计失败风险。学习器拿 2,048 条新赛道询问网络，把答案写成 13 个条件判断。现在起飞前，页面直接调用展示的函数选速。</p>
+  <div class="path-value"><strong id="should"></strong><button id="codeDraw" data-en="New gates">重抽九道门</button></div>
+  <div id="choices"></div>
+  <p data-en="The trace follows the HL choice, even during a manual flight. ✓ takes the branch, × skips it. Shown values are rounded. The physics controller stays the same.">✓ 进入分支，× 跳过分支。显示值经舍入。手动飞行时仍可查阅 HL 的建议。底层飞控保持不变。</p>
+ </div>
+ <div id="raceSource"></div>
+</section>
 <section class="study">
  <article><div class="eyebrow">01 / Policy</div><h2 data-en="One decision before takeoff">起飞前只决定一件事</h2><p data-en="A neural network learned failure risks in 9,216 simulated flights. We queried it on 2,048 further courses to write a small decision tree. The tree sees the gates and picks a pace. It cannot see the wind.">网络从 9,216 次模拟飞行中学习失败风险。再拿 2,048 条新赛道问它，生成一棵决策树。起飞前，树看九道门选一档速度，看不见风。</p></article>
  <article><div class="eyebrow">02 / Holdout</div><h2 data-en="867 finishes in 1,024 draws">1,024 局，程序飞完 867 局</h2><p data-en="A failure costs 36 s. The code averaged 22.21 s versus 22.37 s for the network and 22.94 s at 4.1 m/s. The gap to the network is inconclusive. The slowest pace finished 971 times but averaged 24.59 s.">失败记 36 秒。程序场均 22.21 秒，网络 22.37 秒，固定 4.1 米/秒为 22.94 秒。与网络的差距还不足以下定论。最慢档飞完 971 局，场均 24.59 秒。</p></article>

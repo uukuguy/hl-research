@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import re
 import shutil
 from itertools import pairwise
 from pathlib import Path
@@ -42,11 +43,49 @@ def download(page, selector, expected):
     )
 
 
+def source_gallery(page):
+    loc = page.locator
+    expect(loc("#codeView .line-out")).to_have_count(1)
+    selected = loc("#flyDraw").get_attribute("href")
+    loc("#drawGates").click()
+    href = loc("#flyDraw").get_attribute("href")
+    assert href != selected
+    pace = loc("#decision").text_content().split()[0]
+    expect(loc("#codeView .line-out code")).to_have_text("return " + pace + ";")
+    # Following the explicit link must preserve the exact course and wind.
+    race = page.context.new_page()
+    race.goto(urljoin(page.url, href))
+    expect(race.locator("#key")).to_have_text(href.split("#race=")[1])
+    expect(race.locator("#should")).to_contain_text(pace)
+    assert "#race=" not in race.url
+    race.close()
+    for chapter in loc("#coreTabs button").all():
+        chapter.click()
+        expect(chapter).to_have_attribute("aria-pressed", "true")
+        for tab in loc("#codeView .src-files button").all():
+            tab.click()
+            expect(loc("#codeView .src-views button").first).to_have_attribute(
+                "aria-pressed", "true"
+            )
+            link = loc("#codeView .src-ext").get_attribute("href")
+            path = link.split("/blob/main/experiments/")[1].split("#")[0]
+            src = (ROOT / "experiments" / path).read_text()
+            loc("#codeView .src-views button").last.click()
+            assert (
+                loc("#codeView .src-row code").all_text_contents() == src.splitlines()
+            ), path
+    loc('[data-rule="06"]').click()
+    expect(loc("#coreTabs [data-episode='06']")).to_have_attribute(
+        "aria-pressed", "true"
+    )
+
+
 def landing(page, origin, draft):
     loc = page.locator
     page.goto(origin)
     expect(loc("#chapters button")).to_have_count(13)
     expect(loc("#chapters button").nth(10).locator("b")).to_have_text("代码进考场")
+    source_gallery(page)
     guide = "assets/films/HL-Season-01.pdf"
     expect(loc(".season-guide")).to_have_attribute("href", guide)
     with urlopen(urljoin(origin, guide), timeout=30) as response:
@@ -137,7 +176,12 @@ def landing(page, origin, draft):
         loc("#poseInput").fill("30")
         expect(loc("#angleReading")).to_have_text("49.41°")
         loc("#superpose").click()
-    for key, seconds in (("Alignment", 16), ("Adroit", 58), ("Chirp", 64), ("Flight", 29.28)):
+    for key, seconds in (
+        ("Alignment", 16),
+        ("Adroit", 58),
+        ("Chirp", 64),
+        ("Flight", 29.28),
+    ):
         loc(f'[data-film="{key}"]').click()
         expect(loc("#movie")).not_to_have_js_property("currentTime", 0, timeout=30000)
         assert abs(loc("#movie").evaluate("v=>v.duration") - seconds) < 1
@@ -153,6 +197,10 @@ def landing(page, origin, draft):
     for size in SIZES:
         width(page, size)
     assert loc("#language").inner_text() == "中文"
+    expect(loc("#coreTitle")).to_have_text("Which lines take over?")
+    expect(loc("#flyDraw")).to_have_attribute(
+        "href", re.compile(r"lab/flight.html\?lang=en#race=")
+    )
     page.goto(urljoin(origin, "poster.html"))
     assert loc(".stages img").count() == 3
     assert loc(".stages b").all_inner_texts() == [

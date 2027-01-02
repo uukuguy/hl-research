@@ -160,6 +160,55 @@ function focus(canvas, x, y) {
   c.fill();
   c.restore();
 }
+let sourceView, sourceLang, previousPoint, previousFeatures;
+function inspectPixel(i) {
+  const fresh = !sourceView || sourceLang !== en;
+  if (!fresh && previousFeatures === sample.features && previousPoint === i)
+    return;
+  previousFeatures = sample.features;
+  previousPoint = i;
+  const pos = byId("xy").textContent;
+  byId("pixelTools").hidden = !sample.features;
+  let trace;
+  if (sample.features) {
+    const path = [];
+    let tree = lineTree;
+    while (tree.length > 2) {
+      const [line, j, cut, left, right] = tree;
+      const value = sample.features[32 * i + j],
+        ok = value <= cut;
+      path.push({ line, ok, note: value + (ok ? "  ✓" : "  ×") });
+      tree = ok ? left : right;
+    }
+    const [line, action] = tree;
+    const keep = (action & 8) === 0;
+    if (keep !== !!sample.keep[i]) throw Error("Trace disagrees with match.c");
+    const name =
+      (action & 7) === 4
+        ? say("中间值", "Middle")
+        : say("候选 ", "Matcher ") + (action & 7);
+    const note =
+      name + " · " + (keep ? say("保留", "Keep") : say("拒报", "Withhold"));
+    path.push({ line, result: true, note });
+    trace = [path];
+    byId("pixelDecision").textContent =
+      pos +
+      "  →  " +
+      note +
+      (keep && !approved(i) ? say(" · 无有效深度", " · Invalid depth") : "");
+    byId("prevPixel").disabled = px === 0;
+    byId("nextPixel").disabled = px === sample.width - 1;
+  } else {
+    byId("pixelDecision").textContent = say(
+      "点上方「本地重新计算」，再选像素追踪真实分支。",
+      "Recompute locally above, then pick a pixel to trace its decisions.",
+    );
+  }
+  if (fresh) {
+    sourceView = showSource(byId("stereoSource"), labSources, { en, trace });
+    sourceLang = en;
+  } else sourceView.update(trace);
+}
 function read() {
   const i = sample.width * py + px,
     candidate = disparity(sample.est, i);
@@ -169,6 +218,7 @@ function read() {
     String(px).padStart(3, "0") +
     "  ·  Y " +
     String(py).padStart(3, "0");
+  inspectPixel(i);
   const valid = approved(i);
   byId("distance").textContent = valid ? meters(value) : say("拒报", "Abstain");
   byId("candidate").textContent =
@@ -343,6 +393,8 @@ function run() {
     const n = w * h;
     if (
       !r.data ||
+      !r.features ||
+      r.features.length !== 32 * n ||
       r.data.length !== 3 * n ||
       r.data.some((x, i) => x !== sample.expected[i])
     ) {
@@ -351,6 +403,7 @@ function run() {
     }
     sample.est = new Uint16Array(r.data.buffer, 0, n);
     sample.keep = r.data.subarray(2 * n);
+    sample.features = r.features;
     sample.seconds = r.seconds;
     end(true);
   };
@@ -438,6 +491,14 @@ async function start() {
   };
   button.disabled = false;
   button.onclick = run;
+  for (const [id, d] of [
+    ["prevPixel", -1],
+    ["nextPixel", 1],
+  ])
+    byId(id).onclick = () => {
+      px = one(px + d, 0, sample.width - 1);
+      read();
+    };
   onLocale(() => {
     results();
     refresh();

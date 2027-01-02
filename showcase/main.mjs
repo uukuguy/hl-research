@@ -1,6 +1,7 @@
 import records from "./evidence.mjs";
 import { penTrajectory } from "./tracer.mjs";
 import { initSeason } from "./season.mjs";
+import { initPrograms } from "./programs.mjs";
 const $ = (id) => document.getElementById(id),
   all = (sel) => Array.from(document.querySelectorAll(sel));
 const lang =
@@ -536,3 +537,4 @@ $("bytesOpen").onclick = async () => {
   }
 };
 initSeason(lang);
+initPrograms(lang);

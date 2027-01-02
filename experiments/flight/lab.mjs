@@ -26,33 +26,28 @@ function paceName(s) {
   return s === "hl" ? "HL · " + speedName(auto) : speedName(s);
 }
 let inspecting = -1;
+let sourceView, sourceLanguage;
 function tell() {
-  const labels = {
-    3: say("最大侧向斜率", "Peak lateral slope"),
-    6: say("平均转折强度", "Mean bend"),
-    8: say("门宽修正后第二大转折", "2nd bend / clearance"),
-    9: say("向上折转峰值", "Peak upward bend"),
-    10: say("向下折转谷值", "Lowest vertical bend"),
-    14: say("最短前向间距（米）", "Shortest forward gap (m)"),
-  };
-  const v = features(gates);
-  let tree = speedRule;
+  const trace = flightTrace(features(gates), flightLines, auto, en);
   const choices = byId("choices");
   choices.replaceChildren();
-  let i = 0;
-  while (Array.isArray(tree)) {
-    const [ix, b, a, d] = tree,
-      pass = v[ix] <= b;
+  trace.steps.forEach(({ tag, value, ok, i, b }, k) => {
     const line = document.createElement("div"),
       test = document.createElement("b");
-    test.textContent =
-      v[ix].toPrecision(6) + (pass ? " ≤ " : " > ") + b.toPrecision(6);
-    line.textContent = two(++i) + " · " + labels[ix];
+    test.textContent = value + (ok ? " ≤ " : " > ") + b.toPrecision(5);
+    line.textContent = two(k + 1) + " · " + tag;
     line.append(test);
     choices.append(line);
-    tree = pass ? a : d;
-  }
-  byId("should").textContent = "HL → " + speedName(paces[tree]);
+  });
+  byId("should").textContent = "HL → " + speedName(auto);
+  if (!sourceView || sourceLanguage !== en) {
+    sourceView = showSource(byId("raceSource"), labSources, {
+      en,
+      trace: trace.rows,
+      tabs: ["pace-core.mjs", "choose.py", "geometry.py"],
+    });
+    sourceLanguage = en;
+  } else sourceView.update(trace.rows);
 }
 function inspect() {
   const i = inspecting;
@@ -232,7 +227,7 @@ function selectTrial(start) {
 function loadRace(pair, start) {
   seeds = pair;
   gates = course(pair[0]);
-  auto = choose(gates, speedRule);
+  auto = choosePace(features(gates));
   runs = new Map();
   updateSpeeds();
   byId("invalid").textContent = "";
@@ -411,7 +406,16 @@ async function setup() {
     renderer.resize();
     paint();
   }).observe(display);
-  drawCourse(false);
+  const requested =
+    location.hash.startsWith("#race=") && parseDraw(location.hash.slice(6));
+  if (requested) {
+    draws.remember(requested);
+    loadRace(requested, false);
+    try {
+      history.replaceState(null, "", location.pathname + location.search);
+    } catch {}
+  } else drawCourse(false);
+  byId("codeDraw").onclick = () => drawCourse(false);
   byId("shuffle").onclick = () => drawCourse(false);
   byId("replay").onclick = () => {
     jump(0);

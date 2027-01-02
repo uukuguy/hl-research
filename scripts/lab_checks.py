@@ -34,6 +34,9 @@ def flight(page):
         return key
 
     draw()
+    loc("#codeDraw").click()
+    draw()
+    expect(loc("#raceSource .line-out")).to_have_count(1)
     for _ in range(8):
         loc("#shuffle").click()
         draw()
@@ -46,6 +49,12 @@ def flight(page):
     loc("#restore").click()
     expect(loc("#key")).to_have_text(key)
     expect(loc("#should")).to_contain_text("5.0")
+    expect(loc("#raceSource .line-out code")).to_have_text("return 5.0;")
+    loc("#raceSource .src-files button").nth(1).click()
+    expect(loc("#raceSource .line-out code")).to_have_text("return 5.0")
+    loc("#raceSource .src-views button").last.click()
+    expect(loc("#raceSource .src-body")).to_contain_text("def choose(gates)")
+    loc("#raceSource .src-files button").nth(0).click()
     loc("#go").click()
     expect(loc("#go")).to_have_text("暂停")
     loc("#go").click()
@@ -101,9 +110,19 @@ def stereo(page):
     for i in (0, 1, 2):
         loc(f'[data-case="{i}"]').click()
     loc('[data-mode="code"]').click()
+    expect(loc("#stereoSource .line-out")).to_have_count(0)
     loc("#run").click()
     expect(loc("#progress")).to_contain_text("逐像素吻合", timeout=90000)
+    expect(loc("#stereoSource .line-out")).to_have_count(1)
+    old = loc("#pixelDecision").text_content()
+    loc("#nextPixel").click()
+    assert loc("#pixelDecision").text_content() != old
+    loc("#prevPixel").click()
+    assert loc("#pixelDecision").text_content() == old
+    loc("#stereoSource .src-files button").last.click()
+    expect(loc("#stereoSource .src-body")).to_contain_text("action & 8")
     loc("#language").click()
+    expect(loc("#stereoSource .line-out")).to_have_count(1)
     expect(loc("#progress")).to_contain_text("Pixel match")
     expect(loc("#bars div")).to_have_count(4)
     narrow(page)
