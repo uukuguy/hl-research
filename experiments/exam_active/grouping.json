@@ -1,0 +1,51 @@
+{
+  "strategy": "disagreement",
+  "pool_executions": 5352,
+  "selected": 23,
+  "queries": [
+    {
+      "input": [
+        2,
+        2,
+        11
+      ],
+      "feasible": true,
+      "remaining": 12,
+      "policy": 1
+    },
+    {
+      "input": [
+        3,
+        2,
+        11
+      ],
+      "feasible": true,
+      "remaining": 4,
+      "policy": 13
+    },
+    {
+      "input": [
+        3,
+        2,
+        16
+      ],
+      "feasible": true,
+      "remaining": 2,
+      "policy": 17
+    },
+    {
+      "input": [
+        3,
+        7,
+        16
+      ],
+      "feasible": true,
+      "remaining": 1,
+      "policy": 23
+    }
+  ],
+  "same_as_previous": true,
+  "ordered_same": false,
+  "random_matches_out_of_1024": 0,
+  "same_without_oracle": true
+}
