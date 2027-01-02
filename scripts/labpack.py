@@ -15,8 +15,10 @@ else:
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 FONTS = ROOT / "showcase/assets/fonts"
-LABS = ("flight", "stereo", "speech", "cyclone")
+LABS = ("flight", "stereo", "speech", "cyclone", "go")
 PINS = {
+    "go/board.wasm": "b6cddda6be18cea5ee2fe0c6ab91cfa6716fc0592a84ebad0f0a9089becc255a",
+    "go/questions.json.gz": "9a4e49603b8a4e8664606c14394bcc451f4ab01c54dbb276902e03bbc2eef7e4",
     "cyclone/starts.json.gz": "84b3a050ce1f28e55211a22b2b9fbc08dd017b3721a69375081418d8d036a9df",
     "cyclone/earth.jpg": "dc02ff1dd684546b5dcb9406d8c16bcbeeea520c2cb90524b1bc5c7da78017f4",
     "speech/listening.pcm.gz": "3e8341f3c4d79f3eaebf1e1305527a79c1ed899ef923cdc2c8c4061219fbfb14",
@@ -40,7 +42,7 @@ def compact(obj):
 def render(name, *, movie=False):
     if name not in LABS:
         raise ValueError(name)
-    path = ROOT / "experiments" / name
+    path = ROOT / "experiments" / ("go_anchor" if name == "go" else name)
 
     def plain(src):
         f = path / src
@@ -141,9 +143,27 @@ def render(name, *, movie=False):
             + compact(json.loads(plain("results-test.json"))["methods"]["program"])
             + ";",
         ]
+    if name == "go":
+        stats = json.loads(plain("test.json"))
+        del stats["games_breakdown"]
+        script += [
+            plain("explain.mjs"),
+            plain("paint.mjs"),
+            "const goBytes=unpack('" + data(binary("board.wasm")) + "');",
+            "const goQuestions='" + data(binary("questions.json.gz")) + "';",
+            "const goResults=" + compact(stats) + ";",
+            "const omission=" + compact(json.loads(plain("without.json"))) + ";",
+            "const goGames=" + compact(json.loads(plain("games.json"))) + ";",
+        ]
     extra_css = ""
     if not movie and name in LABS:
-        case = {"flight": "06", "stereo": "02", "speech": "03", "cyclone": "05"}[name]
+        case = {
+            "flight": "06",
+            "stereo": "02",
+            "speech": "03",
+            "cyclone": "05",
+            "go": "09",
+        }[name]
         script.extend(
             [
                 (programs.WEB / "source-view.mjs").read_text(),

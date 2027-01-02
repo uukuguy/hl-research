@@ -242,6 +242,16 @@
     padding-right: 14px;
   }
 }
+@media (min-width: 741px) and (max-width: 972px) {
+  .core-nav {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0 16px;
+  }
+  .core-nav button {
+    padding: 10px 0;
+  }
+}
 @media (max-width: 740px) {
   #coreTitle {
     font-size: clamp(25px, 6.7vw, 34px);
@@ -260,9 +270,6 @@
     line-height: 1.5;
     padding: 11px 0;
     gap: 6px;
-  }
-  [lang="en"] .core-nav {
-    grid-template-columns: repeat(2, 1fr);
   }
   [lang="en"] .core-nav button {
     font-size: 12px;

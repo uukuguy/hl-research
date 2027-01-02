@@ -1,6 +1,7 @@
 """Interaction tests for self-contained labs, both live and offline."""
 
 import re
+from pathlib import Path
 
 from playwright.sync_api import expect
 
@@ -238,4 +239,75 @@ def cyclone(page):
     )
 
 
-STUDIES = {"flight": flight, "stereo": stereo, "speech": speech, "cyclone": cyclone}
+def go(page):
+    loc = page.locator
+    expect(loc("#loading")).to_be_hidden()
+    expect(loc("#turn")).to_contain_text("96")
+    expect(loc("#picks")).to_be_hidden()
+    narrow(page)
+    loc("#answer").click()
+    expect(loc("#choices button").first).to_have_text("E13")
+    expect(loc("#why")).to_contain_text("H2")
+    expect(loc("#rule")).to_have_value("3")
+    expect(loc("#goSource .line-out")).to_contain_text("+0.5400")
+    loc("#ablate").click()
+    expect(loc("#impact")).to_contain_text("E13 → H2")
+    expect(loc("#impact")).to_contain_text("245")
+    loc("#cross").click()
+    expect(loc("#impact")).to_contain_text("D9 → D1")
+    expect(loc("#turn")).to_contain_text("108")
+    loc("#compare button").nth(2).click()
+    choice = loc("#candidate").input_value()
+    loc("#trace").click()
+    expect(loc("#candidate")).to_have_value(choice)
+    loc("#branch").click()
+    loc("#goban").press("Enter")
+    expect(loc("#turn")).to_contain_text("110")
+    loc("#undo").click()
+    expect(loc("#turn")).to_contain_text("108")
+    loc("#white").click()
+    expect(loc("#turn")).to_contain_text("2")
+    loc("#pass").click()
+    expect(loc("#turn")).to_contain_text("4")
+    loc("#hint").click()
+    expect(loc("#choices button")).to_have_count(5)
+    loc('[data-mode="replay"]').click()
+    expect(loc("#games option")).to_have_count(24)
+    dispatch(page, "#progress", 20)
+    loc("#ahead").click()
+    expect(loc("#count")).to_contain_text("21 /")
+    loc("#end").click()
+    expect(loc("#reply")).to_contain_text("100.5")
+    with page.expect_download() as save:
+        loc("#record").click()
+    assert (
+        save.value.path().read_bytes()
+        == (
+            Path(__file__).resolve().parents[1]
+            / "experiments/go_anchor/games/kata1-11719-b.sgf"
+        ).read_bytes()
+    )
+    loc("#language").click()
+    expect(loc("#reply")).to_contain_text("White wins")
+    loc('[data-mode="play"]').click()
+    expect(loc("#turn")).to_contain_text("Move 4")
+    loc('[data-mode="guess"]').click()
+    pos = loc("#case").inner_text(), loc("#turn").inner_text()
+    loc("#fresh").click()
+    assert pos != (loc("#case").inner_text(), loc("#turn").inner_text())
+    loc("#guessPass").click()
+    expect(loc("#compare button")).to_have_count(4)
+    narrow(page)
+    print(
+        "Go move choices, exact branches, ablation, replay, SGF and human play passed",
+        flush=True,
+    )
+
+
+STUDIES = {
+    "flight": flight,
+    "stereo": stereo,
+    "speech": speech,
+    "cyclone": cyclone,
+    "go": go,
+}

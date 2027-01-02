@@ -98,6 +98,7 @@ export function showSource(host, files, options = {}) {
     const f = files[file],
       walk = trace?.[file];
     const src = f.content.replace(/\n$/, "").split("\n");
+    const large = src.length > 1000;
     const parts = new Map((walk || []).map((step) => [step.line, step]));
     const isTrace = !!walk?.length;
     tabs.forEach((tab, i) => set(tab, i === file));
@@ -126,7 +127,8 @@ export function showSource(host, files, options = {}) {
       row.dataset.line = String(n);
       E(row, "i", "line-number", String(n).padStart(2, "0"));
       const body = E(row, "code", "src-code");
-      tokens(body, compact && isTrace ? line.trimStart() : line);
+      if (large && !highlight) body.textContent = line;
+      else tokens(body, compact && isTrace ? line.trimStart() : line);
       if (step?.note) {
         const note = E(
           row,
@@ -143,9 +145,9 @@ export function showSource(host, files, options = {}) {
       "https://github.com/uukuguy/hl-research/blob/main/experiments/" +
       f.path +
       "#L" +
-      f.start +
+      (isTrace ? Math.min(...parts.keys()) : f.start) +
       "-L" +
-      f.end;
+      (isTrace ? Math.max(...parts.keys()) : f.end);
     caption.textContent = compact
       ? isTrace
         ? t(
@@ -161,7 +163,11 @@ export function showSource(host, files, options = {}) {
   render();
   return {
     update(next) {
-      if (!trace?.[file] && next?.[file]) compact = true;
+      if (
+        (!trace?.[file] && next?.[file]) ||
+        (files[file].size > 100000 && next?.[file])
+      )
+        compact = true;
       trace = next;
       render();
     },

@@ -62,6 +62,7 @@ def source_gallery(page):
     for chapter in loc("#coreTabs button").all():
         chapter.click()
         expect(chapter).to_have_attribute("aria-pressed", "true")
+        expect(loc("#codeView .src-files button").first).to_be_visible()
         for tab in loc("#codeView .src-files button").all():
             tab.click()
             expect(loc("#codeView .src-views button").first).to_have_attribute(

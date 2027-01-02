@@ -40,6 +40,14 @@ def choose(gates):
 
 Each race draws nine gates and a new wind. A small program sees the gates, chooses one pace and leaves tracking to a shared controller. It finished **867** of 1,024 courses, versus **860** for the network and **781** at a fixed 4.1 m/s. The time difference from the network is inconclusive. Replay a draw and inspect the clearance at each gate.
 
+## 09　A move of its own
+
+[Call a move](https://heuristic-learning.vercel.app/lab/go.html?lang=en) · [Remove one rule](https://heuristic-learning.vercel.app/lab/go.html?lang=en&move=96#source) · [Play White](https://heuristic-learning.vercel.app/lab/go.html?lang=en&mode=play&color=white) · [Sources and game records](experiments/go_anchor/)
+
+KataGo S65M scored legal moves in 40,888 positions. A standalone [C player](experiments/go_anchor/board.c#L389-L413) now checks the board and ranks candidates using [192 learned trees](experiments/go_anchor/policy.h). On 10,161 held-out positions it matched the teacher’s first choice **43.6%** of the time. Hand rules matched 9.8%, shuffled feedback 2.1%. It won eight games against the hand rules and lost all eight to one-visit KataGo.
+
+On move 96, omitting one rule regained agreement with the teacher. On move 108, the same edit lost it. Across the panel, that edit gained 192 matches and lost 245. Inspect each branch and try your own continuation.
+
 ## 00　Hold it steady
 
 <a href="https://heuristic-learning.vercel.app/?lang=en#adroit"><img src="showcase/assets/adroit/alignment.png" width="100%" alt="Stand a horizontal pen upright and hold it steady. Concept artwork above. Steps 0, 30 and 200 of one simulation below. The angle from vertical falls from 89.95° to 49.41° to 2.84°."></a>

@@ -40,6 +40,14 @@ def choose(gates):
 
 九道门每局重抽。起飞前程序看得见全部门，看不见风。程序只决定速度，共用的物理控制器负责飞行。1,024 条新赛道，程序完赛 **867** 局，教师网络 **860** 局，固定 4.1 米/秒 **781** 局。按失败记 36 秒计算，程序和网络的差距还不足以下定论。点「复飞本局」可以在相同门和风下换速度，点门号查看过门余量。
 
+## 09　弈至极限
+
+[猜下一手](https://heuristic-learning.vercel.app/lab/go.html)　·　[亲手删掉第 4 棵树](https://heuristic-learning.vercel.app/lab/go.html?move=96#source)　·　[执白对弈](https://heuristic-learning.vercel.app/lab/go.html?mode=play&color=white)　·　[程序与完整棋谱](experiments/go_anchor/)
+
+KataGo S65M 在 40,888 个局面里给出落子偏好。之后由独立 [C 程序](experiments/go_anchor/board.c#L389-L413)检查合法性，用[学习到的 192 棵树](experiments/go_anchor/policy.h)选择落点。在 10,161 个新局面上，首选一致率为 **43.6%**，手写规则为 9.8%，打乱反馈为 2.1%。程序对手写基线八战全胜，对单次访问的教师引擎八战皆负。
+
+第 96 手，删掉一条规则后程序和老师意见一致了。第 108 手，删掉同一条却丢掉了原有命中。重算所有局面，新增 192 处、损失 245 处。试试换一手，看看哪条条件改变了选择。
+
 ## 00　指间定向
 
 <a href="https://heuristic-learning.vercel.app/#adroit"><img src="showcase/assets/adroit/alignment.png" width="100%" alt="把横放的笔立起来，稳住。上方为概念图，下方为 Adroit 同一局物理仿真的第 0、30、200 步。笔轴与竖直方向夹角从 89.95° 变成 49.41°，最后为 2.84°。"></a>

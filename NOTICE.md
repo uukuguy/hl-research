@@ -41,3 +41,7 @@ The [speech lab](experiments/speech/) uses one excerpt from [LibriSpeech](https:
 ## S01 05 · Historical cyclones
 
 The [cyclone study](experiments/cyclone/) uses historical NOAA IBTrACS positions and public-domain Natural Earth II relief. A separate illustration adapts Google’s [WeatherNext 2](https://github.com/google-deepmind/weathernext) example, with [Apache 2.0](experiments/cyclone/LICENSE-WEATHERNEXT.txt) code and CC BY 4.0 materials. See [changes, references and ECMWF attribution](experiments/cyclone/DATA.txt). Alet et al., [Operational Tropical Cyclone Forecasting with AI](https://doi.org/10.1038/s41586-026-10953-2), Nature (2026). These are historical research examples only. Follow official weather agencies for current warnings.
+
+## S01 09 · 19×19 Go
+
+The [Go experiment](experiments/go_anchor/) queried [KataGo](https://github.com/lightvector/KataGo) 1.18.1 with the public [Kata1](https://katagotraining.org/) b6c96 S65M network. [GNU Go](https://www.gnu.org/software/gnugo/) 3.8 was a separate GTP opponent. Jiayi Weng’s [Go setup](https://github.com/Trinkle23897/beating-neural-nets/tree/ddc91fccf671defefda8c1cdb3f2c64766b1ec75/go) supplied the external referee and configuration for reproducible comparisons. The [pinned engine inputs](experiments/go_anchor/REPRODUCE.md) are not redistributed here. The rules, scorer, board renderer and game records were created for this study. LightGBM was used while deriving the branches.

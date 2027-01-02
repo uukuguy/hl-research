@@ -1,0 +1,821 @@
+{
+  "raw": 10229,
+  "removed": 68,
+  "games": 32,
+  "candidates": 2171176,
+  "all": {
+    "positions": 10161,
+    "teacher_peak": 0.359683,
+    "hand": {
+      "hit": 991,
+      "in_five": 3087,
+      "median_rank": 13.0,
+      "chosen_mass": 0.069699
+    },
+    "shuffled": {
+      "hit": 211,
+      "in_five": 712,
+      "median_rank": 112.0,
+      "chosen_mass": 0.015732
+    },
+    "code": {
+      "hit": 4432,
+      "in_five": 7835,
+      "median_rank": 2.0,
+      "chosen_mass": 0.245982
+    }
+  },
+  "opening": {
+    "positions": 1852,
+    "teacher_peak": 0.388423,
+    "hand": {
+      "hit": 234,
+      "in_five": 672,
+      "median_rank": 12.0,
+      "chosen_mass": 0.091349
+    },
+    "shuffled": {
+      "hit": 37,
+      "in_five": 125,
+      "median_rank": 245.0,
+      "chosen_mass": 0.012869
+    },
+    "code": {
+      "hit": 876,
+      "in_five": 1481,
+      "median_rank": 2.0,
+      "chosen_mass": 0.277166
+    }
+  },
+  "middle": {
+    "positions": 4480,
+    "teacher_peak": 0.388726,
+    "hand": {
+      "hit": 364,
+      "in_five": 1207,
+      "median_rank": 15.0,
+      "chosen_mass": 0.062623
+    },
+    "shuffled": {
+      "hit": 88,
+      "in_five": 269,
+      "median_rank": 155.0,
+      "chosen_mass": 0.014725
+    },
+    "code": {
+      "hit": 1927,
+      "in_five": 3446,
+      "median_rank": 2.0,
+      "chosen_mass": 0.258481
+    }
+  },
+  "end": {
+    "positions": 3829,
+    "teacher_peak": 0.311802,
+    "hand": {
+      "hit": 393,
+      "in_five": 1208,
+      "median_rank": 11.0,
+      "chosen_mass": 0.067507
+    },
+    "shuffled": {
+      "hit": 86,
+      "in_five": 318,
+      "median_rank": 81.0,
+      "chosen_mass": 0.018295
+    },
+    "code": {
+      "hit": 1629,
+      "in_five": 2908,
+      "median_rank": 2.0,
+      "chosen_mass": 0.216275
+    }
+  },
+  "pass_cases": 25,
+  "games_breakdown": [
+    {
+      "positions": 318,
+      "teacher_peak": 0.360885,
+      "hand": {
+        "hit": 45,
+        "in_five": 115,
+        "median_rank": 12.0,
+        "chosen_mass": 0.08629
+      },
+      "shuffled": {
+        "hit": 5,
+        "in_five": 22,
+        "median_rank": 117.5,
+        "chosen_mass": 0.012396
+      },
+      "code": {
+        "hit": 154,
+        "in_five": 257,
+        "median_rank": 2.0,
+        "chosen_mass": 0.258678
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.344696,
+      "hand": {
+        "hit": 32,
+        "in_five": 105,
+        "median_rank": 12.0,
+        "chosen_mass": 0.06486
+      },
+      "shuffled": {
+        "hit": 9,
+        "in_five": 25,
+        "median_rank": 109.5,
+        "chosen_mass": 0.019029
+      },
+      "code": {
+        "hit": 144,
+        "in_five": 235,
+        "median_rank": 2.0,
+        "chosen_mass": 0.243388
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.347663,
+      "hand": {
+        "hit": 28,
+        "in_five": 81,
+        "median_rank": 17.5,
+        "chosen_mass": 0.072193
+      },
+      "shuffled": {
+        "hit": 4,
+        "in_five": 17,
+        "median_rank": 112.5,
+        "chosen_mass": 0.012025
+      },
+      "code": {
+        "hit": 123,
+        "in_five": 234,
+        "median_rank": 2.0,
+        "chosen_mass": 0.227625
+      }
+    },
+    {
+      "positions": 317,
+      "teacher_peak": 0.363542,
+      "hand": {
+        "hit": 24,
+        "in_five": 93,
+        "median_rank": 13.0,
+        "chosen_mass": 0.049508
+      },
+      "shuffled": {
+        "hit": 11,
+        "in_five": 22,
+        "median_rank": 100.0,
+        "chosen_mass": 0.02104
+      },
+      "code": {
+        "hit": 132,
+        "in_five": 250,
+        "median_rank": 2.0,
+        "chosen_mass": 0.244838
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.368799,
+      "hand": {
+        "hit": 22,
+        "in_five": 101,
+        "median_rank": 10.0,
+        "chosen_mass": 0.042116
+      },
+      "shuffled": {
+        "hit": 4,
+        "in_five": 23,
+        "median_rank": 104.5,
+        "chosen_mass": 0.012065
+      },
+      "code": {
+        "hit": 143,
+        "in_five": 233,
+        "median_rank": 2.0,
+        "chosen_mass": 0.260469
+      }
+    },
+    {
+      "positions": 307,
+      "teacher_peak": 0.345426,
+      "hand": {
+        "hit": 23,
+        "in_five": 85,
+        "median_rank": 15.0,
+        "chosen_mass": 0.048119
+      },
+      "shuffled": {
+        "hit": 10,
+        "in_five": 17,
+        "median_rank": 125.0,
+        "chosen_mass": 0.020575
+      },
+      "code": {
+        "hit": 129,
+        "in_five": 241,
+        "median_rank": 2.0,
+        "chosen_mass": 0.235951
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.346342,
+      "hand": {
+        "hit": 34,
+        "in_five": 89,
+        "median_rank": 19.0,
+        "chosen_mass": 0.072725
+      },
+      "shuffled": {
+        "hit": 6,
+        "in_five": 20,
+        "median_rank": 98.0,
+        "chosen_mass": 0.016365
+      },
+      "code": {
+        "hit": 135,
+        "in_five": 241,
+        "median_rank": 2.0,
+        "chosen_mass": 0.242709
+      }
+    },
+    {
+      "positions": 319,
+      "teacher_peak": 0.324957,
+      "hand": {
+        "hit": 37,
+        "in_five": 80,
+        "median_rank": 17.0,
+        "chosen_mass": 0.075801
+      },
+      "shuffled": {
+        "hit": 9,
+        "in_five": 22,
+        "median_rank": 113.0,
+        "chosen_mass": 0.018912
+      },
+      "code": {
+        "hit": 117,
+        "in_five": 233,
+        "median_rank": 2.0,
+        "chosen_mass": 0.207688
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.395682,
+      "hand": {
+        "hit": 23,
+        "in_five": 98,
+        "median_rank": 10.0,
+        "chosen_mass": 0.052433
+      },
+      "shuffled": {
+        "hit": 9,
+        "in_five": 23,
+        "median_rank": 115.0,
+        "chosen_mass": 0.018601
+      },
+      "code": {
+        "hit": 149,
+        "in_five": 263,
+        "median_rank": 2.0,
+        "chosen_mass": 0.27468
+      }
+    },
+    {
+      "positions": 319,
+      "teacher_peak": 0.358881,
+      "hand": {
+        "hit": 29,
+        "in_five": 89,
+        "median_rank": 14.0,
+        "chosen_mass": 0.072277
+      },
+      "shuffled": {
+        "hit": 2,
+        "in_five": 11,
+        "median_rank": 118.0,
+        "chosen_mass": 0.009839
+      },
+      "code": {
+        "hit": 146,
+        "in_five": 252,
+        "median_rank": 2.0,
+        "chosen_mass": 0.243424
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.353907,
+      "hand": {
+        "hit": 42,
+        "in_five": 104,
+        "median_rank": 14.0,
+        "chosen_mass": 0.090169
+      },
+      "shuffled": {
+        "hit": 4,
+        "in_five": 17,
+        "median_rank": 113.0,
+        "chosen_mass": 0.011162
+      },
+      "code": {
+        "hit": 114,
+        "in_five": 228,
+        "median_rank": 2.0,
+        "chosen_mass": 0.21998
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.38543,
+      "hand": {
+        "hit": 29,
+        "in_five": 113,
+        "median_rank": 10.0,
+        "chosen_mass": 0.077167
+      },
+      "shuffled": {
+        "hit": 5,
+        "in_five": 30,
+        "median_rank": 117.5,
+        "chosen_mass": 0.018534
+      },
+      "code": {
+        "hit": 167,
+        "in_five": 269,
+        "median_rank": 1.0,
+        "chosen_mass": 0.289264
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.322059,
+      "hand": {
+        "hit": 29,
+        "in_five": 79,
+        "median_rank": 16.5,
+        "chosen_mass": 0.053872
+      },
+      "shuffled": {
+        "hit": 1,
+        "in_five": 16,
+        "median_rank": 113.0,
+        "chosen_mass": 0.011258
+      },
+      "code": {
+        "hit": 105,
+        "in_five": 212,
+        "median_rank": 3.0,
+        "chosen_mass": 0.190689
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.398255,
+      "hand": {
+        "hit": 37,
+        "in_five": 97,
+        "median_rank": 12.0,
+        "chosen_mass": 0.081479
+      },
+      "shuffled": {
+        "hit": 8,
+        "in_five": 27,
+        "median_rank": 107.0,
+        "chosen_mass": 0.019912
+      },
+      "code": {
+        "hit": 146,
+        "in_five": 252,
+        "median_rank": 2.0,
+        "chosen_mass": 0.278853
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.332957,
+      "hand": {
+        "hit": 32,
+        "in_five": 103,
+        "median_rank": 12.0,
+        "chosen_mass": 0.076463
+      },
+      "shuffled": {
+        "hit": 11,
+        "in_five": 31,
+        "median_rank": 107.0,
+        "chosen_mass": 0.019455
+      },
+      "code": {
+        "hit": 119,
+        "in_five": 236,
+        "median_rank": 2.0,
+        "chosen_mass": 0.20979
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.36694,
+      "hand": {
+        "hit": 36,
+        "in_five": 117,
+        "median_rank": 9.5,
+        "chosen_mass": 0.079136
+      },
+      "shuffled": {
+        "hit": 7,
+        "in_five": 26,
+        "median_rank": 121.0,
+        "chosen_mass": 0.021321
+      },
+      "code": {
+        "hit": 141,
+        "in_five": 248,
+        "median_rank": 2.0,
+        "chosen_mass": 0.255783
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.386518,
+      "hand": {
+        "hit": 35,
+        "in_five": 107,
+        "median_rank": 13.0,
+        "chosen_mass": 0.090803
+      },
+      "shuffled": {
+        "hit": 12,
+        "in_five": 35,
+        "median_rank": 100.0,
+        "chosen_mass": 0.024575
+      },
+      "code": {
+        "hit": 147,
+        "in_five": 264,
+        "median_rank": 2.0,
+        "chosen_mass": 0.270429
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.359882,
+      "hand": {
+        "hit": 19,
+        "in_five": 98,
+        "median_rank": 11.0,
+        "chosen_mass": 0.05169
+      },
+      "shuffled": {
+        "hit": 3,
+        "in_five": 13,
+        "median_rank": 121.0,
+        "chosen_mass": 0.007658
+      },
+      "code": {
+        "hit": 142,
+        "in_five": 257,
+        "median_rank": 2.0,
+        "chosen_mass": 0.240775
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.348104,
+      "hand": {
+        "hit": 26,
+        "in_five": 103,
+        "median_rank": 11.5,
+        "chosen_mass": 0.058639
+      },
+      "shuffled": {
+        "hit": 1,
+        "in_five": 16,
+        "median_rank": 111.5,
+        "chosen_mass": 0.009306
+      },
+      "code": {
+        "hit": 146,
+        "in_five": 254,
+        "median_rank": 2.0,
+        "chosen_mass": 0.244125
+      }
+    },
+    {
+      "positions": 317,
+      "teacher_peak": 0.36159,
+      "hand": {
+        "hit": 35,
+        "in_five": 86,
+        "median_rank": 16.0,
+        "chosen_mass": 0.077035
+      },
+      "shuffled": {
+        "hit": 9,
+        "in_five": 28,
+        "median_rank": 110.0,
+        "chosen_mass": 0.015722
+      },
+      "code": {
+        "hit": 140,
+        "in_five": 237,
+        "median_rank": 2.0,
+        "chosen_mass": 0.245225
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.372443,
+      "hand": {
+        "hit": 40,
+        "in_five": 107,
+        "median_rank": 11.0,
+        "chosen_mass": 0.092663
+      },
+      "shuffled": {
+        "hit": 7,
+        "in_five": 23,
+        "median_rank": 113.5,
+        "chosen_mass": 0.010922
+      },
+      "code": {
+        "hit": 135,
+        "in_five": 238,
+        "median_rank": 2.0,
+        "chosen_mass": 0.249406
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.370656,
+      "hand": {
+        "hit": 35,
+        "in_five": 104,
+        "median_rank": 13.0,
+        "chosen_mass": 0.075099
+      },
+      "shuffled": {
+        "hit": 9,
+        "in_five": 29,
+        "median_rank": 115.0,
+        "chosen_mass": 0.017997
+      },
+      "code": {
+        "hit": 153,
+        "in_five": 254,
+        "median_rank": 2.0,
+        "chosen_mass": 0.263107
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.379506,
+      "hand": {
+        "hit": 16,
+        "in_five": 93,
+        "median_rank": 10.0,
+        "chosen_mass": 0.043921
+      },
+      "shuffled": {
+        "hit": 11,
+        "in_five": 18,
+        "median_rank": 111.5,
+        "chosen_mass": 0.023151
+      },
+      "code": {
+        "hit": 144,
+        "in_five": 249,
+        "median_rank": 2.0,
+        "chosen_mass": 0.262694
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.400684,
+      "hand": {
+        "hit": 32,
+        "in_five": 87,
+        "median_rank": 14.0,
+        "chosen_mass": 0.077121
+      },
+      "shuffled": {
+        "hit": 7,
+        "in_five": 25,
+        "median_rank": 131.5,
+        "chosen_mass": 0.014985
+      },
+      "code": {
+        "hit": 164,
+        "in_five": 261,
+        "median_rank": 1.0,
+        "chosen_mass": 0.294871
+      }
+    },
+    {
+      "positions": 317,
+      "teacher_peak": 0.351838,
+      "hand": {
+        "hit": 25,
+        "in_five": 85,
+        "median_rank": 12.0,
+        "chosen_mass": 0.057103
+      },
+      "shuffled": {
+        "hit": 8,
+        "in_five": 22,
+        "median_rank": 122.0,
+        "chosen_mass": 0.023535
+      },
+      "code": {
+        "hit": 136,
+        "in_five": 228,
+        "median_rank": 2.0,
+        "chosen_mass": 0.236677
+      }
+    },
+    {
+      "positions": 315,
+      "teacher_peak": 0.30962,
+      "hand": {
+        "hit": 21,
+        "in_five": 74,
+        "median_rank": 19.0,
+        "chosen_mass": 0.056486
+      },
+      "shuffled": {
+        "hit": 5,
+        "in_five": 26,
+        "median_rank": 93.0,
+        "chosen_mass": 0.014255
+      },
+      "code": {
+        "hit": 101,
+        "in_five": 205,
+        "median_rank": 2.0,
+        "chosen_mass": 0.182493
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.386544,
+      "hand": {
+        "hit": 26,
+        "in_five": 91,
+        "median_rank": 12.0,
+        "chosen_mass": 0.06728
+      },
+      "shuffled": {
+        "hit": 3,
+        "in_five": 24,
+        "median_rank": 116.5,
+        "chosen_mass": 0.011781
+      },
+      "code": {
+        "hit": 155,
+        "in_five": 261,
+        "median_rank": 2.0,
+        "chosen_mass": 0.267667
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.379677,
+      "hand": {
+        "hit": 37,
+        "in_five": 88,
+        "median_rank": 15.0,
+        "chosen_mass": 0.085354
+      },
+      "shuffled": {
+        "hit": 3,
+        "in_five": 15,
+        "median_rank": 114.0,
+        "chosen_mass": 0.007218
+      },
+      "code": {
+        "hit": 128,
+        "in_five": 236,
+        "median_rank": 2.0,
+        "chosen_mass": 0.249986
+      }
+    },
+    {
+      "positions": 317,
+      "teacher_peak": 0.35036,
+      "hand": {
+        "hit": 53,
+        "in_five": 131,
+        "median_rank": 11.0,
+        "chosen_mass": 0.084687
+      },
+      "shuffled": {
+        "hit": 11,
+        "in_five": 34,
+        "median_rank": 109.0,
+        "chosen_mass": 0.021595
+      },
+      "code": {
+        "hit": 142,
+        "in_five": 250,
+        "median_rank": 2.0,
+        "chosen_mass": 0.240202
+      }
+    },
+    {
+      "positions": 319,
+      "teacher_peak": 0.332897,
+      "hand": {
+        "hit": 27,
+        "in_five": 108,
+        "median_rank": 11.0,
+        "chosen_mass": 0.077814
+      },
+      "shuffled": {
+        "hit": 9,
+        "in_five": 26,
+        "median_rank": 112.0,
+        "chosen_mass": 0.021087
+      },
+      "code": {
+        "hit": 143,
+        "in_five": 249,
+        "median_rank": 2.0,
+        "chosen_mass": 0.245431
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.325662,
+      "hand": {
+        "hit": 24,
+        "in_five": 74,
+        "median_rank": 15.0,
+        "chosen_mass": 0.050766
+      },
+      "shuffled": {
+        "hit": 6,
+        "in_five": 17,
+        "median_rank": 96.5,
+        "chosen_mass": 0.01039
+      },
+      "code": {
+        "hit": 144,
+        "in_five": 244,
+        "median_rank": 2.0,
+        "chosen_mass": 0.234056
+      }
+    },
+    {
+      "positions": 318,
+      "teacher_peak": 0.376655,
+      "hand": {
+        "hit": 38,
+        "in_five": 102,
+        "median_rank": 11.0,
+        "chosen_mass": 0.088341
+      },
+      "shuffled": {
+        "hit": 2,
+        "in_five": 12,
+        "median_rank": 121.0,
+        "chosen_mass": 0.006968
+      },
+      "code": {
+        "hit": 148,
+        "in_five": 264,
+        "median_rank": 2.0,
+        "chosen_mass": 0.259608
+      }
+    }
+  ],
+  "vs_hand": {
+    "kept": 673,
+    "gained": 3759,
+    "lost": 318,
+    "better_games": 32,
+    "ci95": [
+      0.32013,
+      0.3566
+    ]
+  },
+  "vs_shuffled": {
+    "kept": 139,
+    "gained": 4293,
+    "lost": 72,
+    "better_games": 32,
+    "ci95": [
+      0.3989,
+      0.43134
+    ]
+  }
+}

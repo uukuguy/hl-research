@@ -1,0 +1,24 @@
+{
+  "skip": 3,
+  "n": 10161,
+  "kept": 4187,
+  "gained": 192,
+  "lost": 245,
+  "changed": 1026,
+  "pair": [
+    {
+      "game": 8000,
+      "move": 96,
+      "ref": 330,
+      "before": 118,
+      "after": 330
+    },
+    {
+      "game": 8000,
+      "move": 108,
+      "ref": 193,
+      "before": 193,
+      "after": 345
+    }
+  ]
+}

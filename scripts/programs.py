@@ -12,6 +12,11 @@ FILES = {
         ("flight/choose.py", 5, 7, 13),
         ("flight/geometry.py", 7, 18, 31),
     ],
+    "09": [
+        ("go_anchor/policy.h", 2, 2, 16),
+        ("go_anchor/board.c", 391, 391, 413),
+        ("go_anchor/features.h", 4, 4, 22),
+    ],
     "02": [("stereo/route.h", 1, 4, 18), ("stereo/match.c", 243, 263, 275)],
     "05": [
         ("cyclone/second.mjs", 66, 67, 74),
@@ -99,8 +104,14 @@ def export(out):
         "export { flightLines };",
         "export const sources="
         + json.dumps(
-            {k: files(k) for k in FILES}, ensure_ascii=False, separators=(",", ":")
+            {k: files(k) for k in FILES if k != "09"},
+            ensure_ascii=False,
+            separators=(",", ":"),
         )
         + ";",
     ]
     (out / "policies.mjs").write_text("\n".join(module) + "\n")
+    # The C policy alone is almost a megabyte. Fetch it only on the Go tab.
+    (out / "go-rules.mjs").write_text(
+        "export default " + json.dumps(files("09"), separators=(",", ":")) + ";\n"
+    )

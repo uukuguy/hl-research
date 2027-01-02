@@ -9,6 +9,7 @@
 | 问题 | 原来如何计算 | 从哪里开始读 | 新条件下的证据 |
 |---|---|---|---|
 | [06 飞行](../experiments/flight/) | 网络估计九档失败风险，按时间与代价选速 | [学习器](../experiments/flight/pace.py) → [选择速度](../experiments/flight/choose.py) → [页面实际执行的函数](../experiments/flight/pace-core.mjs) | 1,024 场，程序完赛 867 场，网络 860 场。计罚均时 22.209 与 22.371 秒。二者共用底层飞控 |
+| [09 围棋](../experiments/go_anchor/) | KataGo S65M 对所有合法落点分配概率 | [学习器](../experiments/go_anchor/fit.py) → [生成 192 棵树](../experiments/go_anchor/policy.h#L372-L449) → [现场选点](../experiments/go_anchor/board.c#L389-L413) | 10,161 手，首选一致率 43.6%，手写 9.8%，打乱反馈 2.1%。对单次访问的教师引擎八战皆负，移交的是落子排序 |
 | [01 引力波](../experiments/chirp/) | 卷积网络在三段信号中选一段并定位峰值 | [探测网络](../experiments/chirp/teacher.py) → [生成曲线](../experiments/chirp/emit.py) → [频率与相位](../experiments/chirp/cpu/relative.c#L14-L25)、[双站合并](../experiments/chirp/cpu/relative.c#L125-L141) | 新观测 145 组，程序 118、网络 110、物理对照 126 组。程序还使用了双站时差等先验 |
 | [02 双目](../experiments/stereo/) | RAFT-Stereo 为每个像素估计视差 | [学习器](../experiments/stereo/learn.py) → [选值与拒报](../experiments/stereo/route.h) → [在匹配器中使用](../experiments/stereo/match.c#L267-L272) | 全图错点率 19.59% 对 2.61%，差距大。换一批图，在同一匹配器和同等覆盖下，学习拒报比手写规则有效，3.66% 对 5.38% |
 | [03 语音](../experiments/speech/) | DeepFilterNet3 从带噪语音输出增强波形 | [选择改写](../experiments/speech/revise.py) → [分频带增益](../experiments/speech/voice-core.mjs) → [合成输出](../experiments/speech/filter.mjs) | 新 33 人平均 STOI 从 0.669 到 0.692，网络 0.807。阵风下改善不确定，干净输入受损 |

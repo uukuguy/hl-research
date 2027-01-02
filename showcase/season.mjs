@@ -94,7 +94,7 @@ const episodes = [
     ],
     [
       "两张新网表上，程序相对随机退火将线长估计降低 0.31% 和 3.01%。手写几何排序相近。尚未布线。",
-      "Hold out entire netlists. Compare against annealing on wire length, congestion and final routability.",
+      "On two held-out netlists the wire length estimate fell 0.31% and 3.01% against random annealing. Hand ranking was close. Routing remains untested.",
     ],
   ],
   [
@@ -106,7 +106,7 @@ const episodes = [
     ],
     [
       "先做合成预判。五组陌生记录中，程序 F1 为 0.562，只看界面开关就有 0.585。尚未测试通关。",
-      "Measure end-to-end success and time in unseen worlds with matched observations. Then test recovery after a vital tool is lost.",
+      "On five unseen groups, code predicted crafting at F1 0.562. A GUI-only signal got 0.585. No end-to-end play test yet.",
     ],
   ],
   [
@@ -117,8 +117,8 @@ const episodes = [
       "How far can a Go engine climb on a full 19×19 board without a network at play time? Take over and try a different move.",
     ],
     [
-      "挑战高 Elo。与多档引擎交换黑白，另测同算力对局。保留整盘棋谱和每次改变棋力的代码。",
-      "Climb a calibrated ladder with colour-swapped matches. Separately compare at equal compute. Keep game records and code revisions.",
+      "程序独立决定落子。在 10,161 个新局面中，77.1% 的时候能把教师首选排进前五。对单次访问的 KataGo 八战皆负。",
+      "Across 10,161 held-out positions, code put the teacher’s favorite in its first five 77.1% of the time. It lost all eight games to one-visit KataGo.",
     ],
   ],
   [
@@ -163,7 +163,7 @@ export function initSeason(lang) {
   const $ = (id) => document.getElementById(id),
     l = lang === "en" ? 1 : 0;
   const id = (i) => String(i).padStart(2, "0");
-  const labs = { 2: "stereo", 3: "speech", 5: "cyclone", 6: "flight" };
+  const labs = { 2: "stereo", 3: "speech", 5: "cyclone", 6: "flight", 9: "go" };
   const archive = { 4: "replays", 7: "chip", 8: "inventory" };
   const buttons = episodes.map(([area, title], i) => {
     const b = document.createElement("button");

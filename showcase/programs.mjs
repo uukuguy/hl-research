@@ -14,7 +14,7 @@ function studies(t) {
   return [
     {
       id: "06",
-      short: t("飞行选速", "Race pace"),
+      short: t("飞行选速", "Flight"),
       title: t("九道门，起飞前选多快？", "How fast through nine gates?"),
       kind: t("神经网络 → 13 条判断", "Neural network → 13 conditions"),
       prior: t(
@@ -38,8 +38,39 @@ function studies(t) {
       action: t("进实验看选速", "Inspect a race"),
     },
     {
+      id: "09",
+      short: t("围棋落子", "Go"),
+      title: t(
+        "十九路棋盘，下一手在哪里？",
+        "Where to play on a 19 × 19 board?",
+      ),
+      kind: t(
+        "KataGo 策略 → 192 棵决策树",
+        "KataGo policy → 192 decision trees",
+      ),
+      prior: t(
+        "KataGo S65M 对所有合法着点给出偏好。我们记录了 128 盘中的 40,888 次判断，包含停一手。",
+        "We queried the raw move preferences of KataGo S65M at 40,888 turns in 128 games, including pass.",
+      ),
+      code: t(
+        "C 程序自己判定提子、禁入点和全局同形。它为每一手提取 99 个数，沿 192 棵树累计分值，选择总分最高的一手。",
+        "C checks captures, suicide and positional superko. For every legal choice it computes 99 inputs and adds 192 tree outputs. The highest score wins the move.",
+      ),
+      result: t(
+        "10,161 个新局面中，程序首选与教师相同的有 43.6%，手写规则为 9.8%，打乱反馈后只有 2.1%。换色整盘对单次访问的 KataGo，程序八战皆负。",
+        "On 10,161 held-out positions, code matched the teacher’s top move 43.6% of the time. Hand rules matched 9.8% and shuffled feedback 2.1%. Code lost all eight games against one-visit KataGo.",
+      ),
+      guide: t(
+        "这里是第一棵树。CLOSEST_4 衡量候选点离最近四手有多远。每次返回只给一部分分数。进实验查看 rule_3，删去它，再对照第 96 和 108 手。",
+        "Here is the first tree. CLOSEST_4 measures distance to the nearest of the last four moves. Each return adds just one contribution. In the lab, remove rule_3 and compare moves 96 and 108.",
+      ),
+      learn: "go_anchor/fit.py",
+      url: "lab/go.html#source",
+      action: t("删一条规则，再下一盘", "Remove a rule or play"),
+    },
+    {
       id: "02",
-      short: t("双目测距", "Stereo depth"),
+      short: t("双目测距", "Stereo"),
       title: t("哪些像素值得报出距离？", "Which depths can we trust?"),
       kind: t(
         "独立测距 · 只保住部分能力",
@@ -67,7 +98,7 @@ function studies(t) {
     },
     {
       id: "01",
-      short: t("引力波", "Gravitational waves"),
+      short: t("引力波", "Chirps"),
       title: t("两台探测器，哪一刻响起？", "When do both detectors peak?"),
       kind: t("卷积网络 → 24 个滤波器", "CNN → 24 filters"),
       prior: t(
@@ -154,7 +185,7 @@ function studies(t) {
     },
     {
       id: "07",
-      short: t("芯片布局", "Chip layout"),
+      short: t("芯片布局", "Chips"),
       title: t(
         "十二步里，哪一步值得验算？",
         "Which move merits an exact check?",
@@ -205,7 +236,7 @@ function studies(t) {
     },
     {
       id: "00",
-      short: t("指间定向", "Pen control"),
+      short: t("指间定向", "Pen"),
       title: t("怎样把笔立稳？", "How does the hand steady the pen?"),
       kind: t("另一条路线 · 仿真搜索", "A different route · Simulation search"),
       prior: t(
@@ -288,7 +319,7 @@ export function initPrograms(lang) {
   const button = new Map();
   let view, active, trace;
   const lab = (url) =>
-    en && /^lab\/(flight|stereo|speech|cyclone)\.html/.test(url)
+    en && /^lab\/(flight|stereo|speech|cyclone|go)\.html/.test(url)
       ? url.replace(".html", ".html?lang=en")
       : url;
   function redraw() {
@@ -331,11 +362,32 @@ export function initPrograms(lang) {
     $("tryCore").textContent =
       (c.action || t("看整组结果", "Study results")) + (c.url ? " →" : " ↗");
     $("howCore").href = github + "blob/main/experiments/" + c.learn;
-    view = showSource($("codeView"), sources[active], {
-      en,
-      tabs: c.tabs,
-      trace: active === "06" ? trace.rows : undefined,
-    });
+    const load = () => {
+      if (active !== c.id) return;
+      view = showSource($("codeView"), sources[active], {
+        en,
+        tabs: c.tabs,
+        trace: active === "06" ? trace.rows : undefined,
+      });
+    };
+    if (c.id === "09" && !sources[c.id]) {
+      $("codeView").textContent = t("正在读取落子规则…", "Reading move rules…");
+      import("./go-rules.mjs")
+        .then((m) => {
+          sources[c.id] = m.default;
+          load();
+        })
+        .catch(() => {
+          if (active !== c.id) return;
+          const a = document.createElement("a");
+          a.href = github + "blob/main/experiments/go_anchor/policy.h";
+          a.textContent = t(
+            "载入失败，直接查看源码 ↗",
+            "Read the source on GitHub ↗",
+          );
+          $("codeView").replaceChildren(a);
+        });
+    } else load();
     if (remember) {
       const u = new URL(location.href);
       u.searchParams.set("program", active);
