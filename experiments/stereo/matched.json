@@ -1,0 +1,1040 @@
+{
+  "summary": {
+    "policy": {
+      "count": 3453757,
+      "bad1": 0.03709,
+      "bad_depth10": 0.1156821
+    },
+    "wide_margin": {
+      "count": 3453757,
+      "bad1": 0.0410744,
+      "bad_depth10": 0.1176157
+    },
+    "wide_left_right": {
+      "count": 3453757,
+      "bad1": 0.0893801,
+      "bad_depth10": 0.1616017
+    },
+    "wide_smooth": {
+      "count": 3453757,
+      "bad1": 0.0346064,
+      "bad_depth10": 0.1129194
+    },
+    "wide_consensus": {
+      "count": 3453757,
+      "bad1": 0.0508394,
+      "bad_depth10": 0.127804
+    },
+    "same_disparity_consensus": {
+      "count": 3453757,
+      "bad1": 0.056658,
+      "bad_depth10": 0.1346632
+    },
+    "teacher_mask_wide": {
+      "count": 3453757,
+      "bad1": 0.0305696,
+      "bad_depth10": 0.1085754
+    }
+  },
+  "counts": {
+    "delivery_area_1l": {
+      "policy": [
+        184182,
+        8003,
+        24446
+      ],
+      "wide_margin": [
+        184182,
+        9081,
+        24771
+      ],
+      "wide_left_right": [
+        184182,
+        18121,
+        39761
+      ],
+      "wide_smooth": [
+        184182,
+        6289,
+        23841
+      ],
+      "wide_consensus": [
+        184182,
+        10666,
+        27977
+      ],
+      "same_disparity_consensus": [
+        184182,
+        12585,
+        30049
+      ],
+      "teacher_mask_wide": [
+        184182,
+        5677,
+        22174
+      ]
+    },
+    "delivery_area_1s": {
+      "policy": [
+        165547,
+        5161,
+        12607
+      ],
+      "wide_margin": [
+        165547,
+        3461,
+        9534
+      ],
+      "wide_left_right": [
+        165547,
+        6131,
+        13860
+      ],
+      "wide_smooth": [
+        165547,
+        3529,
+        10733
+      ],
+      "wide_consensus": [
+        165547,
+        5611,
+        13440
+      ],
+      "same_disparity_consensus": [
+        165547,
+        7582,
+        15375
+      ],
+      "teacher_mask_wide": [
+        165547,
+        3599,
+        11086
+      ]
+    },
+    "delivery_area_2l": {
+      "policy": [
+        143644,
+        14583,
+        47765
+      ],
+      "wide_margin": [
+        143644,
+        15858,
+        47415
+      ],
+      "wide_left_right": [
+        143644,
+        26862,
+        63386
+      ],
+      "wide_smooth": [
+        143644,
+        12101,
+        45494
+      ],
+      "wide_consensus": [
+        143644,
+        17627,
+        50950
+      ],
+      "same_disparity_consensus": [
+        143644,
+        20025,
+        53508
+      ],
+      "teacher_mask_wide": [
+        143644,
+        11198,
+        44374
+      ]
+    },
+    "delivery_area_2s": {
+      "policy": [
+        123389,
+        8059,
+        22744
+      ],
+      "wide_margin": [
+        123389,
+        7248,
+        22207
+      ],
+      "wide_left_right": [
+        123389,
+        13028,
+        33277
+      ],
+      "wide_smooth": [
+        123389,
+        5944,
+        20830
+      ],
+      "wide_consensus": [
+        123389,
+        8902,
+        24313
+      ],
+      "same_disparity_consensus": [
+        123389,
+        10825,
+        26865
+      ],
+      "teacher_mask_wide": [
+        123389,
+        6013,
+        20444
+      ]
+    },
+    "delivery_area_3l": {
+      "policy": [
+        158968,
+        12637,
+        50389
+      ],
+      "wide_margin": [
+        158968,
+        12427,
+        48528
+      ],
+      "wide_left_right": [
+        158968,
+        26577,
+        64551
+      ],
+      "wide_smooth": [
+        158968,
+        9696,
+        46522
+      ],
+      "wide_consensus": [
+        158968,
+        16779,
+        54207
+      ],
+      "same_disparity_consensus": [
+        158968,
+        18721,
+        56557
+      ],
+      "teacher_mask_wide": [
+        158968,
+        9716,
+        47505
+      ]
+    },
+    "delivery_area_3s": {
+      "policy": [
+        140802,
+        7726,
+        51969
+      ],
+      "wide_margin": [
+        140802,
+        7049,
+        51323
+      ],
+      "wide_left_right": [
+        140802,
+        13953,
+        56408
+      ],
+      "wide_smooth": [
+        140802,
+        6355,
+        49792
+      ],
+      "wide_consensus": [
+        140802,
+        8909,
+        50924
+      ],
+      "same_disparity_consensus": [
+        140802,
+        10763,
+        55021
+      ],
+      "teacher_mask_wide": [
+        140802,
+        5663,
+        47716
+      ]
+    },
+    "electro_1l": {
+      "policy": [
+        221377,
+        5784,
+        9234
+      ],
+      "wide_margin": [
+        221377,
+        4428,
+        7175
+      ],
+      "wide_left_right": [
+        221377,
+        17836,
+        23405
+      ],
+      "wide_smooth": [
+        221377,
+        4203,
+        7296
+      ],
+      "wide_consensus": [
+        221377,
+        8618,
+        12150
+      ],
+      "same_disparity_consensus": [
+        221377,
+        9920,
+        13924
+      ],
+      "teacher_mask_wide": [
+        221377,
+        4670,
+        7728
+      ]
+    },
+    "electro_1s": {
+      "policy": [
+        145806,
+        2375,
+        2449
+      ],
+      "wide_margin": [
+        145806,
+        2789,
+        2610
+      ],
+      "wide_left_right": [
+        145806,
+        10381,
+        10443
+      ],
+      "wide_smooth": [
+        145806,
+        1962,
+        2010
+      ],
+      "wide_consensus": [
+        145806,
+        3888,
+        3927
+      ],
+      "same_disparity_consensus": [
+        145806,
+        4482,
+        4554
+      ],
+      "teacher_mask_wide": [
+        145806,
+        1916,
+        1938
+      ]
+    },
+    "electro_2l": {
+      "policy": [
+        174377,
+        3119,
+        8204
+      ],
+      "wide_margin": [
+        174377,
+        1840,
+        6407
+      ],
+      "wide_left_right": [
+        174377,
+        4954,
+        9991
+      ],
+      "wide_smooth": [
+        174377,
+        2474,
+        6539
+      ],
+      "wide_consensus": [
+        174377,
+        3949,
+        9132
+      ],
+      "same_disparity_consensus": [
+        174377,
+        4267,
+        9961
+      ],
+      "teacher_mask_wide": [
+        174377,
+        2741,
+        7353
+      ]
+    },
+    "electro_2s": {
+      "policy": [
+        65917,
+        1972,
+        3462
+      ],
+      "wide_margin": [
+        65917,
+        3844,
+        5165
+      ],
+      "wide_left_right": [
+        65917,
+        3874,
+        5576
+      ],
+      "wide_smooth": [
+        65917,
+        1795,
+        2910
+      ],
+      "wide_consensus": [
+        65917,
+        4226,
+        5609
+      ],
+      "same_disparity_consensus": [
+        65917,
+        4426,
+        5967
+      ],
+      "teacher_mask_wide": [
+        65917,
+        1667,
+        2984
+      ]
+    },
+    "electro_3l": {
+      "policy": [
+        62550,
+        6847,
+        16275
+      ],
+      "wide_margin": [
+        62550,
+        5853,
+        14205
+      ],
+      "wide_left_right": [
+        62550,
+        19426,
+        27258
+      ],
+      "wide_smooth": [
+        62550,
+        5551,
+        13923
+      ],
+      "wide_consensus": [
+        62550,
+        10369,
+        19809
+      ],
+      "same_disparity_consensus": [
+        62550,
+        10480,
+        19883
+      ],
+      "teacher_mask_wide": [
+        62550,
+        6058,
+        15563
+      ]
+    },
+    "electro_3s": {
+      "policy": [
+        66956,
+        1703,
+        5730
+      ],
+      "wide_margin": [
+        66956,
+        1768,
+        5161
+      ],
+      "wide_left_right": [
+        66956,
+        13384,
+        14990
+      ],
+      "wide_smooth": [
+        66956,
+        1342,
+        4904
+      ],
+      "wide_consensus": [
+        66956,
+        3921,
+        7590
+      ],
+      "same_disparity_consensus": [
+        66956,
+        4182,
+        7844
+      ],
+      "teacher_mask_wide": [
+        66956,
+        1496,
+        5441
+      ]
+    },
+    "facade_1s": {
+      "policy": [
+        191686,
+        424,
+        56247
+      ],
+      "wide_margin": [
+        191686,
+        1271,
+        56982
+      ],
+      "wide_left_right": [
+        191686,
+        966,
+        57020
+      ],
+      "wide_smooth": [
+        191686,
+        965,
+        57016
+      ],
+      "wide_consensus": [
+        191686,
+        1360,
+        56009
+      ],
+      "same_disparity_consensus": [
+        191686,
+        1419,
+        57404
+      ],
+      "teacher_mask_wide": [
+        191686,
+        240,
+        54468
+      ]
+    },
+    "forest_1s": {
+      "policy": [
+        115623,
+        2900,
+        3100
+      ],
+      "wide_margin": [
+        115623,
+        4624,
+        4673
+      ],
+      "wide_left_right": [
+        115623,
+        4989,
+        4585
+      ],
+      "wide_smooth": [
+        115623,
+        4737,
+        4368
+      ],
+      "wide_consensus": [
+        115623,
+        4329,
+        4406
+      ],
+      "same_disparity_consensus": [
+        115623,
+        4410,
+        4539
+      ],
+      "teacher_mask_wide": [
+        115623,
+        2819,
+        2979
+      ]
+    },
+    "forest_2s": {
+      "policy": [
+        118744,
+        1089,
+        1089
+      ],
+      "wide_margin": [
+        118744,
+        2086,
+        2086
+      ],
+      "wide_left_right": [
+        118744,
+        1968,
+        1940
+      ],
+      "wide_smooth": [
+        118744,
+        1638,
+        1671
+      ],
+      "wide_consensus": [
+        118744,
+        1815,
+        1823
+      ],
+      "same_disparity_consensus": [
+        118744,
+        1855,
+        1768
+      ],
+      "teacher_mask_wide": [
+        118744,
+        1055,
+        1113
+      ]
+    },
+    "playground_1l": {
+      "policy": [
+        186393,
+        3490,
+        13606
+      ],
+      "wide_margin": [
+        186393,
+        3978,
+        14223
+      ],
+      "wide_left_right": [
+        186393,
+        5300,
+        14857
+      ],
+      "wide_smooth": [
+        186393,
+        3288,
+        13065
+      ],
+      "wide_consensus": [
+        186393,
+        4665,
+        14429
+      ],
+      "same_disparity_consensus": [
+        186393,
+        5219,
+        15253
+      ],
+      "teacher_mask_wide": [
+        186393,
+        3036,
+        13009
+      ]
+    },
+    "playground_1s": {
+      "policy": [
+        94305,
+        655,
+        2061
+      ],
+      "wide_margin": [
+        94305,
+        811,
+        2066
+      ],
+      "wide_left_right": [
+        94305,
+        1019,
+        2280
+      ],
+      "wide_smooth": [
+        94305,
+        947,
+        2199
+      ],
+      "wide_consensus": [
+        94305,
+        1006,
+        2398
+      ],
+      "same_disparity_consensus": [
+        94305,
+        1050,
+        2411
+      ],
+      "teacher_mask_wide": [
+        94305,
+        622,
+        1997
+      ]
+    },
+    "playground_2l": {
+      "policy": [
+        113665,
+        7893,
+        11948
+      ],
+      "wide_margin": [
+        113665,
+        10170,
+        15577
+      ],
+      "wide_left_right": [
+        113665,
+        19147,
+        24000
+      ],
+      "wide_smooth": [
+        113665,
+        9806,
+        15119
+      ],
+      "wide_consensus": [
+        113665,
+        10692,
+        14345
+      ],
+      "same_disparity_consensus": [
+        113665,
+        10874,
+        14950
+      ],
+      "teacher_mask_wide": [
+        113665,
+        7891,
+        11581
+      ]
+    },
+    "playground_2s": {
+      "policy": [
+        92104,
+        953,
+        1347
+      ],
+      "wide_margin": [
+        92104,
+        1263,
+        2112
+      ],
+      "wide_left_right": [
+        92104,
+        2408,
+        2798
+      ],
+      "wide_smooth": [
+        92104,
+        756,
+        1319
+      ],
+      "wide_consensus": [
+        92104,
+        1721,
+        2142
+      ],
+      "same_disparity_consensus": [
+        92104,
+        1859,
+        2246
+      ],
+      "teacher_mask_wide": [
+        92104,
+        841,
+        1319
+      ]
+    },
+    "playground_3l": {
+      "policy": [
+        153563,
+        4184,
+        5444
+      ],
+      "wide_margin": [
+        153563,
+        6066,
+        8461
+      ],
+      "wide_left_right": [
+        153563,
+        7143,
+        8970
+      ],
+      "wide_smooth": [
+        153563,
+        6422,
+        8417
+      ],
+      "wide_consensus": [
+        153563,
+        4783,
+        6158
+      ],
+      "same_disparity_consensus": [
+        153563,
+        4987,
+        6293
+      ],
+      "teacher_mask_wide": [
+        153563,
+        4110,
+        5443
+      ]
+    },
+    "playground_3s": {
+      "policy": [
+        82580,
+        1344,
+        693
+      ],
+      "wide_margin": [
+        82580,
+        2051,
+        1582
+      ],
+      "wide_left_right": [
+        82580,
+        1944,
+        1380
+      ],
+      "wide_smooth": [
+        82580,
+        1810,
+        1283
+      ],
+      "wide_consensus": [
+        82580,
+        1762,
+        1233
+      ],
+      "same_disparity_consensus": [
+        82580,
+        1892,
+        1256
+      ],
+      "teacher_mask_wide": [
+        82580,
+        1275,
+        702
+      ]
+    },
+    "terrace_1s": {
+      "policy": [
+        114942,
+        1020,
+        42345
+      ],
+      "wide_margin": [
+        114942,
+        725,
+        43218
+      ],
+      "wide_left_right": [
+        114942,
+        1017,
+        45287
+      ],
+      "wide_smooth": [
+        114942,
+        442,
+        43094
+      ],
+      "wide_consensus": [
+        114942,
+        1507,
+        42773
+      ],
+      "same_disparity_consensus": [
+        114942,
+        1866,
+        43286
+      ],
+      "teacher_mask_wide": [
+        114942,
+        839,
+        42024
+      ]
+    },
+    "terrace_2s": {
+      "policy": [
+        127827,
+        4711,
+        3749
+      ],
+      "wide_margin": [
+        127827,
+        4104,
+        3385
+      ],
+      "wide_left_right": [
+        127827,
+        8786,
+        7169
+      ],
+      "wide_smooth": [
+        127827,
+        6117,
+        5011
+      ],
+      "wide_consensus": [
+        127827,
+        5059,
+        4118
+      ],
+      "same_disparity_consensus": [
+        127827,
+        5440,
+        4426
+      ],
+      "teacher_mask_wide": [
+        127827,
+        4603,
+        3701
+      ]
+    },
+    "terrains_1l": {
+      "policy": [
+        163707,
+        7624,
+        962
+      ],
+      "wide_margin": [
+        163707,
+        10383,
+        2294
+      ],
+      "wide_left_right": [
+        163707,
+        30345,
+        9296
+      ],
+      "wide_smooth": [
+        163707,
+        8526,
+        1121
+      ],
+      "wide_consensus": [
+        163707,
+        11665,
+        4040
+      ],
+      "same_disparity_consensus": [
+        163707,
+        13042,
+        4162
+      ],
+      "teacher_mask_wide": [
+        163707,
+        6165,
+        831
+      ]
+    },
+    "terrains_1s": {
+      "policy": [
+        140487,
+        5560,
+        626
+      ],
+      "wide_margin": [
+        140487,
+        7929,
+        2475
+      ],
+      "wide_left_right": [
+        140487,
+        19933,
+        3614
+      ],
+      "wide_smooth": [
+        140487,
+        7257,
+        491
+      ],
+      "wide_consensus": [
+        140487,
+        8537,
+        3370
+      ],
+      "same_disparity_consensus": [
+        140487,
+        9244,
+        3355
+      ],
+      "teacher_mask_wide": [
+        140487,
+        4850,
+        554
+      ]
+    },
+    "terrains_2l": {
+      "policy": [
+        53471,
+        4928,
+        616
+      ],
+      "wide_margin": [
+        53471,
+        7734,
+        1951
+      ],
+      "wide_left_right": [
+        53471,
+        16857,
+        6658
+      ],
+      "wide_smooth": [
+        53471,
+        3694,
+        602
+      ],
+      "wide_consensus": [
+        53471,
+        7852,
+        2314
+      ],
+      "same_disparity_consensus": [
+        53471,
+        8412,
+        2409
+      ],
+      "teacher_mask_wide": [
+        53471,
+        4028,
+        548
+      ]
+    },
+    "terrains_2s": {
+      "policy": [
+        51145,
+        3356,
+        431
+      ],
+      "wide_margin": [
+        51145,
+        3020,
+        630
+      ],
+      "wide_left_right": [
+        51145,
+        12348,
+        5373
+      ],
+      "wide_smooth": [
+        51145,
+        1876,
+        426
+      ],
+      "wide_consensus": [
+        51145,
+        5369,
+        1818
+      ],
+      "same_disparity_consensus": [
+        51145,
+        5856,
+        1828
+      ],
+      "teacher_mask_wide": [
+        51145,
+        2792,
+        418
+      ]
+    }
+  }
+}
