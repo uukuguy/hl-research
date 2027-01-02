@@ -156,12 +156,13 @@ def headers(out):
             "chirp": " 'wasm-unsafe-eval'",
             "exam": "",
             "speech": "",
+            "cyclone": "",
             "flight": " 'wasm-unsafe-eval'",
             "stereo": " 'wasm-unsafe-eval'",
         }[lab]
         resources = (
             "font-src data:; "
-            if lab in ("exam", "flight")
+            if lab in ("exam", "flight", "cyclone")
             else "font-src data:; worker-src blob:; "
             if lab in ("stereo", "speech")
             else "worker-src blob:; media-src blob:; "

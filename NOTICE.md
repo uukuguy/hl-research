@@ -37,3 +37,7 @@ The three ETH3D examples and derived data are licensed under [CC BY-NC-SA 4.0](e
 ## S01 03 · Speech
 
 The [speech lab](experiments/speech/) uses one excerpt from [LibriSpeech](https://www.openslr.org/12/), © 2014 Vassil Panayotov, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [attribution](experiments/speech/DATA-LICENSE.txt) identifies it and describes resampling, noise mixing and filtering. The comparison waveform was produced by the official [DeepFilterNet3 release](https://github.com/Rikorose/DeepFilterNet/releases/tag/v0.5.6). No speech model, network weights or executable from that release are included.
+
+## S01 05 · Historical cyclones
+
+The [cyclone study](experiments/cyclone/) uses historical NOAA IBTrACS positions and public-domain Natural Earth II relief. A separate illustration adapts Google’s [WeatherNext 2](https://github.com/google-deepmind/weathernext) example, with [Apache 2.0](experiments/cyclone/LICENSE-WEATHERNEXT.txt) code and CC BY 4.0 materials. See [changes, references and ECMWF attribution](experiments/cyclone/DATA.txt). Alet et al., [Operational Tropical Cyclone Forecasting with AI](https://doi.org/10.1038/s41586-026-10953-2), Nature (2026). These are historical research examples only. Follow official weather agencies for current warnings.

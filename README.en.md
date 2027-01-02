@@ -82,6 +82,12 @@ Dense stereo matching trails the network. Does the program know when to abstain?
 
 Less noise came at a cost to intelligibility. The first program tracked the wrong axis. After a fix and new harmonic and phase observations, 29 of 33 new speakers improved in average STOI. Across noisy clips that score rose from 0.669 to 0.692, still below the network’s 0.807. Click the spectrogram to trace an actual gain decision.
 
+## 05　Before the turn
+
+[Predict a storm center](https://heuristic-learning.vercel.app/lab/cyclone.html?lang=en) · [Switch off a term](https://heuristic-learning.vercel.app/lab/cyclone.html?lang=en&case=barijat#source) · [Equations and results](experiments/cyclone/)
+
+Given five positions and the date, mean 72-hour errors on 157 storms were 1,016 km for constant motion, 747 for a 34-term formula and 730 for a trajectory network. A global weather model with atmospheric fields appears in a separate case. Historical research only.
+
 ## 10　Code sits the exam · Pilot
 
 **Can one example change the program?** We formalized a construction problem from question 19 of China’s 2024 Gaokao mathematics paper I. Feedback on examples with five terms per group selected a program. On the original four-term task, it found valid partitions for 175 of 182 feasible deletion pairs. With one key example removed, the same tie-breaking rule chose a program that found 153.

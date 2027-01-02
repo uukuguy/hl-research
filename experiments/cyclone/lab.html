@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark"><title>HL 05 · 台风转弯前 · Before the turn</title>
+<link rel="icon" href="data:,"><style>@@CSS@@</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+ <span class="brand"><i></i>Heuristic Learning</span>
+ <span class="mono">SEASON 01 &nbsp;/&nbsp; LAB 05</span>
+ <span class="push"></span><a id="home" href="/#season" data-en="Season one" hidden>第一季</a>
+ <a class="core-link" href="#source" data-en="Code ↓">核心源码 ↓</a>
+ <button id="language" aria-label="Language">EN</button>
+</nav>
+<p id="notice" role="alert" hidden></p>
+<main>
+<header>
+ <div>
+  <div class="eyebrow">05　/　IBTrACS　·　<span data-en="HISTORICAL ONLY">历史回测，不作预警</span></div>
+  <h1 data-en="Before the turn">台风转弯前</h1>
+ </div>
+ <div id="mode" class="segment">
+  <button data-mode="path" aria-pressed="true" data-en="Five fixes → Code">五个位置　→　代码</button>
+  <button data-mode="global" data-en="Global model · One run">全球气象模型 · 单例</button>
+ </div>
+</header>
+
+<section id="chart">
+ <div class="instrument">
+  <div id="sea" tabindex="0" aria-label="Map. Click to predict or use arrow keys.">
+   <canvas id="planet"></canvas>
+   <canvas id="plot"></canvas>
+   <div class="stamp"><span class="light"></span><span id="when" class="mono"></span></div>
+   <div id="tools">
+    <button id="inward" aria-label="Zoom in">+</button>
+    <button id="outward" aria-label="Zoom out">−</button>
+    <button id="fit" aria-label="Fit view">⤢</button>
+   </div>
+   <div id="key"></div>
+   <div id="standby" class="mono" data-en="Reading the historical records…">载入历史轨迹…</div>
+  </div>
+  <div class="transport">
+    <button disabled id="animate" data-en="▶ Replay">▶ 回放</button>
+    <span id="hour" class="mono">+72 h</span>
+    <input type="range" min="1" max="20" step="1" value="12" id="slider" aria-label="Six hour steps" disabled>
+    <span id="coordinates" class="mono"></span>
+  </div>
+ </div>
+ <aside>
+  <div class="eyebrow" id="kind">WEST PACIFIC　/　2019 — 2025</div>
+  <div class="case">
+    <select id="storms" aria-label="Storm" disabled></select>
+    <select id="cycles" aria-label="Start time" disabled></select>
+  </div>
+  <div class="segment" id="horizon">
+   <button data-horizon="4">24 h</button><button data-horizon="12" aria-pressed="true">72 h</button><button data-horizon="20">120 h</button>
+  </div>
+  <div id="trial">
+   <h2 id="question"></h2>
+   <p id="hint"></p>
+   <div class="estimate" id="prediction" aria-live="polite"></div>
+  </div>
+  <div id="outcome" hidden>
+   <div id="report"></div>
+   <p id="summary" aria-live="polite"></p>
+  </div>
+  <div class="control">
+    <button class="primary" id="reveal" disabled data-en="Reveal tracks">揭晓路径</button>
+    <button id="new" disabled data-en="New case">随机换一场</button>
+  </div>
+  <div class="note" id="scope"></div>
+ </aside>
+</section>
+<div class="under">
+ <span id="instruct"></span>
+ <button id="barijat" data-en="Compare the two experiments on Barijat →">用百里嘉对读两种实验 →</button>
+</div>
+
+<section id="source" class="source-layout">
+ <div>
+  <div class="eyebrow">05　/　TRACK-ONLY &nbsp; NN → CODE</div>
+  <h2 data-en="Which lines bend the track?">哪几行让路径转弯？</h2>
+  <p data-en="A small neural network read five positions and the day of year. We queried 2,048 trajectories. The learner selected 34 terms to update the east and north motion at each forecast hour. No atmospheric fields enter this function.">一个小型神经网络只看五次定位和一年中的日期。学习器向它询问 2,048 条路径，选出 34 项算式，修正不同时间的向东和向北位移。这个函数读不到大气场。</p>
+  <div id="vector" class="mono"></div>
+  <div id="alter" hidden>
+   <label for="term" data-en="Temporarily set one term to zero">试着把一行设为零</label>
+   <select id="term"></select>
+   <div id="toggleEffect" aria-live="polite"></div>
+  </div>
+  <button class="alter-open" id="tryIt" data-en="Reveal the track and change the formula">揭晓路径，动手改公式</button>
+  <p data-en="The time term m is zero at day one. The term n is zero on days one and three. These corrections reshape the same initial motion over the next five days. The full file includes all coefficients.">第一天 m 为零，第一天和第三天 n 为零。不同时间组合不同的修正量，直线由此弯曲。完整文件包含全部系数。</p>
+  <a href="#chart" class="core-link" data-en="Back to the map ↑">回到地图 ↑</a>
+ </div>
+ <div id="trackSource"></div>
+</section>
+
+<section class="results">
+ <div>
+  <div class="eyebrow">2019 — 2025　/　HOLDOUT</div>
+  <h2 data-en="A close average can hide missed turns">平均误差接近，转向判断仍有差距</h2>
+  <p data-en="The measured distance is between two points on Earth. Average across starts within a storm first, then across storms. Every method gets the same past track. Keep the horizons separate as some storms have no later reference.">误差是两个位置间的大圆距离。先对同一场风暴的起报点取平均，再对风暴等权。各方法收到相同的历史轨迹。部分风暴后续没有参考位置，不同时效分开统计。</p>
+  <p data-en="Of 674 westbound windows followed by an eastward turn, the code caught 473 and the network 530. They also raised 305 and 270 false alarms. Overlapping windows share the same storms.">674 个先西行后转东的窗口里，程序命中 473 个，网络命中 530 个。另有误报 305 和 270 个。多个重叠窗口可能来自同一场风暴。</p>
+ </div>
+ <div>
+   <div class="segment" id="criteria"><button data-at="24">24 h</button><button data-at="72" aria-pressed="true">72 h</button><button data-at="120">120 h</button></div>
+   <div id="groupSize"></div>
+   <div id="scores"></div>
+ </div>
+</section>
+<section class="study">
+ <article><div class="eyebrow">01　/　Revision</div><h2 data-en="A larger family of curves">从 19 项增加到 34 项</h2><p data-en="With the same answers we expanded the family of candidate terms. On 157 new storms with a 72 h reference the average error dropped from 798 to 747 km. The 7,108-byte file runs here.">用同一份反馈，增加可选表达式并重新选择。157 场有 72 小时参考位置的新风暴上，平均误差从 798 降至 747 公里。页面直接执行这份 7,108 字节的文件。</p></article>
+ <article><div class="eyebrow">02　/　Controls</div><h2 data-en="What did the network add?">网络额外教会了什么？</h2><p data-en="At 72 h direct supervision gave 746 km. Random queries averaged 742 km. The code can estimate motion, but a distinct advantage from this teacher or query strategy is unclear.">72 小时，直接使用等量历史答案为 746 公里，随机提问的 32 版平均为 742 公里。程序具备路径估计能力，教师和选例方法的额外价值仍不明确。</p></article>
+ <article><div class="eyebrow">03　/　Separate run</div><h2 data-en="A different input changes the task">如果能看到全球大气场</h2><p data-en="A separate WeatherNext Cyclones Mini run for 7 Oct 2024 tracked three matched storm centers at 72 h. One was missed. The mean error was 162 km for matched centers. This single run does not measure seasonal skill.">另用 WeatherNext Cyclones Mini 完成一次全球起报。72 小时有 3 个风暴中心可配对，平均误差 162 公里，另漏掉 1 个。单次运行不能估计整季水平。</p></article>
+</section>
+</main>
+<footer><span>NOAA IBTrACS v04r01 · Natural Earth · <a href="https://github.com/google-deepmind/weathernext" target="_blank" rel="noopener">WeatherNext</a> / ECMWF HRES · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></span><a href="https://github.com/uukuguy/hl-research/tree/main/experiments/cyclone" target="_blank" rel="noopener" data-en="Source, data & scope ↗">代码、资料与范围 ↗</a></footer>
+</div>
+@@LICENSE@@
+<script type="module">@@SCRIPT@@</script>
+</body>
+</html>

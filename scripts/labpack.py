@@ -15,8 +15,10 @@ else:
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 FONTS = ROOT / "showcase/assets/fonts"
-LABS = ("flight", "stereo", "speech")
+LABS = ("flight", "stereo", "speech", "cyclone")
 PINS = {
+    "cyclone/starts.json.gz": "84b3a050ce1f28e55211a22b2b9fbc08dd017b3721a69375081418d8d036a9df",
+    "cyclone/earth.jpg": "dc02ff1dd684546b5dcb9406d8c16bcbeeea520c2cb90524b1bc5c7da78017f4",
     "speech/listening.pcm.gz": "3e8341f3c4d79f3eaebf1e1305527a79c1ed899ef923cdc2c8c4061219fbfb14",
     "stereo/match.wasm": "b2e5e07dc3b5c51dbeb7ee0392b28216eb1f3035ba8786cbe3a39406b77ea43f",
     "stereo/cases.bin.gz": "9c70566f6b31a0440392bc75a4321e49d767a96611864aa3d300ad346715e050",
@@ -116,9 +118,32 @@ def render(name, *, movie=False):
             plain("voice-core.mjs"),
             implementation,
         ]
+    if name == "cyclone":
+        notices.extend([plain("DATA.txt"), plain("LICENSE-WEATHERNEXT.txt")])
+        script += [
+            plain("second.mjs"),
+            plain("without.mjs"),
+            "const removal=" + compact(json.loads(plain("ablation.json"))) + ";",
+            plain("path.mjs").replace(
+                "export function pathOf(", "function pathOfFirst("
+            ),
+            plain("sphere.mjs"),
+            plain("map.mjs"),
+            "const earthTexture='data:image/jpeg;base64,"
+            + data(binary("earth.jpg"))
+            + "';",
+            "const airSample=" + compact(json.loads(plain("global.json"))) + ";",
+            "const windowPack='" + data(binary("starts.json.gz")) + "';",
+            "const trackTests="
+            + compact(json.loads(plain("results-test-second.json")))
+            + ";",
+            "const firstTest="
+            + compact(json.loads(plain("results-test.json"))["methods"]["program"])
+            + ";",
+        ]
     extra_css = ""
-    if not movie and name in ("flight", "stereo", "speech"):
-        case = {"flight": "06", "stereo": "02", "speech": "03"}[name]
+    if not movie and name in LABS:
+        case = {"flight": "06", "stereo": "02", "speech": "03", "cyclone": "05"}[name]
         script.extend(
             [
                 (programs.WEB / "source-view.mjs").read_text(),

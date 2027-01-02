@@ -13,6 +13,11 @@ FILES = {
         ("flight/geometry.py", 7, 18, 31),
     ],
     "02": [("stereo/route.h", 1, 4, 18), ("stereo/match.c", 243, 263, 275)],
+    "05": [
+        ("cyclone/second.mjs", 66, 67, 74),
+        ("cyclone/second.mjs", 21, 25, 39),
+        ("cyclone/path.mjs", 19, 22, 32),
+    ],
     "03": [
         ("speech/voice-core.mjs", 19, 19, 33),
         ("speech/voice_rule.py", 5, 6, 17),

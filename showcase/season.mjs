@@ -58,19 +58,19 @@ const episodes = [
     ],
     [
       "六份官方测试回放含 4,786 条指令。全局追踪记录混有双方位置，先核对信息边界，尚无实战成绩。",
-      "Play full 1v1 games on held-out maps against unseen bots with matched vision, latency and action limits.",
+      "Six test replays contain 4,786 commands. Global tracking mixes both sides’ positions. We audited visibility. No games have been played.",
     ],
   ],
   [
     "ACT 02　 /　 CYCLONES",
     ["台风转弯前", "Before the storm turns"],
     [
-      "把时间拨回台风转向前三天，藏起未来路径。你和程序各自押注，它会在哪里转弯？",
-      "Rewind to three days before a typhoon turns. Hide the future track. Where do you and the program expect it to turn?",
+      "只看过去一天的五个位置。标出你预测的落点，再关掉一项公式看路径怎样改变。",
+      "Predict a storm from its last five positions. Then switch off one term and watch the track change.",
     ],
     [
-      "对照 WeatherNext Cyclones，在未见风季检验 24、72、120 小时的位置误差和漏报。",
-      "Compare with WeatherNext Cyclones on held-out seasons. Measure position error and misses at 24, 72 and 120 hours.",
+      "157 场风暴的 72 小时平均误差，匀速 1,016 公里、程序 747 公里、路径网络 730 公里。另有全球天气模型单例。",
+      "On 157 storms, mean 72 h errors are 1,016 km for constant motion, 747 for code and 730 for the track network. A separate case uses global fields.",
     ],
   ],
   [
@@ -163,7 +163,7 @@ export function initSeason(lang) {
   const $ = (id) => document.getElementById(id),
     l = lang === "en" ? 1 : 0;
   const id = (i) => String(i).padStart(2, "0");
-  const labs = { 2: "stereo", 3: "speech", 6: "flight" };
+  const labs = { 2: "stereo", 3: "speech", 5: "cyclone", 6: "flight" };
   const archive = { 4: "replays", 7: "chip", 8: "inventory" };
   const buttons = episodes.map(([area, title], i) => {
     const b = document.createElement("button");

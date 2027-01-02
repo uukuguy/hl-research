@@ -120,6 +120,39 @@ function studies(t) {
       action: t("盲听同一句话", "Take a blind listen"),
     },
     {
+      id: "05",
+      short: t("台风转向", "Cyclones"),
+      title: t(
+        "三天后，台风会在哪里？",
+        "Where will the storm be in three days?",
+      ),
+      kind: t("路径网络 → 34 项公式", "Track network → 34 terms"),
+      prior: t(
+        "一个小网络读取过去一天的五次定位和日期，估计未来五天偏离直线的幅度。",
+        "A small network took five positions from the last day and the date to predict deviations from straight-line motion over five days.",
+      ),
+      code: t(
+        "用 2,048 条网络回答，逐次加入可以解释偏差的项。公式修正向东和向北的位移，再投影回地球表面。",
+        "From 2,048 network responses the learner selected terms to correct east and north displacements, then projected the trajectory back onto Earth.",
+      ),
+      result: t(
+        "157 场可核对的风暴上，72 小时平均误差为匀速 1,016 公里、程序 747 公里、网络 730 公里。全球天气模型另作单例，未被这条公式替换。",
+        "On 157 verifiable storms the mean 72 h errors were 1,016 km for constant motion, 747 for code and 730 for the network. A global weather model ran separately and remains outside this transfer.",
+      ),
+      guide: t(
+        "X、Y 是未来位置相对起点的位移。在实验中试着关掉一项，看看转弯位置和整组误差各自怎么变。",
+        "X and Y are displacements from the initial position. Switch off one term in the lab to see its effect on this track and on aggregate error.",
+      ),
+      tabs: [
+        t("second.mjs · 预测", "second.mjs · Path"),
+        t("34 项", "34 terms"),
+        t("首版", "V1"),
+      ],
+      learn: "cyclone/revise.py",
+      url: "lab/cyclone.html",
+      action: t("在地图上预测", "Try the map"),
+    },
+    {
       id: "07",
       short: t("芯片布局", "Chip layout"),
       title: t(
@@ -255,7 +288,7 @@ export function initPrograms(lang) {
   const button = new Map();
   let view, active, trace;
   const lab = (url) =>
-    en && /^lab\/(flight|stereo|speech)\.html/.test(url)
+    en && /^lab\/(flight|stereo|speech|cyclone)\.html/.test(url)
       ? url.replace(".html", ".html?lang=en")
       : url;
   function redraw() {

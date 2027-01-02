@@ -1,0 +1,240 @@
+[
+  {
+    "term": "1",
+    "index": 0,
+    "delta": 138.243,
+    "hurt": 119,
+    "helped": 38
+  },
+  {
+    "term": "(jx/(1+Math.abs(jx)))",
+    "index": 1,
+    "delta": 9.9,
+    "hurt": 94,
+    "helped": 63
+  },
+  {
+    "term": "Math.abs(dy)*dx",
+    "index": 2,
+    "delta": -7.477,
+    "hurt": 77,
+    "helped": 80
+  },
+  {
+    "term": "(speed/(1+Math.abs(speed)))*dy",
+    "index": 3,
+    "delta": 29.512,
+    "hurt": 107,
+    "helped": 50
+  },
+  {
+    "term": "(ay/(1+Math.abs(ay)))",
+    "index": 4,
+    "delta": 6.703,
+    "hurt": 85,
+    "helped": 72
+  },
+  {
+    "term": "(ax/(1+Math.abs(ax)))",
+    "index": 5,
+    "delta": 18.406,
+    "hurt": 96,
+    "helped": 61
+  },
+  {
+    "term": "(lat/(1+Math.abs(lat)))",
+    "index": 6,
+    "delta": 99.405,
+    "hurt": 107,
+    "helped": 50
+  },
+  {
+    "term": "summer*winter",
+    "index": 7,
+    "delta": 2.288,
+    "hurt": 77,
+    "helped": 80
+  },
+  {
+    "term": "dx",
+    "index": 8,
+    "delta": 76.18,
+    "hurt": 110,
+    "helped": 47
+  },
+  {
+    "term": "Math.abs(dy)*lon",
+    "index": 9,
+    "delta": -5.58,
+    "hurt": 66,
+    "helped": 91
+  },
+  {
+    "term": "(winter/(1+Math.abs(winter)))*lat",
+    "index": 10,
+    "delta": 6.714,
+    "hurt": 93,
+    "helped": 64
+  },
+  {
+    "term": "(jy/(1+Math.abs(jy)))",
+    "index": 11,
+    "delta": 0.924,
+    "hurt": 82,
+    "helped": 75
+  },
+  {
+    "term": "winter*speed",
+    "index": 12,
+    "delta": 3.523,
+    "hurt": 82,
+    "helped": 75
+  },
+  {
+    "term": "Math.abs(lon)",
+    "index": 13,
+    "delta": 24.752,
+    "hurt": 99,
+    "helped": 58
+  },
+  {
+    "term": "Math.abs(ay)*dy",
+    "index": 14,
+    "delta": 6.047,
+    "hurt": 101,
+    "helped": 56
+  },
+  {
+    "term": "(dy/(1+Math.abs(dy)))*lat",
+    "index": 15,
+    "delta": 58.97,
+    "hurt": 105,
+    "helped": 52
+  },
+  {
+    "term": "ax*speed",
+    "index": 16,
+    "delta": 5.391,
+    "hurt": 100,
+    "helped": 57
+  },
+  {
+    "term": "Math.abs(lat)*lat",
+    "index": 17,
+    "delta": 11.413,
+    "hurt": 100,
+    "helped": 57
+  },
+  {
+    "term": "(summer/(1+Math.abs(summer)))",
+    "index": 18,
+    "delta": 33.381,
+    "hurt": 101,
+    "helped": 56
+  },
+  {
+    "term": "winter*dy",
+    "index": 19,
+    "delta": 11.74,
+    "hurt": 79,
+    "helped": 78
+  },
+  {
+    "term": "winter*dx",
+    "index": 20,
+    "delta": 4.527,
+    "hurt": 80,
+    "helped": 77
+  },
+  {
+    "term": "(lat/(1+Math.abs(lat)))*dx",
+    "index": 21,
+    "delta": 11.115,
+    "hurt": 90,
+    "helped": 67
+  },
+  {
+    "term": "dy",
+    "index": 22,
+    "delta": 128.406,
+    "hurt": 99,
+    "helped": 58
+  },
+  {
+    "term": "(summer/(1+Math.abs(summer)))*lon",
+    "index": 23,
+    "delta": 18.903,
+    "hurt": 101,
+    "helped": 56
+  },
+  {
+    "term": "winter*jy",
+    "index": 24,
+    "delta": 2.742,
+    "hurt": 91,
+    "helped": 66
+  },
+  {
+    "term": "(jy/(1+Math.abs(jy)))*lat",
+    "index": 25,
+    "delta": 1.685,
+    "hurt": 93,
+    "helped": 64
+  },
+  {
+    "term": "winter",
+    "index": 26,
+    "delta": 11.645,
+    "hurt": 89,
+    "helped": 68
+  },
+  {
+    "term": "Math.abs(summer)*lon",
+    "index": 27,
+    "delta": -7.31,
+    "hurt": 69,
+    "helped": 88
+  },
+  {
+    "term": "(summer/(1+Math.abs(summer)))*dy",
+    "index": 28,
+    "delta": 22.56,
+    "hurt": 101,
+    "helped": 56
+  },
+  {
+    "term": "summer*speed",
+    "index": 29,
+    "delta": -1.506,
+    "hurt": 66,
+    "helped": 91
+  },
+  {
+    "term": "(ax/(1+Math.abs(ax)))*lat",
+    "index": 30,
+    "delta": 2.182,
+    "hurt": 92,
+    "helped": 65
+  },
+  {
+    "term": "winter*ax",
+    "index": 31,
+    "delta": 0.328,
+    "hurt": 83,
+    "helped": 74
+  },
+  {
+    "term": "Math.abs(jy)*dy",
+    "index": 32,
+    "delta": 3.474,
+    "hurt": 99,
+    "helped": 58
+  },
+  {
+    "term": "(ay/(1+Math.abs(ay)))*dx",
+    "index": 33,
+    "delta": 0.22,
+    "hurt": 84,
+    "helped": 73
+  }
+]

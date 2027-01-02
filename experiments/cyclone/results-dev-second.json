@@ -1,0 +1,277 @@
+{
+  "storms": 193,
+  "windows": 4073,
+  "steps": 20,
+  "missing_predictions": 0,
+  "node_vs_python_max_mm": 1.6e-05,
+  "horizons": {
+    "24": {
+      "storms": 188,
+      "windows": 3762,
+      "no_reference": 311
+    },
+    "72": {
+      "storms": 157,
+      "windows": 2800,
+      "no_reference": 1273
+    },
+    "120": {
+      "storms": 119,
+      "windows": 1846,
+      "no_reference": 2227
+    }
+  },
+  "methods": {
+    "straight": {
+      "turn": {
+        "windows": 1524,
+        "unscored": 1630,
+        "hits": 0,
+        "misses": 746,
+        "false_alarms": 0,
+        "true_negatives": 778,
+        "mae_hours": null
+      },
+      "24": {
+        "km_per_storm": 250.369,
+        "km_per_window": 240.945
+      },
+      "72": {
+        "km_per_storm": 934.74,
+        "km_per_window": 977.83
+      },
+      "120": {
+        "km_per_storm": 1841.9,
+        "km_per_window": 1839.371
+      }
+    },
+    "network": {
+      "turn": {
+        "windows": 1524,
+        "unscored": 1630,
+        "hits": 505,
+        "misses": 241,
+        "false_alarms": 144,
+        "true_negatives": 634,
+        "mae_hours": 23.347
+      },
+      "24": {
+        "km_per_storm": 170.776,
+        "km_per_window": 164.638
+      },
+      "72": {
+        "km_per_storm": 640.962,
+        "km_per_window": 646.25
+      },
+      "120": {
+        "km_per_storm": 1129.219,
+        "km_per_window": 1108.468
+      }
+    },
+    "program": {
+      "turn": {
+        "windows": 1524,
+        "unscored": 1630,
+        "hits": 467,
+        "misses": 279,
+        "false_alarms": 185,
+        "true_negatives": 593,
+        "mae_hours": 25.015
+      },
+      "24": {
+        "km_per_storm": 177.581,
+        "km_per_window": 172.918
+      },
+      "72": {
+        "km_per_storm": 682.721,
+        "km_per_window": 681.495
+      },
+      "120": {
+        "km_per_storm": 1194.682,
+        "km_per_window": 1181.361
+      }
+    },
+    "all_linear": {
+      "turn": {
+        "windows": 1524,
+        "unscored": 1630,
+        "hits": 542,
+        "misses": 204,
+        "false_alarms": 221,
+        "true_negatives": 557,
+        "mae_hours": 25.461
+      },
+      "24": {
+        "km_per_storm": 187.486,
+        "km_per_window": 181.86
+      },
+      "72": {
+        "km_per_storm": 748.702,
+        "km_per_window": 744.995
+      },
+      "120": {
+        "km_per_storm": 1284.131,
+        "km_per_window": 1262.889
+      }
+    },
+    "all_sparse": {
+      "turn": {
+        "windows": 1524,
+        "unscored": 1630,
+        "hits": 530,
+        "misses": 216,
+        "false_alarms": 221,
+        "true_negatives": 557,
+        "mae_hours": 22.506
+      },
+      "24": {
+        "km_per_storm": 177.377,
+        "km_per_window": 170.632
+      },
+      "72": {
+        "km_per_storm": 684.771,
+        "km_per_window": 685.558
+      },
+      "120": {
+        "km_per_storm": 1191.933,
+        "km_per_window": 1174.092
+      }
+    },
+    "direct": {
+      "turn": {
+        "windows": 1524,
+        "unscored": 1630,
+        "hits": 510,
+        "misses": 236,
+        "false_alarms": 244,
+        "true_negatives": 534,
+        "mae_hours": 22.541
+      },
+      "24": {
+        "km_per_storm": 180.412,
+        "km_per_window": 175.565
+      },
+      "72": {
+        "km_per_storm": 696.908,
+        "km_per_window": 695.002
+      },
+      "120": {
+        "km_per_storm": 1210.508,
+        "km_per_window": 1193.675
+      }
+    },
+    "shuffled": {
+      "turn": {
+        "windows": 1524,
+        "unscored": 1630,
+        "hits": 291,
+        "misses": 455,
+        "false_alarms": 304,
+        "true_negatives": 474,
+        "mae_hours": 30.495
+      },
+      "24": {
+        "km_per_storm": 410.398,
+        "km_per_window": 399.147
+      },
+      "72": {
+        "km_per_storm": 1168.994,
+        "km_per_window": 1179.005
+      },
+      "120": {
+        "km_per_storm": 1804.463,
+        "km_per_window": 1820.995
+      }
+    }
+  },
+  "random72": [
+    675.557,
+    677.73,
+    681.746,
+    677.424,
+    674.027,
+    668.791,
+    677.103,
+    679.475,
+    676.629,
+    678.962,
+    676.894,
+    675.858,
+    679.603,
+    682.488,
+    682.639,
+    682.023,
+    674.779,
+    678.203,
+    678.119,
+    679.228,
+    682.761,
+    678.083,
+    675.072,
+    679.24,
+    675.896,
+    675.571,
+    676.802,
+    673.989,
+    682.796,
+    677.294,
+    674.423,
+    673.392
+  ],
+  "program_minus_baseline_72": {
+    "straight": {
+      "paired_km": -252.019,
+      "won": 121,
+      "lost": 36,
+      "interval": [
+        -313.084,
+        -196.707
+      ]
+    },
+    "network": {
+      "paired_km": 41.758,
+      "won": 64,
+      "lost": 93,
+      "interval": [
+        22.23,
+        62.812
+      ]
+    },
+    "all_linear": {
+      "paired_km": -65.981,
+      "won": 109,
+      "lost": 48,
+      "interval": [
+        -92.921,
+        -39.765
+      ]
+    },
+    "all_sparse": {
+      "paired_km": -2.051,
+      "won": 85,
+      "lost": 72,
+      "interval": [
+        -13.506,
+        9.599
+      ]
+    },
+    "direct": {
+      "paired_km": -14.187,
+      "won": 96,
+      "lost": 61,
+      "interval": [
+        -25.573,
+        -2.648
+      ]
+    },
+    "shuffled": {
+      "paired_km": -486.273,
+      "won": 138,
+      "lost": 19,
+      "interval": [
+        -552.713,
+        -422.33
+      ]
+    }
+  }
+}

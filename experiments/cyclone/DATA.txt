@@ -1,0 +1,28 @@
+Historical research only. These records are not forecasts for current use.
+
+NOAA/NCEI IBTrACS v04r01. Historical track positions and identifiers used for
+research, transformed into six-hour windows. Original provider and citation:
+Knapp, K.R. et al. (2010), The International Best Track Archive for Climate
+Stewardship, Bulletin of the American Meteorological Society, 91, 363-376.
+https://www.ncei.noaa.gov/products/international-best-track-archive
+https://doi.org/10.25921/82ty-9e16
+
+Relief map made with Natural Earth, public domain. Resampled Natural Earth II
+with shaded relief and water. The map is reprojected and tinted locally.
+https://www.naturalearthdata.com/
+
+The separate HRES example is an adaptation of WeatherNext 2, Google LLC,
+Apache License 2.0 for example code. Other upstream materials CC BY 4.0.
+https://github.com/google-deepmind/weathernext/tree/fc3087ec614e1194878745205283b46a1ce50430
+Alet et al. (2026), Operational Tropical Cyclone Forecasting with AI, Nature.
+https://doi.org/10.1038/s41586-026-10953-2
+Changes include single-member CPU inference, extracting tracks, historical
+comparisons and display. We do not redistribute the weights or gridded inputs.
+ECMWF HRES datasets. Copyright © 2023 European Centre for Medium-Range Weather
+Forecasts (ECMWF). Source www.ecmwf.int. ECMWF open data is published under
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+ECMWF does not accept any liability whatsoever for any error or omission in the
+data, their availability, or for any loss or damage arising from their use.
+This experimental demonstration is not endorsed by any meteorological agency.
+Consult official weather services for current forecasts and warnings.

@@ -184,4 +184,58 @@ def speech(page):
     )
 
 
-STUDIES = {"flight": flight, "stereo": stereo, "speech": speech}
+def cyclone(page):
+    loc = page.locator
+    expect(loc("#reveal")).to_be_enabled(timeout=30000)
+    expect(loc("#storms option")).to_have_count(201)
+    narrow(page)
+    expect(loc("#outcome")).to_be_hidden()
+    loc("#sea").click(position={"x": 224, "y": 143})
+    expect(loc("#prediction")).to_contain_text("°")
+    loc("#sea").press("ArrowRight")
+    loc("#reveal").click()
+    expect(loc("#report")).to_contain_text("你的预测")
+    expect(loc("#report")).not_to_contain_text("无参考")
+    loc("#new").click()
+    expect(loc("#trial")).to_be_visible()
+    loc("#tryIt").click()
+    expect(loc("#toggleEffect")).to_contain_text("+128.4")
+    expect(loc("#report")).to_contain_text("关闭一项")
+    loc("#barijat").click()
+    expect(loc("#report")).to_have_text("天气模型177 km")
+    expect(loc("#alter")).to_be_hidden()
+    loc("#storms").select_option("2024274N14328")
+    loc("#reveal").click()
+    expect(loc("#report")).to_contain_text("漏报")
+    loc('[data-horizon="20"]').click()
+    expect(loc("#report")).to_contain_text("无参考")
+    loc("#barijat").click()
+    expect(loc("#report")).to_contain_text("修订代码723 km")
+    expect(loc("#vector")).to_contain_text("+856 km")
+    loc("#term").select_option("2")
+    expect(loc("#toggleEffect")).to_contain_text("-7.5")
+    loc("#term").select_option("-1")
+    expect(loc("#report")).not_to_contain_text("关闭一项")
+    loc("#trackSource .src-files button").nth(1).click()
+    expect(loc("#trackSource .src-body")).to_contain_text("const z0")
+    loc("#inward").click()
+    loc("#outward").click()
+    loc("#fit").click()
+    loc("#animate").click()
+    expect(loc("#animate")).to_contain_text("暂停")
+    loc("#animate").click()
+    dispatch(page, "#slider", 20)
+    expect(loc("#hour")).to_have_text("+120 h")
+    loc("#language").click()
+    expect(loc("#new")).to_have_text("New case")
+    loc('[data-at="120"]').click()
+    expect(loc('[data-score="program"]')).to_contain_text("1228.5")
+    expect(loc("#groupSize")).to_contain_text("126 storms")
+    narrow(page)
+    print(
+        "Cyclone map, archive, intervention, observed errors and missing tracks passed",
+        flush=True,
+    )
+
+
+STUDIES = {"flight": flight, "stereo": stereo, "speech": speech, "cyclone": cyclone}
