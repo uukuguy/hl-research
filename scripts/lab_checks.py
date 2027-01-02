@@ -84,4 +84,33 @@ def flight(page):
     )
 
 
-STUDIES = {"flight": flight}
+def stereo(page):
+    loc = page.locator
+    expect(loc("#run")).to_be_enabled(timeout=30000)
+    narrow(page)
+    assert loc("#candidate").text_content().endswith("px")
+    old = loc("#xy").text_content()
+    loc("#left").click(position={"x": 51, "y": 128})
+    assert old != loc("#xy").text_content()
+    loc("#left").press("ArrowLeft")
+    for m in ("teacher", "truth", "right", "code", "error", "cloud"):
+        loc(f'[data-mode="{m}"]').click()
+        assert loc("#rightLabel").text_content()
+    loc("#keep").check()
+    dispatch(page, "#yaw", -15)
+    for i in (0, 1, 2):
+        loc(f'[data-case="{i}"]').click()
+    loc('[data-mode="code"]').click()
+    loc("#run").click()
+    expect(loc("#progress")).to_contain_text("逐像素吻合", timeout=90000)
+    loc("#language").click()
+    expect(loc("#progress")).to_contain_text("Pixel match")
+    expect(loc("#bars div")).to_have_count(4)
+    narrow(page)
+    print(
+        "Stereo: cameras, depth, masks, point cloud and WASM recomputation passed",
+        flush=True,
+    )
+
+
+STUDIES = {"flight": flight, "stereo": stereo}

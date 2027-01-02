@@ -10,8 +10,10 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 FONTS = ROOT / "showcase/assets/fonts"
-LABS = ("flight",)
+LABS = ("flight", "stereo")
 PINS = {
+    "stereo/match.wasm": "b2e5e07dc3b5c51dbeb7ee0392b28216eb1f3035ba8786cbe3a39406b77ea43f",
+    "stereo/cases.bin.gz": "9c70566f6b31a0440392bc75a4321e49d767a96611864aa3d300ad346715e050",
     "flight/race.wasm": "97347d0e5a8bf019f54a81c35f32ec71b1b723eb5c9057f28e19c28a4b10830d",
     "flight/three.js.gz": "4f918e7b73c7806d4c52d83af461b85e602c5ee46ff7604ed568e77bc8b56561",
 }
@@ -79,6 +81,14 @@ def render(name, *, movie=False):
             plain("draw.mjs"),
             plain("scene.mjs"),
             plain("projection.mjs"),
+        ]
+    if name == "stereo":
+        notices.append(plain("DATA-LICENSE.txt"))
+        script += [
+            "const caseInfo=" + compact(json.loads(plain("cases.json"))) + ";",
+            "const samples64='" + data(binary("cases.bin.gz")) + "';",
+            "const stereoBytes=unpack('" + data(binary("match.wasm")) + "');",
+            plain("recompute.mjs"),
         ]
     script.append(plain("movie.mjs" if movie else "lab.mjs"))
     body = plain("lab.html")

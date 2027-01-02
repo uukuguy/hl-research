@@ -1,0 +1,230 @@
+{
+  "summary": {
+    "pairs": 26,
+    "groups": 16,
+    "coverage": 0.7124326250111793,
+    "wins": 26,
+    "ties": 0,
+    "losses": 0,
+    "learned_bad": {
+      "pair": 0.036607100625377406,
+      "group": 0.043798604104188274,
+      "pooled": 0.033125082531456275
+    },
+    "manual_bad": {
+      "pair": 0.053778827129278575,
+      "group": 0.06327547567737359,
+      "pooled": 0.049031830989297066
+    }
+  },
+  "rows": [
+    {
+      "name": "Books",
+      "group": "Books",
+      "valid": 170711,
+      "reported": 123931,
+      "learned_bad": 7185,
+      "manual_bad": 7718
+    },
+    {
+      "name": "Dolls",
+      "group": "Dolls",
+      "valid": 170620,
+      "reported": 134628,
+      "learned_bad": 6838,
+      "manual_bad": 9317
+    },
+    {
+      "name": "Laundry",
+      "group": "Laundry",
+      "valid": 164994,
+      "reported": 100010,
+      "learned_bad": 10165,
+      "manual_bad": 14083
+    },
+    {
+      "name": "Moebius",
+      "group": "Moebius",
+      "valid": 170444,
+      "reported": 126223,
+      "learned_bad": 6959,
+      "manual_bad": 9616
+    },
+    {
+      "name": "Reindeer",
+      "group": "Reindeer",
+      "valid": 164618,
+      "reported": 119726,
+      "learned_bad": 5048,
+      "manual_bad": 8362
+    },
+    {
+      "name": "Aloe",
+      "group": "Aloe",
+      "valid": 153393,
+      "reported": 121071,
+      "learned_bad": 1859,
+      "manual_bad": 4120
+    },
+    {
+      "name": "Baby1",
+      "group": "Baby",
+      "valid": 152441,
+      "reported": 126906,
+      "learned_bad": 2758,
+      "manual_bad": 4512
+    },
+    {
+      "name": "Baby2",
+      "group": "Baby",
+      "valid": 149597,
+      "reported": 116033,
+      "learned_bad": 2930,
+      "manual_bad": 4588
+    },
+    {
+      "name": "Baby3",
+      "group": "Baby",
+      "valid": 151707,
+      "reported": 120796,
+      "learned_bad": 3001,
+      "manual_bad": 5133
+    },
+    {
+      "name": "Bowling1",
+      "group": "Bowling",
+      "valid": 151008,
+      "reported": 94835,
+      "learned_bad": 3313,
+      "manual_bad": 4198
+    },
+    {
+      "name": "Bowling2",
+      "group": "Bowling",
+      "valid": 155732,
+      "reported": 115200,
+      "learned_bad": 4230,
+      "manual_bad": 6796
+    },
+    {
+      "name": "Cloth1",
+      "group": "Cloth",
+      "valid": 154281,
+      "reported": 137463,
+      "learned_bad": 234,
+      "manual_bad": 281
+    },
+    {
+      "name": "Cloth2",
+      "group": "Cloth",
+      "valid": 159277,
+      "reported": 129709,
+      "learned_bad": 2241,
+      "manual_bad": 3391
+    },
+    {
+      "name": "Cloth3",
+      "group": "Cloth",
+      "valid": 153188,
+      "reported": 132271,
+      "learned_bad": 1356,
+      "manual_bad": 2140
+    },
+    {
+      "name": "Cloth4",
+      "group": "Cloth",
+      "valid": 159209,
+      "reported": 129925,
+      "learned_bad": 1520,
+      "manual_bad": 3103
+    },
+    {
+      "name": "Flowerpots",
+      "group": "Flowerpots",
+      "valid": 138355,
+      "reported": 99505,
+      "learned_bad": 4875,
+      "manual_bad": 8263
+    },
+    {
+      "name": "Lampshade1",
+      "group": "Lampshade",
+      "valid": 155350,
+      "reported": 88232,
+      "learned_bad": 4587,
+      "manual_bad": 5588
+    },
+    {
+      "name": "Lampshade2",
+      "group": "Lampshade",
+      "valid": 156923,
+      "reported": 89087,
+      "learned_bad": 3600,
+      "manual_bad": 5270
+    },
+    {
+      "name": "Midd1",
+      "group": "Midd",
+      "valid": 160159,
+      "reported": 73587,
+      "learned_bad": 5002,
+      "manual_bad": 7971
+    },
+    {
+      "name": "Midd2",
+      "group": "Midd",
+      "valid": 154901,
+      "reported": 74982,
+      "learned_bad": 5043,
+      "manual_bad": 8058
+    },
+    {
+      "name": "Monopoly",
+      "group": "Monopoly",
+      "valid": 162688,
+      "reported": 97975,
+      "learned_bad": 4200,
+      "manual_bad": 6755
+    },
+    {
+      "name": "Plastic",
+      "group": "Plastic",
+      "valid": 156267,
+      "reported": 47035,
+      "learned_bad": 3728,
+      "manual_bad": 4494
+    },
+    {
+      "name": "Rocks1",
+      "group": "Rocks",
+      "valid": 150371,
+      "reported": 129463,
+      "learned_bad": 2246,
+      "manual_bad": 3235
+    },
+    {
+      "name": "Rocks2",
+      "group": "Rocks",
+      "valid": 150330,
+      "reported": 129736,
+      "learned_bad": 1875,
+      "manual_bad": 2820
+    },
+    {
+      "name": "Wood1",
+      "group": "Wood",
+      "valid": 167795,
+      "reported": 133193,
+      "learned_bad": 1127,
+      "manual_bad": 1934
+    },
+    {
+      "name": "Wood2",
+      "group": "Wood",
+      "valid": 158035,
+      "reported": 124033,
+      "learned_bad": 658,
+      "manual_bad": 1209
+    }
+  ]
+}

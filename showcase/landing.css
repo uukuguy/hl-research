@@ -2151,3 +2151,8 @@ dialog::backdrop {
  .fresh-copy h2 {margin-top:18px}
  .fresh-copy p {max-width:38em}
 }
+.lab-index{display:flex;flex-wrap:wrap;gap:12px 28px;padding:0 0 28px}
+.lab-index a{display:inline-flex;align-items:center;gap:9px;color:#d7dde4;font-size:15px;min-height:32px;line-height:1.35}
+.lab-index b{font:13px Plex,monospace;color:#ff8045}
+.lab-index a:hover{color:#ff8045}
+@media(max-width:620px){.lab-index{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;padding-bottom:19px}.lab-index a{font-size:14px}}

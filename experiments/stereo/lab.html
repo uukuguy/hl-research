@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark"><title>HL 02 · 两张照片，一把尺 · A ruler made of light</title>
+<link rel="icon" href="data:,"><style>@@CSS@@</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+ <span class="brand"><i></i>Heuristic Learning</span>
+ <span class="mono">SEASON 01 &nbsp;/&nbsp; LAB 02</span>
+ <span class="push"></span><a id="home" href="/#season" data-en="Season one" hidden>第一季</a>
+ <button id="language" aria-label="Language">EN</button>
+</nav>
+<p id="notice" role="alert" hidden></p>
+<main>
+<header>
+ <div><div class="eyebrow">02 / STEREO VISION &nbsp; / &nbsp; ETH3D</div>
+ <h1 data-en="A ruler made of light">两张照片，一把尺</h1></div>
+ <div class="segment" id="cases">
+    <button data-case="0" data-en="Delivery">货车</button>
+    <button data-case="1" aria-pressed="true" data-en="Playground">绳网</button>
+    <button data-case="2" data-en="Facade">窗格</button>
+ </div>
+</header>
+<section class="instrument">
+ <div class="toolbar">
+  <span class="mono" id="dataset">ETH3D / LOADING</span>
+  <div class="segment" id="modes">
+   <button data-mode="right" data-en="Right">右相机</button>
+   <button data-mode="code" data-en="Code" aria-pressed="true">程序</button>
+   <button data-mode="teacher" data-en="Network">网络</button>
+   <button data-mode="truth" data-en="Reference">实测</button>
+   <button data-mode="error" data-en="Error">误差</button>
+   <button data-mode="cloud" data-en="3D">三维</button>
+  </div>
+ </div>
+ <div class="screens">
+  <figure id="left" tabindex="0" aria-label="Left image, tap or use arrow keys">
+   <canvas id="leftBase"></canvas><canvas id="leftCross" class="pointer"></canvas>
+   <figcaption>01 &nbsp; / &nbsp; <span data-en="LEFT CAMERA">左相机</span></figcaption>
+  </figure>
+  <figure id="right">
+   <canvas id="rightBase"></canvas><canvas id="rightCross" class="pointer"></canvas>
+   <figcaption id="rightLabel"></figcaption>
+  </figure>
+ </div>
+ <div class="legend">
+   <span id="xy" class="mono"></span>
+   <span class="subtle tip" data-en="Tap the photo or use the arrow keys">点照片选位置，可用方向键微调</span>
+   <span id="ruler"><span id="far"></span><i></i><span id="near"></span></span>
+   <label id="mask"><input type="checkbox" id="keep"><span data-en="Accepted only">只看愿意报数的点</span></label>
+   <label id="spin" hidden><span data-en="Rotate">转动</span><input type="range" id="yaw" min="-28" max="28" step=".25" value="12"></label>
+ </div>
+</section>
+<section class="numbers">
+ <div class="reading">
+  <div class="item"><span data-en="Program · distance">程序估计距离</span><strong id="distance">—</strong><small id="candidate"></small></div>
+  <div class="item"><span data-en="Network · distance">网络估计距离</span><strong id="nn">—</strong><small id="nnD"></small></div>
+  <div class="item"><span data-en="Reference · distance">实测距离</span><strong id="reference">—</strong><small id="gtD"></small></div>
+ </div>
+ <div class="calibration">
+   <span class="eyebrow" data-en="STEREO GEOMETRY">双目几何</span>
+   <div id="equation" class="mono"></div>
+   <span data-en="More disparity means a closer surface. Depth = focal length × camera separation / corrected disparity.">同一点在左右图上错开得越多，物体越近。深度等于焦距乘相机间距，再除以校正视差。</span>
+ </div>
+</section>
+<div class="labRun">
+ <div class="process"><button class="primary" id="run" disabled data-en="Recompute locally">本地重新计算</button><span id="progress" role="status"></span></div>
+ <p id="workload"></p>
+</div>
+<section id="score">
+ <div>
+  <div class="eyebrow">ETH3D / <span id="caseName"></span></div>
+  <h2 data-en="When should the program stay silent?">程序该在何时拒绝报数？</h2>
+  <p data-en="Among pixels with a measured reference, a disparity error above 1 px counts as a miss. These rates use full precision. Displayed depths use 1/256 px steps.">只统计有实测参考的像素，视差偏差超过 1 像素算错。统计来自原始精度，展示用视差精度为 1/256 像素。</p>
+ </div>
+ <div id="bars"></div>
+</section>
+<section class="study">
+ <article><div class="eyebrow">01 / Feedback</div><h2 data-en="Ask where the matchers disagree">在候选分歧处追问</h2><p data-en="Four fixed matchers propose disparities. The program uses 7,680 teacher responses from 15 other pairs to select a candidate or a median and decide whether to report depth. A full network pass was needed for every pair.">四种匹配方式给出候选。程序在另外 15 对图上读取教师的 7,680 个像素答案，学会选候选值或中间值、决定是否报告深度。每对开发图都完整运行过网络。</p></article>
+ <article><div class="eyebrow">02 / All pixels</div><h2 data-en="The network still sees more">全图估计仍落后</h2><p data-en="Across 27 ETH3D pairs, mean bad-pixel rate was 19.59% for the program, 18.43% for a fixed variant and 2.61% for RAFT-Stereo. Abstentions still count in this test.">整批 27 对 ETH3D 照片，程序的逐图平均坏像素率 19.59%，固定宽窗口方案 18.43%，RAFT-Stereo 2.61%。拒报的点也照常计入全图评分。</p></article>
+ <article><div class="eyebrow">03 / Abstention</div><h2 data-en="What did transfer?">真正迁移了什么？</h2><p data-en="On a second set of 26 pairs, keep the same wide matcher and number of reported pixels per pair. A learned rejection mask cut mean error from 5.38% to 3.66%. Random teacher sampling was just as effective.">在第二批 26 对照片上固定宽窗口匹配器，每对保留同样多的点。学到的拒报规则让平均错误率从手写规则的 5.38% 降至 3.66%。随机询问教师的平均成绩也相近。</p></article>
+</section>
+</main>
+<footer><span><span>Images &amp; derived data © <a href="https://www.eth3d.net/datasets" target="_blank" rel="noopener">ETH3D · Schöps et al.</a> · grayscale / Q8 · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a></span></span><a href="https://github.com/uukuguy/hl-research/tree/main/experiments/stereo" rel="noopener" target="_blank" data-en="Code, data & protocol ↗">代码、数据与评测协议 ↗</a></footer>
+</div>
+@@LICENSE@@
+<script type="module">@@SCRIPT@@</script>
+</body>
+</html>

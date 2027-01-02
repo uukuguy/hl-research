@@ -33,8 +33,8 @@ const episodes = [
       "Measure depth with a pair of photographs. On blank walls, reflections and repetitive windows, can a program tell when it has no answer?",
     ],
     [
-      "探测 RAFT-Stereo 的匹配判断，跨场景比较几何误差、遮挡处理和拒绝范围。",
-      "Probe RAFT-Stereo and test depth errors, occlusion handling and abstentions on unseen scenes.",
+      "全图匹配落后于网络。换 26 对照片检验拒报规则，同覆盖率下平均错误率由手写规则的 5.38% 降至 3.66%。",
+      "Dense matching trails the network. On 26 further pairs, learned abstention reduced errors from 5.38% to 3.66% at matched coverage.",
     ],
   ],
   [
@@ -163,7 +163,7 @@ export function initSeason(lang) {
   const $ = (id) => document.getElementById(id),
     l = lang === "en" ? 1 : 0;
   const id = (i) => String(i).padStart(2, "0");
-  const labs = { 6: "flight" };
+  const labs = { 2: "stereo", 6: "flight" };
   const archive = { 4: "replays", 7: "chip", 8: "inventory" };
   const buttons = episodes.map(([area, title], i) => {
     const b = document.createElement("button");

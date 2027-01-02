@@ -29,3 +29,7 @@ See the [public dataset audit and attribution](experiments/exam/COVERAGE.md) and
 ## S01 06 · Flightmare
 
 The [offline flight lab](experiments/flight/) uses [Flightmare](experiments/flight/FLIGHTMARE-LICENSE.txt) and [Three.js](experiments/flight/THREE-LICENSE.txt) under MIT, plus unmodified Eigen headers and the Zig/WASI runtime. [Sources, changes and build instructions](experiments/flight/README.md) and [third-party notices](experiments/flight/RUNTIME-LICENSE.txt) accompany the distribution. The emitted lab embeds the notices. The landscape and craft are procedural. The silent short and still show a selected run computed from the disclosed seeds.
+
+## S01 02 · Stereo
+
+The three ETH3D examples and derived data are licensed under [CC BY-NC-SA 4.0](experiments/stereo/DATA-LICENSE.txt), including the embedded copies in the offline lab. Attribution, source links, modifications and the scope of the license accompany [the study](experiments/stereo/). All other benchmark data and RAFT-Stereo weights must be obtained from their respective sources.

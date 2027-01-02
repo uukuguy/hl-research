@@ -52,6 +52,12 @@ The first task asks for the correct clip out of three and a time within 200 ms. 
 
 The [binary lab](experiments/chirp_orbit/) adds synthetic signals to real backgrounds. Those demonstrations are separate from the recorded observations in the table.
 
+## 02　A ruler made of light
+
+[Measure depth and rotate the point cloud](https://heuristic-learning.vercel.app/lab/stereo.html?lang=en) · [Program and evaluation](experiments/stereo/)
+
+Dense stereo matching trails the network. Does the program know when to abstain? On 26 fresh pairs, with the matcher and coverage held fixed, learned abstention reduced mean bad-pixel rate from 5.38% to 3.66% against a hand-written rule.
+
 ## 10　Code sits the exam · Pilot
 
 **Can one example change the program?** We formalized a construction problem from question 19 of China’s 2024 Gaokao mathematics paper I. Feedback on examples with five terms per group selected a program. On the original four-term task, it found valid partitions for 175 of 182 feasible deletion pairs. With one key example removed, the same tie-breaking rule chose a program that found 153.

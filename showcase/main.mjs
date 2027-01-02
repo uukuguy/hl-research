@@ -11,7 +11,7 @@ if (lang === "en") {
   document.documentElement.lang = "en";
   document.title = "Heuristic Learning · Independent research";
   document
-    .querySelectorAll('a[href="lab/flight.html"]')
+    .querySelectorAll('a[href="lab/flight.html"], .lab-index .bilingual')
     .forEach((a) => (a.href += "?lang=en"));
   $("language").textContent = "中文";
   $("language").lang = "zh-CN";

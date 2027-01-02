@@ -1,0 +1,24 @@
+ETH3D demonstration data, not covered by the code license.
+
+Only cases.bin.gz and the per-scene information in cases.json, including
+their embedded copies in the offline stereo lab, carry this data license.
+
+Source: https://www.eth3d.net/datasets
+https://www.eth3d.net/data/two_view_training.7z
+https://www.eth3d.net/data/two_view_training_gt.7z
+
+T. Schöps, J. L. Schönberger, S. Galliani, T. Sattler, K. Schindler,
+M. Pollefeys, A. Geiger. A Multi-View Stereo Benchmark with High-Resolution
+Images and Multi-Camera Videos. CVPR, 2017.
+
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+The original ETH3D images and measurements and the adaptations are made
+available under the same terms. No endorsement by the authors is implied.
+
+Changes for this research demo: three rectified image pairs converted to
+grayscale, reference disparities quantized to 1/256 pixel, and corresponding
+derived estimates and masks added. Includes reference predictions computed
+using RAFT-Stereo (L. Lipson, Z. Teed, J. Deng, 3DV 2021, Scene Flow model).
+No trained network, training code or other benchmark data are bundled.
+Scores printed for these examples use the unquantized measurements.

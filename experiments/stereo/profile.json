@@ -1,0 +1,50 @@
+[
+  {
+    "scene": "delivery_area_2l",
+    "matcher": {
+      "threads": 1,
+      "seconds": 2.2754691209993325,
+      "workspace": 158927872,
+      "process_kib": 221632
+    },
+    "network": {
+      "threads": 3,
+      "seconds": 60.07218120000471,
+      "parameters": 11116176,
+      "sha256": "4dd3ed6a0a4e0c87727d987a0c3505585db1dbedd4cedd7ef1ed9f83d914045f",
+      "process_kib": 1772300
+    }
+  },
+  {
+    "scene": "playground_3l",
+    "matcher": {
+      "threads": 1,
+      "seconds": 1.9780083349978668,
+      "workspace": 159083808,
+      "process_kib": 222156
+    },
+    "network": {
+      "threads": 3,
+      "seconds": 56.36228755299817,
+      "parameters": 11116176,
+      "sha256": "caeaddb7a1e8e991a998e97e41ce8cff233e2a847e308a389ca0f6de577f46ae",
+      "process_kib": 1772452
+    }
+  },
+  {
+    "scene": "facade_1s",
+    "matcher": {
+      "threads": 1,
+      "seconds": 1.9929132429970196,
+      "workspace": 103669756,
+      "process_kib": 157308
+    },
+    "network": {
+      "threads": 3,
+      "seconds": 38.79806809400179,
+      "parameters": 11116176,
+      "sha256": "5815f083fc37493fb4638492b20c4caea4da4851d4e5130528104dbc93620939",
+      "process_kib": 1297212
+    }
+  }
+]
