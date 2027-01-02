@@ -1,0 +1,91 @@
+{
+  "upstream": "45b18b873be0e1c7b5a1b72578f7cabdac0f0dbd",
+  "total": {
+    "commands": 4786,
+    "camera_updates": 29254,
+    "global_stats": 978,
+    "located_1": 2091,
+    "located_2": 1294,
+    "same_user_multi_command_loops": 33
+  },
+  "fixtures": [
+    {
+      "sha256": "b15a192659ca2145a8e82f96254f6637b778788a2329e900ab712abaccc2d4d7",
+      "base_build": 70154,
+      "game_loops": 13218,
+      "same_user_loop_peak": 2,
+      "same_user_multi_command_loops": 1,
+      "camera_updates": 18220,
+      "commands": 817,
+      "global_stats": 167,
+      "located_1": 430,
+      "located_2": 199,
+      "target_unit": 190
+    },
+    {
+      "sha256": "659f68248c0cd28f6dccb0c2042ed2f1603369c3ac3f9497178516dbb9335e19",
+      "base_build": 64469,
+      "game_loops": 11971,
+      "same_user_loop_peak": 2,
+      "same_user_multi_command_loops": 3,
+      "camera_updates": 2343,
+      "commands": 719,
+      "global_stats": 153,
+      "located_1": 155,
+      "located_2": 185,
+      "target_unit": 119
+    },
+    {
+      "sha256": "78f68a5020e00cf49bf7d132a7041b9d5f33b37032c589ad3d8d8ffc258405d9",
+      "base_build": 64469,
+      "game_loops": 15528,
+      "same_user_loop_peak": 3,
+      "same_user_multi_command_loops": 13,
+      "camera_updates": 2870,
+      "commands": 1050,
+      "global_stats": 199,
+      "located_1": 826,
+      "located_2": 280,
+      "target_unit": 147
+    },
+    {
+      "sha256": "dd4dc56c71ec56c45b37eac32ddc9bb351947432f602bf324b403f8ff2c8250a",
+      "base_build": 67188,
+      "game_loops": 13725,
+      "same_user_loop_peak": 2,
+      "same_user_multi_command_loops": 13,
+      "camera_updates": 2569,
+      "commands": 1025,
+      "global_stats": 175,
+      "located_1": 221,
+      "located_2": 239,
+      "target_unit": 195
+    },
+    {
+      "sha256": "90b786b26b2b72ede860dcb445015965e4ca99acc4682baf96c803b8c468fefa",
+      "base_build": 70154,
+      "game_loops": 13273,
+      "same_user_loop_peak": 2,
+      "same_user_multi_command_loops": 3,
+      "camera_updates": 1866,
+      "commands": 780,
+      "global_stats": 169,
+      "located_1": 389,
+      "located_2": 225,
+      "target_unit": 129
+    },
+    {
+      "sha256": "1e171e8f04d8c34d9584944bf42b65c3b8f3bf37c48cdd6fde2b18b7c506d61e",
+      "base_build": 71663,
+      "game_loops": 8928,
+      "same_user_loop_peak": 1,
+      "same_user_multi_command_loops": 0,
+      "camera_updates": 1386,
+      "commands": 395,
+      "global_stats": 115,
+      "located_1": 70,
+      "located_2": 166,
+      "target_unit": 72
+    }
+  ]
+}
